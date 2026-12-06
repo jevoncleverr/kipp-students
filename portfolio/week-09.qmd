@@ -1,25 +1,305 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
-## Kompetensi target
+# PORTOFOLIO MINGGU 9
+## Desire-State Communication
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+**Konteks:** Pengembangan solusi antrean dan pemantauan status pesanan tenant makanan di kantin ITB.
 
-## Evidence wajib
+---
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+# BAGIAN A — PORTOFOLIO DESIRE-STATE COMMUNICATION
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 1. Current State dan Desired State
+
+Dalam mengembangkan gagasan ini, saya mencoba melihat permasalahan bukan hanya dari sisi pembeli, tetapi juga dari sisi pengelola tenant makanan di kantin ITB. Menurut saya, teknologi yang baik bukan sekadar menambahkan fitur baru, melainkan membantu seseorang menyelesaikan pekerjaannya dengan lebih mudah.
+
+| Elemen | Rumusan |
+|---|---|
+| **Current State** | Pada jam istirahat atau pergantian kelas, pengelola tenant harus menghadapi banyak pesanan dalam waktu bersamaan. Pesanan terkadang diterima secara lisan maupun melalui catatan sederhana. Akibatnya, urutan pesanan berpotensi tertukar, sementara pembeli juga sering bertanya apakah pesanannya sudah selesai. |
+| **Desired State** | Saya ingin pengelola tenant memiliki sistem sederhana untuk melihat dan mengatur pesanan yang masuk. Di sisi lain, pembeli dapat mengetahui perkembangan pesanannya tanpa harus terus-menerus bertanya kepada staf. |
+| **Value** | Pengelola dapat lebih fokus menyiapkan makanan, sementara pembeli mendapatkan pengalaman antre yang lebih jelas dan nyaman. Harapannya, interaksi antara pembeli dan pengelola menjadi lebih efisien. |
+| **Acceptable Risk** | Saya memahami bahwa perubahan sistem kerja membutuhkan penyesuaian. Karena itu, saya mengusulkan uji coba terbatas pada satu tenant terlebih dahulu, dengan tetap mempertahankan sistem manual sebagai alternatif. |
+| **Evidence Threshold** | Solusi dapat dipertimbangkan untuk dilanjutkan apabila tidak menghambat pelayanan, tidak meningkatkan risiko pesanan tertukar, dan pengelola merasa sistemnya cukup mudah digunakan dalam kondisi ramai. |
+
+## 2. Feature–Benefit–Value–Outcome Chain
+
+Saya tidak ingin menawarkan QR Code hanya karena terlihat lebih modern. Hal yang lebih penting adalah manfaat nyata yang bisa dirasakan oleh pengelola maupun pembeli.
+
+**Rantai manfaat solusi:**
+
+Penerapan QR Code dan nomor antrean → Pembeli memiliki identitas pesanan yang jelas dan dapat memantau statusnya → Pengelola tidak perlu terlalu sering meninggalkan pekerjaan untuk menjawab pertanyaan pembeli → Waktu dan perhatian pengelola dapat lebih difokuskan pada proses penyiapan makanan → Antrean menjadi lebih tertib dan pengalaman pembeli meningkat.
+
+**Hipotesis yang ingin saya buktikan:**
+
+Saya berasumsi bahwa salah satu hal yang menghambat pelayanan tenant ketika ramai adalah komunikasi berulang mengenai status pesanan. Dengan menyediakan informasi yang dapat diakses pembeli secara mandiri, beban komunikasi tersebut diharapkan berkurang.
+
+Namun, saya menyadari bahwa asumsi ini masih perlu divalidasi melalui percakapan langsung dengan pengelola tenant dan uji coba di lapangan.
+
+## 3. Risk, Evidence Threshold, Response, dan Adaptation
+
+Saya menyadari bahwa memperkenalkan teknologi kepada pengelola tenant bukan berarti semua orang akan langsung merasa terbantu. Ada kemungkinan solusi yang saya anggap sederhana justru menjadi pekerjaan tambahan bagi mereka.
+
+| Aspek | Penjelasan |
+|---|---|
+| **Risk** | Pengelola lupa memperbarui status pesanan karena terlalu sibuk, koneksi internet mengalami gangguan, atau pembeli tidak terbiasa menggunakan QR Code. |
+| **Evidence Threshold** | Sistem perlu menunjukkan bahwa proses pelayanan tetap berjalan lancar, tidak menyebabkan pesanan terlewat, dan tidak menambah beban kerja pengelola secara berlebihan. |
+| **Response** | Saya akan tetap menyediakan proses pemesanan dan pemanggilan nomor antrean secara manual apabila sistem mengalami gangguan. |
+| **Adaptation** | Saya akan menyederhanakan tampilan agar pengelola hanya perlu memperbarui status utama seperti "Sedang Disiapkan" dan "Siap Diambil". Penggunaan QR Code juga bersifat opsional sebagai pendamping proses pemesanan. |
+
+Bagi saya, keberhasilan solusi ini bukan ditentukan oleh seberapa banyak fitur yang tersedia, tetapi oleh seberapa mudah solusi tersebut diterapkan dalam aktivitas sehari-hari.
+
+## 4. Percakapan, Penggunaan AI, dan Self-Assessment
+
+**Status pengerjaan:** Rancangan solusi dan mockup Canva sudah disiapkan, tetapi simulasi komunikasi selama lima menit belum dilaksanakan.
+
+Dalam proses penyusunan gagasan ini, saya menggunakan AI untuk membantu menyusun kerangka komunikasi, mengidentifikasi kemungkinan keberatan pengelola, dan merumuskan hubungan antara fitur dengan manfaat yang ditawarkan.
+
+Saya juga berusaha untuk tidak mencantumkan klaim keberhasilan atau angka peningkatan efisiensi yang belum memiliki bukti. Menurut saya, akan lebih baik menyampaikan keterbatasan solusi secara jujur daripada memberikan janji yang belum tentu dapat dipenuhi.
+
+| Dimensi | Skor | Evaluasi Diri |
+|---|---:|---|
+| **Person & Character** | 3 | Saya sudah mencoba memahami permasalahan dari perspektif pengelola tenant, bukan hanya dari sudut pandang pembeli. |
+| **Objective & State** | 3 | Saya sudah menentukan kondisi saat ini, kondisi yang diharapkan, serta nilai yang ingin diberikan melalui solusi. |
+| **Repertoire, Language & AI** | 3 | Saya sudah menyusun alur manfaat dan menggunakan AI untuk membantu mengembangkan gagasan tanpa mengarang bukti. |
+| **Response & Adaptation** | 3 | Saya sudah mengidentifikasi risiko dan menyiapkan alternatif apabila sistem tidak berjalan sesuai harapan. |
+| **Agreement, Action & Relationship** | 2 | Saya sudah memiliki rancangan visual, tetapi belum melakukan simulasi maupun memperoleh masukan langsung dari calon pengguna. |
+
+**Total sementara: 14/20**
+
+Skor ini masih merupakan penilaian terhadap tahap persiapan. Saya akan mengevaluasi kembali hasilnya setelah simulasi dilakukan.
+
+---
+
+# BAGIAN B — LEMBAR KERJA BAB 09
+
+## 2. Fase I: Pemetaan Jembatan Batin (Persiapan Mandiri)
+
+**Nama Mahasiswa:** Jevon Cleverivello Aritonang
+
+**NIM:** 18225051
+
+**Peran Saya (Komunikator):** Mahasiswa yang mengusulkan solusi digital untuk membantu pengelolaan antrean tenant makanan di kantin ITB.
+
+**Pribadi Sasaran:** Pengelola atau penanggung jawab tenant makanan di kantin ITB.
+
+**Gagasan yang Ditawarkan:** Sistem antrean dan pemantauan status pesanan berbasis QR Code dan nomor antrean dengan tampilan sederhana yang dapat digunakan oleh pengelola maupun pembeli.
+
+### Tabel 1. Matriks Jembatan Batin
+
+| Unsur | Analisis dan Jawaban |
+|---|---|
+| **Keadaan Sekarang (Beban)** | Saya membayangkan bagaimana pengelola harus menghadapi banyak pembeli ketika jam istirahat tiba. Mereka tidak hanya perlu menyiapkan makanan, tetapi juga menerima pesanan, mengingat urutan antrean, dan menjawab pertanyaan pembeli. Kondisi tersebut berpotensi membuat pekerjaan semakin tidak teratur ketika jumlah pesanan meningkat. |
+| **Keadaan Masa Depan (Hasil)** | Saya ingin pengelola dapat bekerja dengan lebih tenang karena seluruh pesanan tercatat dan memiliki urutan yang jelas. Pembeli juga tidak perlu terus bertanya mengenai status pesanannya karena informasi tersebut sudah tersedia. |
+| **Mekanisme Solusi** | Pembeli melakukan pemesanan dan memperoleh nomor antrean. Pesanan kemudian ditampilkan pada dashboard pengelola. Pengelola dapat memperbarui status pesanan hingga makanan siap diambil, sedangkan pembeli dapat memantau perkembangannya melalui QR Code. |
+| **Pengorbanan** | Pengelola perlu meluangkan waktu untuk mempelajari sistem, menyesuaikan kebiasaan kerja, serta memperbarui status pesanan. Saya memahami bahwa perubahan ini mungkin terasa merepotkan pada awal penerapan. |
+| **Risiko Kegagalan** | Risiko yang mungkin muncul adalah koneksi internet tidak stabil, pengelola lupa memperbarui status, atau pembeli tidak ingin menggunakan QR Code. Untuk mengantisipasinya, saya akan mempertahankan metode manual dan memulai pengujian dalam skala kecil. |
+
+### Refleksi Fase I
+
+Dari pemetaan ini, saya menyadari bahwa hal yang perlu saya tawarkan sebenarnya bukan sekadar sistem antrean digital. Saya ingin menawarkan kemudahan bagi pengelola dalam menjalankan aktivitasnya.
+
+Saya juga perlu berhati-hati agar solusi yang saya bawa tidak justru menciptakan masalah baru. Karena itu, memahami kondisi dan kebiasaan pengelola menjadi hal yang lebih penting daripada langsung meyakinkan mereka untuk menggunakan teknologi.
+
+---
+
+## 3. Fase II: Menyusun Tangga Bukti (Ladder of Evidence)
+
+Dalam menawarkan solusi, saya perlu menunjukkan bahwa gagasan tersebut memiliki dasar yang masuk akal. Namun, saya juga harus membedakan antara sesuatu yang sudah saya miliki dengan sesuatu yang masih berupa asumsi.
+
+### Bukti A — Tingkat 2
+
+**Deskripsi Bukti:**
+
+Mockup visual yang telah saya buat menggunakan Canva. Rancangan tersebut menggambarkan alur pemesanan, pencatatan antrean, serta pembaruan status pesanan hingga siap diambil.
+
+**Mengapa Bukti Ini Relevan?**
+
+Mockup membantu pengelola membayangkan bagaimana sistem akan digunakan dalam aktivitas sehari-hari. Dengan melihat tampilan secara langsung, saya tidak hanya menjelaskan ide secara abstrak, tetapi juga menunjukkan gambaran implementasinya.
+
+**Keterbatasan:**
+
+Saya menyadari bahwa mockup belum membuktikan sistem dapat berjalan dengan baik. Rancangan tersebut belum diuji menggunakan transaksi asli maupun dalam situasi kantin yang benar-benar ramai.
+
+### Bukti B — Tingkat 1
+
+**Deskripsi Bukti:**
+
+Penjelasan mengenai mekanisme hubungan antara pencatatan pesanan, nomor antrean, dan pembaruan status.
+
+Dengan adanya informasi pesanan yang terpusat, pembeli diharapkan dapat mengetahui perkembangan pesanannya tanpa harus berulang kali bertanya kepada pengelola.
+
+**Mengapa Bukti Ini Relevan?**
+
+Penjelasan mekanisme membantu menunjukkan bahwa solusi yang ditawarkan memiliki hubungan logis dengan permasalahan yang ingin diselesaikan.
+
+**Keterbatasan:**
+
+Hubungan sebab-akibat tersebut masih berupa hipotesis. Saya belum memiliki data observasi atau hasil pengujian yang membuktikan bahwa sistem benar-benar mengurangi beban komunikasi pengelola.
+
+---
+
+## 4. Fase III: Antisipasi Keberatan Sasaran
+
+Menurut saya, bagian ini merupakan salah satu bagian terpenting dalam komunikasi. Saya tidak bisa mengharapkan semua orang langsung menerima ide yang saya tawarkan. Pengelola tenant tentu memiliki pertimbangan tersendiri, terutama karena mereka berhadapan langsung dengan aktivitas pelayanan setiap hari.
+
+### 1. Keberatan terhadap Usaha dan Perubahan Kebiasaan
+
+**Kemungkinan tanggapan pengelola:**
+
+"Kalau harus menggunakan sistem baru seperti ini, bukannya malah menambah pekerjaan staf saya? Selama ini juga masih bisa menggunakan cara manual."
+
+**Respons Saya:**
+
+"Saya paham, Pak/Bu. Justru saya tidak ingin sistem ini malah menambah pekerjaan yang sudah ada. Tujuan awalnya adalah membantu supaya pesanan lebih mudah dipantau. Karena itu, saya merancang tampilannya sesederhana mungkin, sehingga staf hanya perlu memperbarui status pesanan pada tahap tertentu. Kalau Bapak/Ibu berkenan, mungkin kita bisa mencoba alur sederhananya terlebih dahulu dan melihat apakah memang membantu atau justru merepotkan."
+
+### 2. Keberatan terhadap Biaya dan Pengorbanan
+
+**Kemungkinan tanggapan pengelola:**
+
+"Kalau harus mengeluarkan biaya tambahan untuk sistem seperti ini, sepertinya belum menjadi prioritas kami."
+
+**Respons Saya:**
+
+"Saya mengerti, Pak/Bu. Saya juga tidak ingin langsung menawarkan sesuatu yang membutuhkan investasi besar. Untuk tahap awal, saya ingin menguji konsepnya menggunakan rancangan sederhana terlebih dahulu. Jadi, sebelum memutuskan untuk menerapkannya, kita bisa melihat apakah manfaat yang diberikan memang sebanding dengan usaha yang harus dikeluarkan."
+
+### 3. Keberatan terhadap Risiko Kegagalan
+
+**Kemungkinan tanggapan pengelola:**
+
+"Bagaimana kalau internet tiba-tiba mati ketika sedang ramai? Nanti pesanan malah berantakan."
+
+**Respons Saya:**
+
+"Itu memang salah satu hal yang menjadi perhatian saya juga, Pak/Bu. Saya tidak ingin proses pelayanan bergantung sepenuhnya pada sistem digital. Karena itu, metode manual tetap disediakan sebagai alternatif. Jika sistem mengalami gangguan, pengelola tetap bisa melayani pembeli seperti biasanya. Saya juga mengusulkan agar pengujiannya dilakukan secara terbatas terlebih dahulu sebelum diterapkan lebih luas."
+
+### Refleksi Fase III
+
+Dari ketiga kemungkinan keberatan tersebut, saya menyadari bahwa setiap orang memiliki prioritas yang berbeda. Bagi saya, sistem digital mungkin terlihat praktis, tetapi bagi pengelola tenant, hal terpenting adalah memastikan makanan tetap dapat disiapkan dan pembeli tetap terlayani.
+
+Oleh karena itu, saya perlu lebih banyak mendengarkan sebelum mencoba meyakinkan seseorang.
+
+---
+
+## 5. Panduan Pelaksanaan Simulasi Demonstrasi (5 Menit)
+
+Berikut merupakan alur komunikasi yang akan saya gunakan ketika melakukan simulasi dengan pasangan.
+
+| Durasi | Aktivitas | Hal yang Saya Sampaikan |
+|---|---|---|
+| **00–01 menit** | Membangun Jembatan Batin | Membuka percakapan mengenai kondisi antrean kantin saat jam istirahat dan memahami tantangan pengelola ketika banyak pesanan masuk bersamaan. |
+| **01–03 menit** | Demonstrasi Mekanisme | Menunjukkan mockup Canva dan menjelaskan alur sederhana mulai dari pesanan masuk, nomor antrean muncul, hingga status berubah menjadi siap diambil. |
+| **03–04 menit** | Menyampaikan Bukti dan Risiko | Menjelaskan bahwa solusi masih berupa rancangan visual, menyampaikan manfaat yang diharapkan, serta mengakui keterbatasan dan risiko penerapan. |
+| **04–05 menit** | Mengelola Keberatan | Mendengarkan pertanyaan atau keberatan pasangan, memberikan respons yang relevan, dan menanyakan pendapat mereka mengenai kemungkinan uji coba terbatas. |
+
+**Contoh kalimat penutup:**
+
+"Jadi, tujuan saya bukan mengganti seluruh cara kerja yang selama ini sudah Bapak/Ibu gunakan. Saya hanya ingin mencoba apakah dengan bantuan sistem sederhana ini, pengelolaan pesanan bisa menjadi sedikit lebih mudah. Menurut Bapak/Ibu, apakah konsep seperti ini layak untuk dicoba dalam skala kecil terlebih dahulu? Tentu saya juga terbuka kalau ada bagian yang menurut Bapak/Ibu justru kurang sesuai dengan kondisi di lapangan."
+
+---
+
+## 6. Lembar Evaluasi dan Umpan Balik Rekan Sejawat
+
+*Bagian ini diisi setelah simulasi berlangsung. Saya tidak mengisi hasil observasi terlebih dahulu agar evaluasi benar-benar didasarkan pada kejadian yang dialami.*
+
+### 1. Membangun Jembatan Batin
+
+**Umpan Balik Berbasis Bukti:**
+
+"Ketika saya menjelaskan permasalahan antrean di kantin ITB dan menghubungkannya dengan aktivitas pengelola, saya mengamati bahwa pasangan saya [isi respons yang diamati]. Hal tersebut menunjukkan bahwa [analisis berdasarkan respons]. Ke depannya, saya perlu [saran perbaikan]."
+
+### 2. Penyajian Bukti dan Pengakuan Risiko
+
+**Umpan Balik Berbasis Bukti:**
+
+"Ketika saya menunjukkan mockup Canva, pasangan saya [isi respons yang diamati]. Saya menyadari bahwa [analisis]. Menurut saya, penyampaian bukti dapat diperbaiki dengan [saran perbaikan]."
+
+### 3. Mengelola Keberatan
+
+**Umpan Balik Berbasis Bukti:**
+
+"Ketika pasangan saya menyampaikan keberatan mengenai [keberatan yang muncul], saya mencoba merespons dengan [respons yang diberikan]. Setelah itu, pasangan saya menunjukkan [reaksi]. Hal ini membuat saya menyadari bahwa [refleksi dan saran]."
+
+### 4. Etika Kebebasan Memilih
+
+**Umpan Balik Berbasis Bukti:**
+
+"Ketika saya menutup percakapan dengan memberikan kesempatan kepada pasangan untuk memberikan pendapat, saya mengamati [respons yang muncul]. Saya menyadari bahwa komunikasi yang baik tidak hanya bertujuan mendapatkan persetujuan, tetapi juga memberikan ruang bagi orang lain untuk menyampaikan pendapat dan mengambil keputusan."
+
+---
+
+## 7. Lembar Refleksi Mandiri Mahasiswa
+
+*Pertanyaan 1–4 diisi setelah simulasi benar-benar dilakukan.*
+
+### 1. Hasil nyata apa yang sebenarnya paling diinginkan oleh lawan bicara Anda setelah Anda mendengarkan pertanyaan-pertanyaannya sepanjang simulasi?
+
+**Refleksi:**
+
+[Setelah simulasi, tuliskan kebutuhan yang paling ditekankan oleh pasangan. Apakah mereka lebih mengutamakan kemudahan pencatatan, kecepatan pelayanan, atau pengurangan pertanyaan dari pembeli?]
+
+### 2. Bukti mana yang terbukti paling menumbuhkan rasa percaya di batin lawan bicara Anda? Mengapa bukti tersebut berhasil?
+
+**Refleksi:**
+
+[Catat apakah mockup Canva atau penjelasan mekanisme solusi lebih membantu pasangan memahami gagasan. Jelaskan berdasarkan respons yang benar-benar diamati.]
+
+### 3. Ketika Anda mengakui keterbatasan atau risiko solusi Anda secara jujur, apa perubahan bahasa tubuh atau nada bicara lawan bicara yang Anda amati?
+
+**Refleksi:**
+
+[Catat perubahan respons pasangan ketika Anda menjelaskan bahwa sistem belum diuji di lapangan dan masih menyediakan alternatif manual.]
+
+### 4. Keberatan spesifik apa yang dilemparkan oleh rekan Anda yang membuat Anda menyadari adanya kelemahan dalam desain solusi kelompok Anda? Bagaimana Anda akan merevisinya?
+
+**Refleksi:**
+
+[Masukkan keberatan yang benar-benar muncul. Jelaskan bagian desain yang perlu diperbaiki dan bagaimana revisinya akan dilakukan.]
+
+### 5. Pernyataan Penggunaan AI
+
+**AI Statement:**
+
+Dalam menyusun portofolio dan lembar kerja ini, saya menggunakan Gemini sebagai asisten untuk membantu mengembangkan kerangka komunikasi, merumuskan *current state* dan *desired state*, menyusun hubungan antara fitur dan manfaat, serta mengidentifikasi kemungkinan keberatan dari pengelola tenant makanan di kantin ITB.
+
+Informasi yang saya berikan kepada AI berupa konteks permasalahan antrean kantin, gagasan solusi yang ingin dikembangkan, rancangan mockup Canva, dan kondisi pengerjaan yang masih berada pada tahap persiapan simulasi.
+
+Hasil yang diberikan AI tidak langsung saya gunakan seluruhnya. Saya meninjau kembali kesesuaian jawaban dengan kondisi proyek, terutama dengan memastikan bahwa tidak ada klaim keberhasilan atau data kuantitatif yang belum dibuktikan melalui pengujian.
+
+Bagi saya, AI berperan sebagai alat bantu dalam menyusun dan mengembangkan gagasan, sedangkan pemahaman terhadap masalah, keputusan desain, dan tanggung jawab atas isi portofolio tetap berada pada diri saya sendiri.
+
+---
+
+## 8. Rubrik Penilaian Mandiri (Self-Assessment)
+
+| Kriteria | Penilaian Saat Ini | Target Setelah Simulasi |
+|---|---|---|
+| **Hasil yang Diinginkan** | **Cakap (3):** Saya sudah mengidentifikasi kebutuhan pengelola tenant dan menghubungkannya dengan solusi yang ditawarkan. | **Unggul (4):** Mampu memahami kebutuhan yang sebenarnya menjadi prioritas pengelola melalui percakapan langsung. |
+| **Kejelasan Mekanisme** | **Cakap (3):** Saya sudah mampu menjelaskan alur pemesanan hingga pesanan siap diambil. | **Unggul (4):** Mampu menjelaskan mekanisme secara lebih ringkas dan mudah dipahami. |
+| **Tangga Bukti** | **Cakap (3):** Saya sudah memiliki mockup Canva dan penjelasan mekanisme, serta memahami keterbatasannya. | **Cakap–Unggul (3–4):** Mampu menunjukkan bukti yang relevan dengan kebutuhan dan tingkat risiko keputusan pengelola. |
+| **Pengakuan Risiko** | **Cakap (3):** Saya sudah mengidentifikasi risiko dan menyiapkan alternatif manual. | **Unggul (4):** Mampu menyampaikan risiko secara terbuka dan menjadikannya bagian dari proses membangun kepercayaan. |
+| **Manajemen Keberatan** | **Berkembang–Cakap (2–3):** Saya sudah menyiapkan respons terhadap tiga kemungkinan keberatan. | **Cakap–Unggul (3–4):** Mampu mendengarkan, memahami, dan merespons keberatan secara spontan. |
+| **Etika Kebebasan Memilih** | **Cakap (3):** Saya sudah mengusulkan uji coba terbatas tanpa memaksakan penerapan sistem. | **Unggul (4):** Mampu memberikan ruang bagi pengelola untuk menerima, menolak, atau memberikan masukan tanpa tekanan. |
+
+---
+
+# PENUTUP
+
+Melalui tugas *Desire-State Communication* ini, saya belajar bahwa menyampaikan sebuah gagasan ternyata tidak sesederhana menjelaskan fitur dan menunjukkan rancangan yang sudah dibuat.
+
+Sebelumnya, saya cenderung melihat sebuah solusi dari sisi bagaimana teknologi tersebut dapat bekerja dan menyelesaikan permasalahan. Namun, melalui tugas ini, saya mulai memahami bahwa keberhasilan sebuah solusi juga sangat bergantung pada orang yang akan menggunakannya.
+
+Dalam konteks kantin ITB, sistem antrean digital mungkin terlihat seperti solusi sederhana. Akan tetapi, bagi pengelola tenant yang setiap hari harus melayani banyak pembeli, perubahan kecil dalam alur kerja bisa menjadi pertimbangan yang cukup besar.
+
+Saya belajar bahwa sebelum mengajak seseorang menerima perubahan, saya perlu memahami kondisi mereka terlebih dahulu. Saya juga tidak harus selalu mempertahankan gagasan awal saya apabila ternyata ada kebutuhan atau kendala yang belum saya pertimbangkan.
+
+Pada akhirnya, saya ingin mengembangkan solusi yang bukan hanya terlihat baik di atas rancangan, tetapi benar-benar relevan, dapat digunakan, dan memberikan manfaat bagi orang yang membutuhkannya.
 
 {{< include ../includes/evidence-template.md >}}

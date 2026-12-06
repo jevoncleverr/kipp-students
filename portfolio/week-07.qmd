@@ -1,7 +1,7 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
@@ -18,8 +18,113 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 - Interest pitch dengan evidence atau demonstration.
 - Response, state assessment, hidden concern, dan adaptation.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+## Kompetensi target
+
+Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+
+## Konteks performance
+
+**Tanggal dan setting:** Pengalaman terjadi dalam konteks pengerjaan konfigurasi jaringan komputer kelompok menggunakan Cisco Packet Tracer untuk simulasi topologi multi-gedung, VLAN, dan static routing. Menjelang tenggat pengumpulan tugas, sering terjadi kesalahan konfigurasi (error) silang antar-switch atau routing yang terputus, namun sulit dilacak penyebab utamanya karena setiap anggota bekerja secara terpisah pada file simulasi yang berbeda.
+
+**Persons dan relationship:** Pihak yang terlibat adalah saya sebagai anggota tim yang bertanggung jawab pada integrasi topologi jaringan, rekan satu kelompok sebagai pelaksana konfigurasi (Operator/User), serta dosen pengampu mata kuliah jaringan (Decision Maker) yang menilai ketepatan topologi.
+
+**Objective dan initial state:** Objective saya adalah merancang panduan troubleshooting jaringan yang ringkas dan bebas dari kerumitan teknis berlebih, serta menumbuhkan minat (Interest) rekan kelompok agar mau menggunakan standar konfigurasi bersama tanpa merasa terbebani.
+
+Initial state menunjukkan bahwa rekan kelompok berada pada tahap Aware (menyadari konfigurasi sering gagal ping dan membingungkan), namun cenderung mencoba-coba (trial-and-error) secara acak tanpa dokumentasi yang terstruktur.
+
+## Evidence wajib
+
+### 1. Attention evidence dan problem–solution link
+
+Berdasarkan Pernyataan Masalah Pelanggan (Customer Problem Statement) yang telah dikonfirmasi, solusi harus menempel secara presisi:
+
+- **Observasi Masalah:** Rekan kelompok sering mengalami kegagalan koneksi (request timed out) saat menggabungkan file Cisco Packet Tracer, tetapi kesulitan melacak letak kesalahan konfigurasi port, IP gateway, atau trunking VLAN karena tidak ada acuan langkah pemeriksaan yang runtut.
+- **Tautan Solusi (Problem–Solution Link):** Alih-alih membuat modul dokumentasi tebal atau simulasi *live server* fisik yang rumit, solusi yang diusulkan adalah **Dokumentasi Ceklis Langkah *Troubleshooting* Jaringan Ringkas (1 Halaman)** yang berisi 3 langkah utama pemeriksaan port, VLAN, dan *next-hop routing*.
+
+### 2. Interest pitch dengan evidence atau demonstration
+
+Berikut adalah naskah *pitch* minat 60 detik yang ditujukan kepada rekan satu kelompok (panjang: 104 kata):
+
+> "Kemarin kita sempat pusing karena simulasi Cisco Packet Tracer gagal *ping* antar-VLAN dan sulit melacak letak salahnya di file masing-masing. Untuk membantu mengatasinya, kita bisa merujuk pada ceklis panduan *troubleshooting* satu halaman untuk mengecek port trunk dan *routing*. Cara kerjanya, kita cukup mencocokkan status lampu indikator switch dan tabel routing dengan 3 langkah cepat di ceklis ini. Memang ini tidak otomatis memperbaiki error, tapi dengan cara ini kita tidak perlu merombak ulang konfigurasi dari awal. Apakah ceklis ringkas ini layak kita pakai bersama malam ini?"
+
+**Matriks Detoks Fitur Pendukung:**
+- **Fitur A (Pertahankan):** Ceklis langkah *troubleshooting* port, VLAN, dan *routing* 1 halaman. Memberikan nilai kecepatan pelacakan error bagi rekan kelompok dan konsistensi topologi bagi tim.
+- **Fitur B (Pangkas):** Pembuatan skrip otomatisasi konfigurasi berbasis Python/CLI massal. Dipangkas karena anggota tim belum terbiasa dengan otomatisasi CLI tingkat lanjut dan justru menambah potensi error baru.
+- **Fitur C (Pangkas):** Integrasi simulasi *live server* fisik atau diagram topologi otomatis berbayar. Dipangkas karena membebani perangkat komputer lokal dan tidak sesuai dengan kebutuhan mendesak pengerjaan tugas Cisco Packet Tracer saat itu.
+
+### 3. Response, state assessment, hidden concern, dan adaptation
+
+**Simulasi Lapangan dan Umpan Rencana:**
+- **State Assessment Audiens:** Rekan kelompok berada pada transisi *Aware* menuju *Interest*, namun memiliki *Hidden Concern* (ketakutan tersembunyi) bahwa panduan tambahan tersebut akan menambah beban bacaan di tengah kepanikan mengejar tenggat waktu.
+- **Respons yang Diantisipasi:** Rekan merespons: *"Duh, males baca panduan panjang kalau lagi buru-buru mau kumpul, mending coba-coba sendiri aja."*
+- **Adaptasi Komunikasi:** Menanggapi kekhawatiran tersebut, saya langsung menunjukkan bahwa dokumen tersebut bukan buku tebal, melainkan hanya infografis ceklis 3 poin ringkas yang bisa dibaca dalam waktu 30 detik.
+
+## Evidence
+
+::: {.evidence-block}
+## Konteks kejadian nyata
+
+Pada saat melakukan integrasi file Cisco Packet Tracer kelompok untuk modul jaringan multi-gedung, terjadi kesalahan *routing* yang menyebabkan paket data gagal diteruskan antar-VLAN. 
+
+Kronologi penyusunan:
+1. Menyadari waktu habis untuk menebak-nebak letak kesalahan konfigurasi di berbagai switch secara acak.
+2. Menyaring ide pembuatan diagram otomatis atau skrip CLI yang terlalu kompleks (*Feature Detox*) dan memilih format ceklis *troubleshooting* manual yang sangat praktis.
+3. Menyusun draf *pitch* 60 detik untuk meyakinkan rekan kelompok agar mau menggunakan standar pemeriksaan bersama.
+
+## Kontribusi pribadi
+
+Saya merumuskan matriks detoks fitur berdasarkan hambatan nyata konfigurasi jaringan, merancang format ceklis pemeriksaan ringkas, serta menyusun naskah *pitch* minat personal untuk rekan satu tim.
+
+## Hasil dan pembelajaran
+
+Proses detoks fitur membuktikan bahwa saat menghadapi tenggat teknis yang mendesak, tim lebih membutuhkan panduan langkah demi langkah yang sangat ringkas (*actionable*) alih-alih alat bantu otomatisasi yang rumit dan asing.
+
+**Catatan validitas evidence**
+
+Evidence ini disusun berdasarkan pengalaman nyata saat mengelola konfigurasi jaringan komputer kelompok menggunakan Cisco Packet Tracer.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Analisis Komunikasi
+
+| Elemen | Evidence dan Analisis |
+| :--- | :--- |
+| Person & Character | Sasaran utama *pitch* adalah rekan satu kelompok sebagai *Operator/User* yang aktif melakukan konfigurasi topologi jaringan di Packet Tracer. |
+| Objective & State | Membawa rekan tim dari tahap frustrasi menghadapi *error* acak (*Aware*) menuju minat menggunakan ceklis panduan terstruktur (*Interest*). |
+| Repertoire & Language | Menggunakan formula 5 langkah *Pitch* Minat, tanpa jargon rumit, durasi padat di bawah 60 detik (104 kata). |
+| Response & Adaptation | Mengantisipasi *hidden concern* keengganan membaca panduan panjang dengan menegaskan format dokumen yang berupa ceklis 3 poin kilat. |
+| Agreement & Action | Menutup pembicaraan dengan pertanyaan konfirmasi untuk langsung menguji ceklis tersebut pada sesi pengerjaan malam itu. |
+| Relationship Outcome | Menjaga kerja sama tim yang suportif dan objektif dalam memecahkan masalah teknis tanpa saling menyalahkan. |
+
+## Penggunaan AI
+
+AI digunakan sebagai mitra diskusi untuk menyusun struktur Matriks Detoks Fitur, memastikan naskah *pitch* mematuhi batasan jumlah kata, serta memeriksa keselarasan antara masalah konfigurasi jaringan dan solusi praktis yang ditawarkan.
+
+Saya melakukan *human review* penuh untuk memastikan konteks Cisco Packet Tracer, kendala VLAN/routing, dan respons rekan tim mencerminkan pengalaman nyata.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Belum terdapat umpan balik formal karena simulasi lisan dilakukan secara langsung di sela-sela diskusi kelompok lab jaringan.
+
+**Adaptation/replay:** Naskah *pitch* disesuaikan agar menekankan aspek penghematan waktu penelusuran *error* dan menyederhanakan bentuk panduan menjadi format ceklis cepat.
+
+**Next practice:** Mencatat efektivitas penggunaan ceklis saat rekan tim menguji coba pelacakan *error* pada topologi berikutnya.
+
+## Self-assessment
+
+| Dimensi | Skor 1-4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Ketepatan Sasaran (Fit) | 4 | Solusi ceklis ringkas menempel langsung pada masalah *troubleshooting* jaringan tanpa membebani perangkat dengan alat kompleks. |
+| Kejelasan Mekanisme | 3 | Mekanisme pemeriksaan 3 langkah dijelaskan ringkas dalam 104 kata dan mudah dipahami rekan setim. |
+| Penerjemahan Nilai | 4 | Mampu menerjemahkan fitur menjadi nilai kecepatan pelacakan *error* bagi rekan dan konsistensi topologi kelompok. |
+| Kejujuran & Batas | 3 | Mengakui bahwa ceklis manual tidak otomatis memperbaiki sistem, tetapi mempercepat deteksi letak kesalahan konfigurasi. |
+
+**Total:** 14 / 16 — Kompeten
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 16
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

@@ -1,7 +1,7 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
@@ -12,14 +12,178 @@ categories: [TAIDA, Attention]
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
-## Evidence wajib
+## Konteks performance
+**Tanggal dan setting:** Pengalaman terjadi dalam konteks pengerjaan Tugas Besar (Tubes) perkuliahan bersama kelompok. Dalam proses pengerjaan, terdapat anggota kelompok yang tidak menunjukkan perkembangan pekerjaan atau kurang aktif merespons koordinasi. Kondisi tersebut mendorong saya bersama anggota kelompok yang aktif untuk mengusulkan pembagian ulang pekerjaan kepada ketua kelompok agar bagian yang belum terselesaikan dapat ditangani bersama.
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+**Persons dan relationship:** Pihak yang terlibat adalah saya sebagai anggota kelompok, ketua kelompok yang bertanggung jawab terhadap koordinasi dan pembagian tugas, serta dosen pengampu yang memiliki tanggung jawab terhadap proses pembelajaran dan penilaian Tubes.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+**Objective dan initial state:** Objective saya adalah mengidentifikasi cara menyampaikan masalah ketidakseimbangan kontribusi dalam pengerjaan Tubes kepada pihak yang berbeda tanpa terkesan menyalahkan anggota tertentu.
+
+Initial state menunjukkan bahwa masalah tidak hanya berkaitan dengan pekerjaan yang belum selesai, tetapi juga koordinasi, pembagian tanggung jawab, dan bagaimana kontribusi setiap anggota dapat terlihat secara adil.
+
+## Identifikasi masalah kampus
+
+Masalah yang diangkat adalah ketidakseimbangan kontribusi dan beban kerja dalam pengerjaan Tugas Besar (Tubes) kelompok.
+
+Dalam proses pengerjaan, terdapat anggota yang belum memberikan perkembangan pekerjaan atau kurang merespons koordinasi meskipun sudah diingatkan. Akibatnya, anggota lain perlu mengambil alih bagian pekerjaan yang tertunda agar target penyelesaian Tubes tetap tercapai.
+
+Masalah ini tidak hanya berdampak pada penyelesaian tugas, tetapi juga pada pembagian beban kerja dan keterwakilan kontribusi masing-masing anggota dalam hasil akhir kelompok.
+
+## Pemetaan tiga pihak sasaran
+
+| Dimensi Analisis | Pihak 1: Pengguna (User) | Pihak 2: Pelaksana (Operator) | Pihak 3: Pengambil Keputusan (Decision Maker) |
+|---|---|---|---|
+|Siapa Perannya?| Saya dan anggota kelompok lain yang ikut mengerjakan Tubes serta merasakan dampak pekerjaan tambahan. | Ketua kelompok Tubes yang bertanggung jawab mengoordinasikan anggota dan memantau perkembangan pekerjaan. | Dosen pengampu mata kuliah yang menetapkan ketentuan dan melakukan penilaian Tubes. |
+|Apa Tujuannya?| Menyelesaikan Tubes dengan pembagian beban kerja yang adil dan tanggung jawab yang jelas. | Memastikan seluruh bagian Tubes selesai dan setiap anggota menjalankan tanggung jawabnya. | Memastikan tujuan pembelajaran tercapai dan penilaian mencerminkan hasil serta kontribusi mahasiswa. | 
+| Apa hambatan/Kendala Utamanya?| Waktu dan energi terbatas karena harus mengerjakan tanggung jawab sendiri sekaligus mengambil alih pekerjaan tambahan. | Kesulitan memantau progres dan menindaklanjuti anggota yang kurang merespons koordinasi. | Tidak selalu dapat mengamati proses pengerjaan dan kontribusi setiap anggota secara langsung. |
+| Di Mana Keadaan TAIDA Awalnya? | Aware. Sudah menyadari masalah karena mengalami langsung ketidakseimbangan beban kerja. | Aware. Berpotensi mengetahui masalah melalui proses koordinasi, tetapi belum tentu memiliki cara efektif untuk mengatasinya. | Unaware terhadap kondisi spesifik kelompok. Dosen mungkin mengetahui hasil akhir, tetapi belum tentu mengetahui ketidakseimbangan kontribusi selama pengerjaan. |
+
+## Tiga pitch perhatian
+
+Ketiga pitch menggunakan formula Versi Masalah, yaitu Observasi → Dampak → Periksa. Masalah yang disampaikan tetap sama, tetapi fokus relevansinya disesuaikan dengan kepentingan setiap pihak.
+
+**A. Pitch untuk Pihak 1: Pengguna (User)**
+
+Fokus relevansi: Kenyamanan, waktu, dan keseimbangan beban kerja anggota kelompok.
+
+Draf Pitch:
+
+"Dalam pengerjaan Tubes ini, beberapa bagian harus diambil alih anggota lain ketika progres pemilik tugas belum tersedia. Akibatnya, beban anggota yang aktif bertambah. Apakah pembagian beban kerja ini juga terasa tidak seimbang bagimu?"
+
+Analisis: Pitch ini menekankan pengalaman langsung anggota kelompok yang harus menanggung pekerjaan tambahan. Pertanyaan di akhir digunakan untuk memeriksa apakah ketidakseimbangan tersebut juga dirasakan oleh anggota lain.
+
+**B. Pitch untuk Pihak 2: Pelaksana (Operator)**
+
+Fokus relevansi: Beban koordinasi, pemantauan progres, dan kejelasan tanggung jawab.
+
+Draf Pitch:
+
+"Ketika progres anggota belum tersedia setelah diingatkan, ketua kelompok perlu menindaklanjuti sekaligus memastikan bagian Tubes tetap selesai. Kondisi ini menambah beban koordinasi. Apakah mekanisme pemantauan progres saat ini sudah membantumu mengidentifikasi bagian yang tertunda?"
+
+Analisis: Pitch ini mengarahkan perhatian ketua kelompok pada kesulitan mengelola progres dan memastikan penyelesaian pekerjaan. Pertanyaan penutup memeriksa apakah mekanisme koordinasi yang digunakan saat ini sudah cukup efektif.
+
+**C. Pitch untuk Pihak 3: Pengambil Keputusan (Decision Maker)**
+
+Fokus relevansi: Keadilan penilaian, evaluasi kontribusi individu, dan kualitas proses pembelajaran.
+
+Draf Pitch:
+
+"Dalam pengerjaan Tubes, bagian yang belum diselesaikan pemilik tugas dapat diambil alih anggota lain agar target kelompok tercapai. Akibatnya, hasil akhir belum tentu mencerminkan kontribusi individu. Apakah evaluasi kontribusi tiap anggota perlu menjadi pertimbangan?"
+
+Analisis: Pitch ini menekankan kemungkinan perbedaan antara hasil akhir kelompok dan kontribusi aktual setiap anggota. Pertanyaan penutup membuka ruang diskusi mengenai pentingnya mempertimbangkan kontribusi individu dalam evaluasi.
+
+## Evidence
+
+::: {.evidence-block}
+## Konteks kejadian
+
+Pada pertengahan pengerjaan Tugas Besar (Tubes), terdapat anggota kelompok yang belum menunjukkan perkembangan pada bagian tugas yang menjadi tanggung jawabnya. Kondisi tersebut berpotensi menghambat penyelesaian pekerjaan kelompok.
+
+Kronologi kejadian
+1. Saya bersama beberapa anggota kelompok yang aktif menyadari bahwa terdapat bagian pekerjaan yang belum diselesaikan oleh anggota yang bertanggung jawab.
+2. Melalui grup WhatsApp, saya bersama anggota aktif lainnya mengusulkan kepada ketua kelompok agar pekerjaan yang belum selesai dibagi ulang kepada anggota yang aktif.
+3. Ketua kelompok terlebih dahulu mempertimbangkan usulan tersebut melalui diskusi sebelum akhirnya menyetujuinya.
+4. Anggota kelompok yang aktif menyepakati pembagian ulang dan bersedia mengambil bagian pekerjaan tambahan.
+5. Setelah pembagian ulang dilakukan, seluruh bagian Tubes berhasil diselesaikan dan dikumpulkan tepat waktu.
+
+## Kontribusi pribadi
+
+Saya terlibat dalam mengusulkan pembagian ulang pekerjaan bersama anggota aktif lainnya. Kontribusi ini merupakan bentuk inisiatif untuk menyampaikan masalah dan mendorong solusi yang berorientasi pada tujuan bersama.
+
+## Hasil dan pembelajaran
+
+Kejadian ini menunjukkan bahwa penyampaian masalah secara terarah dapat mendorong diskusi dan menghasilkan kesepakatan. Saya belajar bahwa dalam situasi kelompok, perhatian perlu diarahkan pada masalah yang relevan bagi pihak terkait, disertai usulan penyelesaian yang realistis tanpa menyalahkan individu tertentu.
+
+**Catatan validitas evidence**
+
+Evidence ini disusun berdasarkan rekonstruksi pengalaman pribadi selama pengerjaan Tubes. Tidak tersedia dokumentasi percakapan atau screenshot pembagian tugas karena kejadian tersebut hanya dapat diingat kembali melalui pengalaman langsung. Oleh karena itu, kronologi digunakan sebagai refleksi pengalaman, bukan sebagai dokumentasi percakapan verbatim.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Simulasi lapangan dan umpan balik rekan
+
+Simulasi yang direncanakan adalah penyampaian pitch selama 90 detik kepada rekan kelas yang berperan sebagai masing-masing pihak sasaran.
+
+Urutan simulasi:
+
+1. Meminta izin kepada rekan sebelum memulai percakapan.
+2. Menyampaikan salah satu pitch dengan tenang dan jelas.
+3. Memberikan jeda untuk memperhatikan respons verbal maupun nonverbal.
+4. Tidak memaksa atau mendebat ketika rekan menunjukkan ketidaksetujuan.
+5. Meminta feedback berdasarkan respons yang benar-benar diamati.
+
+Catatan: Simulasi dan feedback aktual belum dilakukan dalam evidence yang tersedia. Oleh karena itu, catatan berikut belum diisi dan perlu dilengkapi setelah simulasi.
+
+**Catatan Umpan Balik Rekan 1 (untuk Pitch Pengguna):** Belum dilakukan. Perlu mencatat bagian pitch yang menarik perhatian, respons rekan, alasan respons tersebut, dan rekomendasi perbaikan.
+
+**Catatan Umpan Balik Rekan 2 (untuk Pitch Pelaksana):** Belum dilakukan. Perlu mencatat apakah pembahasan mengenai beban koordinasi dan pemantauan progres relevan bagi rekan yang berperan sebagai ketua kelompok.
+
+**Catatan Umpan Balik Rekan 3 (untuk Pitch Pengambil Keputusan):** Belum dilakukan. Perlu mencatat apakah isu keadilan penilaian dan kontribusi individu berhasil menarik perhatian rekan yang berperan sebagai dosen.
+
+## Refleksi mandiri
+
+**1. Analisis Respons: Isyarat verbal atau nonverbal apa yang paling jelas menunjukkan bahwa perhatian lawan bicara telah diperoleh?**
+
+Perhatian audiens dapat terlihat melalui respons verbal maupun nonverbal. Contohnya adalah kontak mata, anggukan, pertanyaan lanjutan, atau ketika audiens mulai menghubungkan masalah yang disampaikan dengan pengalaman mereka sendiri.
+
+Dalam konteks masalah Tubes, respons yang paling relevan adalah ketika audiens mulai membahas pembagian tugas, koordinasi kelompok, atau keadilan kontribusi. Namun, karena simulasi belum dilakukan, saya belum dapat menentukan isyarat mana yang benar-benar muncul selama penyampaian pitch.
+
+**2. Koreksi Asumsi: Asumsi awal apa yang ternyata perlu dikoreksi?**
+
+Awalnya saya menganggap bahwa masalah utama hanya terletak pada anggota kelompok yang tidak menyelesaikan tanggung jawabnya. Namun, ketika masalah dianalisis berdasarkan tiga pihak, saya menyadari bahwa setiap pihak memiliki sudut pandang dan kepentingan yang berbeda.
+
+Anggota kelompok lebih merasakan dampak beban kerja, Ketua kelompok berpotensi menghadapi tantangan koordinasi, sedangkan dosen memiliki keterbatasan dalam mengamati kontribusi individu secara langsung. Dengan demikian, masalah yang sama membutuhkan pendekatan komunikasi yang berbeda.
+
+**3. Pelajaran Etika: Bagaimana memastikan upaya mendapatkan perhatian tidak berubah menjadi interupsi atau manipulasi?**
+
+Saya perlu menyampaikan masalah berdasarkan fakta dan dampak yang dapat diamati, bukan menyerang karakter atau menyalahkan individu tertentu. Saya juga perlu menghindari penggunaan kalimat yang berlebihan, menakut-nakuti, atau memaksakan kesimpulan.
+
+Pertanyaan yang digunakan harus bersifat terbuka dan memberikan kesempatan kepada audiens untuk menyampaikan perspektifnya sendiri. Jika audiens tidak tertarik atau menolak melanjutkan percakapan, saya harus menghormati keputusan tersebut dan menjadikannya bahan evaluasi untuk memperbaiki pendekatan komunikasi.
+
+## Analisis Komunikasi
+|Elemen| Evidence dan Analisis|
+|---|---|
+|Person & Character| Saya mengidentifikasi tiga pihak dengan peran dan kepentingan berbeda, yaitu anggota kelompok yang terdampak, ketua kelompok yang mengelola koordinasi, dan dosen pengampu yang memiliki kewenangan penilaian. |
+|Objective & State | Tujuan saya adalah memperoleh perhatian terhadap masalah ketidakseimbangan kontribusi. Saya menyadari bahwa tingkat kesadaran dan kepentingan setiap pihak berbeda sehingga pendekatan komunikasi perlu disesuaikan. |
+|Repertoire & Language| Saya menggunakan formula Observasi → Dampak → Periksa. Bahasa untuk User berfokus pada beban kerja, Operator pada koordinasi, dan Decision Maker pada keadilan penilaian. |
+|Response & Adaptation| Saya menyiapkan tiga pendekatan berbeda berdasarkan kepentingan audiens. Namun, kemampuan membaca respons dan melakukan adaptasi secara langsung belum dapat dievaluasi karena simulasi belum dilakukan. |
+| Agreement & Action | Setiap pitch dirancang dengan pertanyaan konfirmasi untuk membuka diskusi dan memeriksa relevansi masalah. Dalam pengalaman nyata pengerjaan Tubes, usulan pembagian ulang disampaikan melalui grup WhatsApp dan menghasilkan kesepakatan setelah diskusi dengan ketua kelompok. |
+|Relationship Outcome| Saya berusaha menjaga hubungan profesional dengan menghindari tuduhan personal dan memusatkan pembahasan pada masalah pembagian tanggung jawab serta proses kerja kelompok. |
+
+## Penggunaan AI
+
+AI digunakan sebagai alat bantu dalam memetakan tiga pihak sasaran dan menyusun alternatif pitch berdasarkan satu masalah yang sama.
+
+Peran AI adalah membantu mengidentifikasi perbedaan tujuan, hambatan, dan kepentingan setiap pihak, serta mengevaluasi apakah setiap pitch telah memuat observasi, dampak, dan pertanyaan pemeriksaan dengan batas maksimal 45 kata.
+
+Saya tetap melakukan human review terhadap hasil yang diberikan AI dengan menyesuaikannya pada pengalaman nyata selama pengerjaan Tubes. AI tidak digunakan untuk menciptakan fakta, mengarang respons audiens, atau menyimpulkan bahwa simulasi telah berhasil dilakukan.
+
+Accuracy dijaga dengan menggunakan situasi yang benar-benar dialami dan menghindari angka atau klaim yang tidak memiliki evidence. Privacy dijaga dengan tidak menyebutkan identitas anggota kelompok. Authority tetap berasal dari pemahaman saya terhadap situasi pengerjaan Tubes dan kepentingan masing-masing pihak, bukan semata-mata dari output AI.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Belum terdapat feedback aktual dari rekan karena simulasi 90 detik belum dilakukan. Feedback akan dicatat menggunakan format berbasis bukti sesuai respons verbal maupun nonverbal yang benar-benar diamati.
+
+**Adaptation/replay:** Saya telah menyesuaikan ketiga pitch berdasarkan perbedaan kepentingan sasaran. Pitch untuk User menekankan dampak terhadap beban kerja, pitch untuk Operator menekankan koordinasi dan pemantauan progres, sedangkan pitch untuk Decision Maker menekankan keadilan evaluasi kontribusi individu.
+
+**Next practice:** Saya akan melakukan simulasi ketiga pitch, mencatat respons setiap audiens, dan memperbaiki kalimat pembuka atau pertanyaan pemeriksaan berdasarkan feedback yang diterima. Saya juga akan berlatih menghentikan atau mengubah pendekatan secara sopan ketika audiens menunjukkan ketidaknyamanan atau ketidaktertarikan.
+
+## Self-assessment
+|Dimensi| Skor 1-4| Evidence singkat|
+|---|---|---|
+|Ketepatan Sasaran| 4 |Saya memetakan tiga pihak berdasarkan peran, tujuan, hambatan, dan keadaan TAIDA awal yang berbeda.|
+|Kualitas Pembuka (Pitch)| 3 |Ketiga pitch ringkas, tidak melebihi 45 kata, dan memiliki observasi, dampak, serta pertanyaan pemeriksaan yang relevan. Namun, efektivitasnya belum diuji melalui simulasi.|
+|Membaca Respons & Adaptasi| 2 |Saya telah menyiapkan pendekatan berbeda untuk setiap pihak, tetapi belum memiliki evidence respons verbal maupun nonverbal dari simulasi langsung. |
+|Etika Komunikasi| 4 | Saya menggunakan fakta dan dampak yang dapat diamati, menghindari tuduhan personal, serta memberikan kebebasan kepada audiens untuk menyetujui atau menolak pembahasan. |
+
+**Total:** 13 / 16 — Kompeten
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 16
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
+
+
