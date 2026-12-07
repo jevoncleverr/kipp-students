@@ -1,25 +1,486 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
-## Kompetensi target
+# AI-Mediated Communication Design
+## Merancang Kopilot AI untuk Koordinasi Akademik
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+**Nama:** Jevon Cleverivello Aritonang  
+**Program Studi:** Sistem dan Teknologi Informasi — Institut Teknologi Bandung  
+**Domain komunikasi:** Rekan kerja dan pelanggan (konteks akademik/kolaborasi kelompok)  
+**Kasus:** Penggunaan AI untuk membantu menyusun pesan koordinasi tugas kelompok.
 
-## Evidence wajib
+> **Catatan metodologis:** Kasus, identitas anggota, percakapan, dan output AI pada dokumen ini merupakan simulasi akademik. Bagian tersebut digunakan untuk menunjukkan rancangan penggunaan AI, bukan mengklaim adanya percakapan atau pengalaman nyata.
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+---
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## 1. Identitas Pengguna dan Konteks Komunikasi
 
-{{< include ../includes/evidence-template.md >}}
+### 1.1 Situasi Komunikasi
+
+Dalam pengerjaan tugas kelompok, koordinasi merupakan salah satu faktor yang memengaruhi kelancaran kerja sama. Anggota kelompok dapat memiliki jadwal, tanggung jawab, dan pemahaman yang berbeda terhadap pembagian pekerjaan.
+
+Tantangan komunikasi dapat muncul ketika:
+- pembagian tugas belum dipahami secara merata;
+- terdapat anggota yang belum memberikan perkembangan pekerjaan;
+- jadwal pengerjaan saling berbenturan;
+- informasi tersebar di beberapa percakapan;
+- kelompok membutuhkan kesepakatan mengenai langkah berikutnya.
+
+Dalam situasi tersebut, AI dapat membantu menyusun pesan koordinasi yang lebih terstruktur. Namun, AI tidak boleh mengambil alih keputusan mengenai pembagian tanggung jawab, penilaian kontribusi, atau hubungan antaranggota.
+
+### 1.2 Persons dan Characters
+
+Untuk menjaga privasi, identitas dalam simulasi ini menggunakan nama samaran.
+
+| Person | Character dan peran | Kebutuhan | State dalam simulasi |
+|---|---|---|---|
+| Jevon | Koordinator kelompok | Memastikan pekerjaan terarah dan pembagian tugas jelas | Ingin menyampaikan pengingat tanpa terkesan menyalahkan |
+| Anggota A | Penanggung jawab materi | Membutuhkan kejelasan ruang lingkup pekerjaan | Masih menyelesaikan bagian materi |
+| Anggota B | Penanggung jawab desain | Membutuhkan kepastian format dan tenggat | Menunggu materi untuk mulai mendesain |
+| Anggota C | Penanggung jawab integrasi | Membutuhkan file dari anggota lain | Belum dapat menyelesaikan integrasi |
+
+**Penting:** State tersebut adalah kondisi dalam skenario simulasi. Dalam situasi nyata, kondisi setiap anggota perlu dikonfirmasi langsung dan tidak boleh disimpulkan hanya dari keterlambatan respons.
+
+### 1.3 Analisis Tiga Lapis Komunikasi
+
+**A. Pribadi — Dignity and History**
+
+Setiap anggota merupakan individu yang memiliki tanggung jawab, keterbatasan waktu, dan kondisi masing-masing. Keterlambatan pekerjaan tidak otomatis menunjukkan bahwa seseorang tidak peduli atau tidak bertanggung jawab.
+
+Sejarah kerja sama, janji sebelumnya, dan kesepakatan kelompok harus dihormati. AI tidak mengetahui keseluruhan sejarah tersebut kecuali informasi yang diberikan, dan informasi yang diberikan pun belum tentu lengkap.
+
+**B. Kepribadian — Trends**
+
+Untuk keperluan simulasi, terdapat beberapa kecenderungan komunikasi:
+
+- Koordinator: cenderung langsung dan berorientasi pada penyelesaian.
+- Anggota A: membutuhkan instruksi yang jelas.
+- Anggota B: berorientasi pada visual dan hasil akhir.
+- Anggota C: berorientasi pada urutan kerja dan ketergantungan tugas.
+
+Kecenderungan ini hanya digunakan untuk menyesuaikan kebutuhan komunikasi, bukan untuk memberikan label kepribadian atau menilai karakter seseorang.
+
+**C. Peran Naratif — Human Role**
+
+Saya berperan sebagai **koordinator yang tegas, terbuka, dan adil**.
+
+Tanggung jawab saya:
+1. Menjelaskan kondisi pekerjaan berdasarkan informasi yang terverifikasi.
+2. Mendengarkan kendala setiap anggota.
+3. Menentukan langkah koordinasi bersama.
+4. Menghindari tuduhan atau asumsi pribadi.
+5. Memastikan keputusan akhir disepakati oleh anggota yang terlibat.
+
+Tanggung jawab tersebut tidak dapat dialihkan kepada AI.
+
+---
+
+## 2. Objective dan TAIDA Map
+
+### 2.1 Communication Objective
+
+Tujuan utama komunikasi adalah memperoleh kejelasan perkembangan tugas dan menyepakati langkah berikutnya tanpa merusak hubungan antaranggota.
+
+| Dimensi | Kondisi yang diinginkan |
+|---|---|
+| Task objective | Setiap anggota memahami tanggung jawab dan tenggat |
+| Relationship objective | Komunikasi tetap saling menghargai |
+| Learning objective | Anggota belajar memberikan update secara transparan |
+| Action objective | Kelompok menyepakati langkah kerja berikutnya |
+
+### 2.2 TAIDA Map
+
+| Tahap | Kondisi awal | Intervensi komunikasi | Kondisi yang diharapkan |
+|---|---|---|---|
+| Target | Anggota memiliki tanggung jawab berbeda | Mengidentifikasi pihak yang membutuhkan koordinasi | Semua anggota memahami konteks |
+| Attention | Sebagian anggota belum mengetahui ketergantungan pekerjaan | Menjelaskan progres dan pekerjaan yang saling berkaitan | Anggota memahami urgensi koordinasi |
+| Interest | Anggota membutuhkan informasi yang lebih jelas | Menyampaikan pembagian pekerjaan dan kebutuhan bantuan | Anggota memahami langkah yang diperlukan |
+| Desire | Belum ada kepastian penyelesaian | Mengajak anggota menyampaikan kendala dan pilihan solusi | Anggota bersedia menyepakati langkah |
+| Action | Update dan tindak lanjut belum terstruktur | Menyepakati tugas, penanggung jawab, dan tenggat | Ada rencana kerja yang jelas |
+
+**Primary action:** Setiap anggota memberikan pembaruan status dan menyepakati langkah kerja berikutnya.
+
+AI hanya membantu memperjelas komunikasi. AI tidak boleh menentukan bahwa seorang anggota harus menerima tugas tambahan tanpa persetujuannya.
+
+---
+
+## 3. Instrumen I — Matriks Risiko AI
+
+Saya menggunakan pendekatan tiga tingkat risiko untuk menentukan seberapa jauh AI boleh dilibatkan.
+
+| Tingkat | Contoh situasi | Peran AI | Batas |
+|---|---|---|---|
+| Hijau | Merapikan format, membuat agenda, memperbaiki tata bahasa | Dapat membantu secara luas | Output tetap diperiksa |
+| Kuning | Menyusun pesan koordinasi, merangkum diskusi, menyusun alternatif penyelesaian | Membantu sebagai copilot | Human review wajib |
+| Merah | Permintaan maaf personal, konflik sensitif, penilaian karakter, keputusan etis | Tidak digunakan untuk menggantikan komunikasi manusia | Manusia menangani komunikasi dan keputusan secara langsung |
+
+### Penilaian Kasus
+
+Kasus koordinasi tugas kelompok berada pada tingkat **kuning**.
+
+Alasannya:
+- Pesan melibatkan beberapa orang dan pembagian tanggung jawab.
+- Nada pesan dapat memengaruhi hubungan kelompok.
+- Informasi yang digunakan dapat belum lengkap.
+- AI dapat menghasilkan kalimat yang terdengar menyalahkan atau terlalu formal.
+- Keputusan mengenai tanggung jawab tetap memerlukan kesepakatan manusia.
+
+Karena itu, AI hanya digunakan untuk membantu struktur dan alternatif bahasa. Pesan akhir harus diperiksa dan disetujui oleh pengirim.
+
+---
+
+## 4. Instrumen II — Spesifikasi Kopilot Komunikasi
+
+### 4.1 AI Role
+
+<badge color="success">Dipilih: Copilot</badge>
+
+AI digunakan sebagai copilot untuk:
+- menyusun struktur pesan;
+- memperjelas informasi;
+- memberikan beberapa alternatif nada komunikasi;
+- mengidentifikasi kalimat yang berpotensi menimbulkan salah paham;
+- memeriksa apakah pesan memiliki tindakan yang jelas.
+
+AI tidak digunakan untuk:
+- menentukan siapa yang bersalah;
+- menilai karakter anggota;
+- membuat janji atas nama anggota;
+- menentukan pembagian tugas secara sepihak;
+- mengirim pesan tanpa persetujuan manusia.
+
+### 4.2 Data Minimum
+
+Informasi yang diberikan kepada AI dibatasi pada:
+- konteks umum tugas kelompok;
+- pembagian peran menggunakan nama samaran;
+- status pekerjaan yang relevan;
+- tenggat yang telah disepakati dalam skenario;
+- tujuan komunikasi.
+
+Informasi yang tidak diberikan:
+- nomor telepon;
+- alamat email pribadi;
+- percakapan pribadi yang tidak relevan;
+- informasi kesehatan atau keluarga anggota;
+- kata sandi dan kredensial;
+- dokumen internal yang bersifat rahasia.
+
+### 4.3 Kewenangan AI
+
+| Aktivitas | Kewenangan |
+|---|---|
+| Membantu membuat kerangka pesan | Diizinkan |
+| Memberikan alternatif wording | Diizinkan |
+| Memeriksa kejelasan dan nada | Diizinkan |
+| Menyimpulkan karakter anggota | Tidak diizinkan |
+| Menetapkan pembagian tugas | Tidak diizinkan |
+| Mengubah tenggat tanpa kesepakatan | Tidak diizinkan |
+| Mengirim pesan otomatis | Tidak diizinkan |
+| Menangani konflik personal | Tidak diizinkan |
+
+### 4.4 Human Authority
+
+Saya tetap memegang kewenangan untuk:
+1. Menentukan apakah pesan perlu dikirim.
+2. Memastikan informasi yang digunakan benar.
+3. Menyesuaikan bahasa dengan sejarah hubungan.
+4. Memutuskan apakah hasil AI sesuai dengan nilai kelompok.
+5. Bertanggung jawab atas pesan yang dikirim.
+
+---
+
+## 5. Instrumen III — Prompt dan Output AI
+
+### 5.1 Prompt yang Digunakan
+
+Prompt berikut merupakan rancangan simulasi penggunaan AI sebagai copilot.
+
+**Prompt:**
+
+> Bertindaklah sebagai asisten komunikasi akademik yang membantu saya menyusun pesan koordinasi tugas kelompok.
+>
+> Konteks:
+> - Saya berperan sebagai koordinator kelompok.
+> - Anggota kelompok memiliki tanggung jawab materi, desain, dan integrasi.
+> - Beberapa pekerjaan saling bergantung.
+> - Saya ingin meminta pembaruan progres dan memastikan langkah berikutnya jelas.
+>
+> Tujuan:
+> 1. Membuat pesan yang jelas dan tidak bertele-tele.
+> 2. Menjaga nada tetap tegas tetapi menghargai anggota.
+> 3. Menghindari tuduhan, asumsi, dan penilaian karakter.
+> 4. Meminta setiap anggota memberikan update dan menyampaikan kendala.
+> 5. Menjelaskan tindakan berikutnya tanpa membuat keputusan sepihak.
+>
+> Batasan:
+> - Jangan mengarang progres pekerjaan.
+> - Jangan membuat tenggat baru.
+> - Jangan menyimpulkan bahwa anggota tidak bertanggung jawab.
+> - Jangan menggunakan bahasa manipulatif atau mengancam.
+> - Jangan mengirim pesan secara otomatis.
+>
+> Berikan satu draf pesan dan jelaskan bagian yang perlu saya verifikasi sebelum mengirimkannya.
+
+### 5.2 Simulated AI Output
+
+**Draf yang dihasilkan AI:**
+
+> Halo semuanya! Aku ingin memastikan progres tugas kita tetap berjalan sesuai rencana.
+>
+> Boleh minta masing-masing anggota memberikan update singkat mengenai bagian yang sedang dikerjakan, bagian yang sudah selesai, dan kendala yang mungkin sedang dihadapi?
+>
+> Karena beberapa bagian saling berkaitan, kita perlu memastikan materi, desain, dan integrasi dapat berjalan dengan koordinasi yang baik.
+>
+> Kalau ada kendala atau membutuhkan bantuan, silakan disampaikan agar kita bisa mencari solusi bersama. Setelah mendapatkan update dari semuanya, kita bisa menentukan langkah berikutnya.
+>
+> Terima kasih atas kerja samanya!
+
+### 5.3 Evaluasi Output AI
+
+| Aspek | Hasil evaluasi | Keputusan |
+|---|---|---|
+| Kejelasan | Tujuan pesan cukup jelas | Dipertahankan |
+| Nada | Sopan dan tidak menyalahkan | Dipertahankan |
+| Akurasi | Tidak menyebut progres yang belum diverifikasi | Dipertahankan |
+| Action | Meminta update, tetapi belum memiliki format yang spesifik | Diperbaiki |
+| Authority | Tidak menentukan tugas secara sepihak | Dipertahankan |
+| Relationship | Mengundang anggota menyampaikan kendala | Dipertahankan |
+
+AI menghasilkan draf yang cukup baik sebagai titik awal, tetapi belum sepenuhnya operasional karena belum menjelaskan format update yang diharapkan.
+
+---
+
+## 6. Human Revision
+
+### 6.1 Revisi oleh Manusia
+
+Saya mengubah pesan AI agar permintaan pembaruan lebih konkret dan mudah ditindaklanjuti.
+
+**Versi akhir hasil revisi manusia:**
+
+> Halo semuanya! Aku mau memastikan progres tugas kita tetap terkoordinasi dengan baik.
+>
+> Boleh minta masing-masing update tiga hal berikut?
+>
+> 1. Bagian yang sudah selesai.
+> 2. Bagian yang masih dikerjakan.
+> 3. Kendala atau bantuan yang dibutuhkan.
+>
+> Karena bagian materi, desain, dan integrasi saling berkaitan, update dari masing-masing orang akan membantu kita menentukan prioritas pekerjaan berikutnya.
+>
+> Kalau ada bagian yang belum sesuai rencana, tidak apa-apa, langsung disampaikan saja supaya kita bisa mencari solusi bersama.
+>
+> Terima kasih semuanya!
+
+### 6.2 Perbandingan AI Output dan Human Revision
+
+| Aspek | Output AI | Revisi manusia |
+|---|---|---|
+| Struktur | Pesan umum | Memiliki tiga poin update |
+| Kejelasan | Meminta perkembangan | Menjelaskan informasi yang perlu diberikan |
+| Nada | Sopan | Sopan dan lebih natural |
+| Action | Menunggu update | Memberikan format respons yang jelas |
+| Relasi | Mengajak mencari solusi | Menegaskan bahwa kendala boleh disampaikan |
+
+### 6.3 Mengapa Revisi Diperlukan?
+
+AI dapat menghasilkan pesan yang secara tata bahasa benar, tetapi belum tentu sesuai dengan kebiasaan komunikasi kelompok.
+
+Saya melakukan revisi karena:
+- pesan perlu lebih spesifik;
+- format update harus mudah diikuti;
+- gaya bahasa perlu terasa alami;
+- tujuan koordinasi harus terlihat jelas;
+- pesan tidak boleh memberikan kesan bahwa anggota sedang diinterogasi.
+
+**Prinsip utama:** AI membantu menghasilkan alternatif bahasa, tetapi manusia menentukan apakah bahasa tersebut sesuai dengan hubungan dan konteks sebenarnya.
+
+---
+
+## 7. Instrumen IV — Privacy, Authority, dan Risk Review
+
+### 7.1 Privacy Review
+
+| Potensi risiko | Dampak | Mitigasi |
+|---|---|---|
+| Memasukkan percakapan pribadi anggota | Informasi pribadi dapat terekspos | Menggunakan ringkasan dan data minimum |
+| Memasukkan dokumen internal | Informasi kelompok dapat tersebar di luar konteks | Menghindari unggahan dokumen rahasia |
+| Menggunakan identitas asli | Identitas anggota tidak diperlukan untuk tugas | Menggunakan nama samaran |
+| Memasukkan asumsi tentang anggota | AI dapat menghasilkan kesimpulan bias | Hanya memberikan fakta yang relevan |
+
+### 7.2 Authority Review
+
+| Keputusan | Pemegang kewenangan |
+|---|---|
+| Menentukan isi pesan | Manusia |
+| Menentukan pembagian pekerjaan | Anggota kelompok |
+| Menentukan tenggat | Kesepakatan kelompok |
+| Menilai apakah informasi benar | Manusia berdasarkan bukti |
+| Menyarankan alternatif wording | AI |
+| Mengirim pesan | Manusia |
+| Menangani konflik personal | Manusia |
+
+### 7.3 Risk Review
+
+| Risiko | Contoh | Mitigasi |
+|---|---|---|
+| Hallucination | AI menambahkan progres yang tidak pernah disebutkan | Verifikasi setiap fakta |
+| Profiling | AI menyimpulkan anggota malas atau tidak peduli | Melarang penilaian karakter |
+| Manipulation | AI menyarankan kalimat yang menekan anggota | Menggunakan bahasa terbuka |
+| Loss of authenticity | Pesan terlalu formal dan terasa bukan suara pengirim | Revisi menggunakan gaya komunikasi sendiri |
+| Dependency | Selalu membutuhkan AI untuk pesan sederhana | Tetap berlatih menyusun pesan mandiri |
+| Privacy leakage | Informasi pribadi masuk ke prompt | Data minimization |
+| Authority error | AI menetapkan tugas atau tenggat sendiri | Keputusan tetap pada manusia |
+
+### 7.4 Stop Condition
+
+Penggunaan AI harus dihentikan dan komunikasi dialihkan sepenuhnya kepada manusia jika:
+- terjadi konflik personal yang membutuhkan klarifikasi langsung;
+- terdapat informasi sensitif yang tidak dapat diproses secara aman;
+- AI mulai memberikan penilaian terhadap karakter seseorang;
+- muncul keputusan yang membutuhkan persetujuan anggota;
+- pesan berpotensi memperburuk hubungan;
+- hasil AI tidak dapat diverifikasi.
+
+---
+
+## 8. Mengapa Tidak Menggunakan Lebih Banyak AI?
+
+Meskipun AI dapat membantu berbagai bagian komunikasi, saya sengaja membatasi penggunaannya pada tahap penyusunan dan pemeriksaan draf.
+
+Ada beberapa alasan:
+
+**1. Konteks hubungan tidak sepenuhnya diketahui AI.**
+
+AI tidak mengetahui seluruh pengalaman, dinamika, dan sejarah hubungan antaranggota. Karena itu, AI tidak dapat menentukan nada yang paling tepat secara mutlak.
+
+**2. Komunikasi membutuhkan kehadiran manusia.**
+
+Anggota kelompok perlu merasa didengarkan secara langsung, terutama ketika menyampaikan kendala atau kesulitan.
+
+**3. Keputusan harus memiliki pemilik yang jelas.**
+
+AI tidak memiliki tanggung jawab atas pembagian pekerjaan, tenggat, dan dampak keputusan terhadap anggota.
+
+**4. Ketergantungan dapat mengurangi kompetensi komunikasi.**
+
+Jika setiap pesan selalu dibuat oleh AI, kemampuan manusia untuk menyampaikan pendapat, menyelesaikan perbedaan, dan membangun hubungan dapat melemah.
+
+**5. Efisiensi bukan satu-satunya tujuan.**
+
+Pesan yang lebih cepat dibuat belum tentu menghasilkan komunikasi yang lebih baik. Kualitas hubungan dan kejelasan kesepakatan tetap lebih penting.
+
+Dengan demikian, penggunaan AI yang proporsional lebih bermanfaat dibandingkan mendelegasikan seluruh komunikasi kepada sistem otomatis.
+
+---
+
+## 9. Evaluasi Task dan Relationship
+
+Evaluasi dilakukan melalui dua jalur yang berbeda.
+
+### 9.1 Task Evaluation
+
+| Indikator | Pertanyaan evaluasi | Target |
+|---|---|---|
+| Clarity | Apakah pesan mudah dipahami? | Anggota memahami permintaan update |
+| Completeness | Apakah informasi yang diminta cukup? | Anggota mengetahui tiga poin yang harus dijawab |
+| Actionability | Apakah langkah berikutnya jelas? | Anggota dapat memberikan update |
+| Accuracy | Apakah pesan sesuai kondisi sebenarnya? | Tidak ada informasi yang dikarang |
+
+### 9.2 Relationship Evaluation
+
+| Indikator | Pertanyaan evaluasi | Target |
+|---|---|---|
+| Respect | Apakah pesan menghargai anggota? | Tidak menyalahkan atau merendahkan |
+| Trust | Apakah anggota merasa aman menyampaikan kendala? | Terbuka untuk berdiskusi |
+| Authenticity | Apakah pesan tetap mencerminkan pengirim? | Tidak terasa seperti pesan otomatis |
+| Participation | Apakah anggota memiliki ruang untuk merespons? | Semua pihak dapat menyampaikan pendapat |
+
+### 9.3 Rencana Pengujian
+
+Rancangan pesan dapat diuji kepada anggota kelompok atau rekan yang memahami konteks kerja kelompok.
+
+Pertanyaan evaluasi:
+1. Apakah tujuan pesan dapat dipahami dengan cepat?
+2. Apakah permintaan update cukup spesifik?
+3. Apakah nada pesan terasa terlalu memerintah?
+4. Apakah anggota memiliki ruang untuk menjelaskan kendala?
+5. Apakah pesan terdengar alami jika dikirim oleh koordinator?
+
+**Status pengujian:** Belum dilakukan dalam dokumen simulasi ini.
+
+Hasil evaluasi aktual harus dicatat setelah pesan benar-benar diuji atau digunakan.
+
+---
+
+## 10. Pernyataan Transparansi AI
+
+Dalam simulasi ini, AI digunakan sebagai copilot untuk membantu menyusun struktur dan alternatif bahasa pesan koordinasi.
+
+AI tidak digunakan untuk menentukan pembagian tugas, menilai anggota, atau mengambil keputusan atas nama kelompok.
+
+Isi akhir telah melalui revisi manusia. Keputusan mengenai penggunaan pesan, ketepatan informasi, dan dampak komunikasinya tetap menjadi tanggung jawab pengirim.
+
+**Pernyataan:**
+
+"Draf komunikasi ini dirancang dengan bantuan AI sebagai copilot untuk memperjelas struktur dan bahasa. Isi akhir, keputusan komunikasi, dan tanggung jawab atas pesan tetap berada pada manusia."
+
+---
+
+## 11. Reflection
+
+Melalui tugas ini, saya memahami bahwa penggunaan AI dalam komunikasi tidak hanya berkaitan dengan kemampuan menghasilkan teks, tetapi juga berkaitan dengan batas kewenangan dan tanggung jawab manusia.
+
+Dalam koordinasi akademik, AI dapat membantu menyusun pesan yang lebih terstruktur, mengurangi ambiguitas, dan memberikan alternatif bahasa. Namun, AI tidak memiliki pengalaman langsung mengenai hubungan antaranggota. AI juga tidak dapat memastikan kondisi seseorang hanya dari sedikit informasi yang diberikan.
+
+Saya menyadari bahwa komunikasi yang efektif tidak selalu berarti komunikasi yang paling cepat atau paling rapi. Terkadang, manusia perlu mendengarkan, mengklarifikasi, dan memahami situasi sebelum menentukan respons.
+
+Hal yang paling penting bagi saya adalah mempertahankan kemampuan komunikasi pribadi. Saya tidak ingin menjadikan AI sebagai pengganti kemampuan menyampaikan pendapat atau menyelesaikan masalah. Sebaliknya, AI seharusnya membantu saya memperluas pilihan dan meningkatkan kualitas keputusan.
+
+Sebagai mahasiswa Sistem dan Teknologi Informasi, saya perlu memahami bahwa teknologi bukan hanya persoalan efisiensi. Penggunaan teknologi juga harus mempertimbangkan manusia yang terdampak oleh sistem tersebut.
+
+### Personal Commitment
+
+Saya berkomitmen untuk menggunakan AI sebagai alat bantu yang meningkatkan kompetensi komunikasi, bukan sebagai pengganti tanggung jawab manusia.
+
+Saya akan memastikan setiap penggunaan AI memiliki tujuan yang jelas, data yang proporsional, kewenangan yang terbatas, serta pemeriksaan manusia sebelum hasilnya digunakan.
+
+---
+
+## 12. Checklist Evidence Wajib
+
+- [x] Persons, characters, objective, dan state.
+- [x] AI role dan alasan pemilihan.
+- [x] Prompt penggunaan AI.
+- [x] Simulasi output AI.
+- [x] Human revision dan alasan revisi.
+- [x] Privacy review.
+- [x] Authority boundary.
+- [x] Risk review.
+- [x] Stop condition.
+- [x] Alasan tidak menggunakan lebih banyak AI.
+- [x] Human responsibility dan transparency statement.
+- [ ] Bukti percobaan prompt aktual.
+- [ ] Bukti revisi berdasarkan output aktual.
+- [ ] Feedback dari pengguna atau rekan.
+- [ ] Evaluasi dampak komunikasi aktual.
+
+**Status akhir:** Rancangan AI-mediated communication telah disusun. Validasi menggunakan interaksi nyata dan bukti penggunaan AI masih perlu dilengkapi.
+
+---
+
+## Kesimpulan
+
+AI dapat membantu manusia berkomunikasi dengan lebih terstruktur, tetapi tidak dapat mengambil alih tanggung jawab relasional.
+
+Dalam kasus koordinasi akademik, peran copilot merupakan pilihan yang proporsional karena AI membantu pekerjaan teknis tanpa mengambil alih keputusan manusia.
+
+**Use AI to increase human competence. Keep authority explicit. Keep relationship-critical communication human-owned.**

@@ -1,10 +1,20 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
+categories: [Negotiation, Stakeholder]
+---
+
+---
+title: "Multi-Person Negotiation Challenge"
+week: 11
+status: "Dalam pengerjaan"
+self_score: "—"
+assessor_score: "—"
+description: "Analisis stakeholder, multi-state TAIDA, position–interest, options, trade-offs, negotiation, agreement, dan relationship review melalui simulasi modernisasi sistem layanan kantin kampus."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -12,14 +22,182 @@ categories: [Negotiation, Stakeholder]
 
 Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
 
-## Evidence wajib
+## 1. Konteks dan Tujuan Negosiasi
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+Studi kasus yang digunakan adalah **Modernisasi Sistem Layanan Kantin Kampus**, yaitu gagasan penerapan sistem pemesanan dan pembayaran digital untuk mengurangi antrean, meningkatkan efisiensi transaksi, dan membantu pengelolaan operasional kantin.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Dalam pelaksanaannya, terdapat beberapa pihak yang memiliki kebutuhan dan kepentingan berbeda. Mahasiswa menginginkan layanan yang cepat, pemilik warung ingin menjaga kelancaran pendapatan, kasir khawatir terhadap perubahan pekerjaan, tim teknis memperhatikan keandalan sistem, sedangkan manajemen kampus mengutamakan efisiensi dan akuntabilitas.
 
-{{< include ../includes/evidence-template.md >}}
+Tujuan negosiasi bukan membuat semua pihak memiliki pendapat yang sama, melainkan menghasilkan tindakan bersama yang dapat diterima dengan mempertimbangkan kebutuhan dan keterbatasan masing-masing pihak.
+
+## 2. Stakeholder Person Map dan Multi-State TAIDA
+
+| Stakeholder | Character dan Objective | Position | Interest | Constraint dan Authority | State Awal |
+|---|---|---|---|---|---|
+| Mahasiswa | Pengguna yang mengutamakan kecepatan layanan | Semua pemesanan harus digital dan cepat | Mengurangi waktu antre dan memperoleh kepastian pesanan | Memiliki keterbatasan uang saku dan koneksi internet; dapat memilih menggunakan atau tidak menggunakan sistem | Interest |
+| Pemilik warung | Pelaku usaha yang mengutamakan keberlangsungan bisnis | Tetap menggunakan pembayaran tunai | Menjaga arus kas dan menghindari gangguan operasional | Memiliki keterbatasan modal dan waktu; berwenang menyetujui penggunaan sistem di warungnya | Attention |
+| Tim teknis | Pengembang yang mengutamakan keandalan sistem | Sistem harus diuji sebelum diluncurkan penuh | Menjaga keamanan data, stabilitas, dan kemudahan pemeliharaan | Terbatas oleh waktu pengembangan dan kapasitas server; memiliki kewenangan teknis | Desire |
+| Manajemen kampus | Pengelola yang mengutamakan efisiensi dan tata kelola | Sistem harus mendukung transparansi transaksi | Meningkatkan kualitas layanan dan akuntabilitas | Terikat kebijakan kampus; memiliki kewenangan persetujuan kebijakan | Attention |
+| Kasir | Pelaksana layanan yang terdampak perubahan sistem | Menolak otomatisasi yang menghilangkan pekerjaan manual | Mempertahankan pekerjaan dan memperoleh kepastian peran | Belum terbiasa dengan teknologi; tidak memiliki kewenangan menentukan kebijakan sistem | Target |
+
+### Analisis Multi-State TAIDA
+
+Setiap stakeholder memiliki kondisi awal yang berbeda sehingga pendekatan komunikasi perlu disesuaikan.
+
+- **Mahasiswa — Interest:** Sudah tertarik dengan pemesanan digital, tetapi membutuhkan bukti bahwa sistem benar-benar mempercepat layanan.
+- **Pemilik warung — Attention:** Menyadari adanya masalah antrean, tetapi masih mempertimbangkan risiko terhadap arus kas dan operasional.
+- **Tim teknis — Desire:** Menginginkan sistem segera dikembangkan, tetapi perlu memastikan keamanan dan kesiapan infrastruktur.
+- **Manajemen kampus — Attention:** Menyadari manfaat digitalisasi, tetapi membutuhkan pertimbangan kebijakan dan dampak terhadap seluruh pihak.
+- **Kasir — Target:** Merasa terancam oleh otomatisasi dan membutuhkan ruang untuk menyampaikan kekhawatirannya.
+
+Perbedaan state tersebut menunjukkan bahwa satu pendekatan komunikasi tidak dapat digunakan untuk seluruh stakeholder. Mahasiswa membutuhkan bukti manfaat, pemilik warung membutuhkan jaminan operasional, sedangkan kasir membutuhkan kepastian mengenai peran dan keberlanjutan pekerjaannya.
+
+## 3. Position–Interest Analysis
+
+| Stakeholder | Position | Underlying Interest |
+|---|---|---|
+| Mahasiswa | Seluruh pemesanan harus digital | Mengurangi antrean dan memperoleh kepastian waktu |
+| Pemilik warung | Tetap menggunakan pembayaran tunai | Menjaga arus kas dan menghindari gangguan pendapatan |
+| Tim teknis | Sistem harus stabil sebelum digunakan | Menjaga keamanan dan keandalan teknologi |
+| Manajemen kampus | Sistem harus transparan dan terkontrol | Meningkatkan efisiensi dan akuntabilitas |
+| Kasir | Menolak otomatisasi penuh | Mempertahankan pekerjaan dan merasa dihargai |
+
+### Common Ground
+
+Meskipun memiliki posisi yang berbeda, seluruh stakeholder memiliki kepentingan yang dapat dipertemukan:
+
+> Seluruh pihak ingin meningkatkan kualitas layanan kantin dengan mengurangi antrean dan kesalahan transaksi tanpa mengganggu pendapatan pemilik warung, menambah beban kerja yang tidak wajar, atau menghilangkan keamanan dan kenyamanan pengguna.
+
+Common ground tersebut menjadi dasar untuk menentukan kriteria evaluasi setiap alternatif solusi.
+
+## 4. Options dan Trade-offs
+
+Beberapa alternatif solusi yang dapat dibahas dalam negosiasi adalah:
+
+| Opsi | Speed | Cost | Staff Effort | Reliability | Learning Value |
+|---|---|---|---|---|---|
+| Full rollout | Tinggi | Tinggi | Tinggi | Belum teruji | Sedang |
+| One-counter pilot | Sedang | Rendah | Sedang | Dapat diuji | Tinggi |
+| Process-only improvement | Rendah | Rendah | Rendah | Relatif tinggi | Rendah |
+| Hybrid ordering system | Sedang | Sedang | Sedang | Dapat diuji bertahap | Tinggi |
+
+### Analisis setiap opsi
+
+**Opsi A — Full Rollout**
+
+Seluruh kantin langsung menggunakan sistem pemesanan digital. Keuntungannya adalah perubahan dapat dilakukan secara menyeluruh dalam waktu singkat. Namun, risiko gangguan operasional, kesalahan transaksi, dan kesulitan adaptasi menjadi lebih besar.
+
+**Opsi B — One-Counter Pilot**
+
+Sistem diuji terlebih dahulu pada satu titik layanan atau beberapa warung yang bersedia berpartisipasi. Opsi ini memberikan kesempatan untuk mengevaluasi sistem sebelum diterapkan lebih luas. Kekurangannya adalah manfaat belum dirasakan secara menyeluruh.
+
+**Opsi C — Process-only Improvement**
+
+Perbaikan dilakukan melalui pengaturan antrean, pembagian tugas, dan pencatatan manual yang lebih terstruktur. Opsi ini membutuhkan biaya lebih rendah, tetapi belum sepenuhnya menjawab kebutuhan digitalisasi.
+
+**Opsi D — Hybrid Ordering System**
+
+Mahasiswa dapat memilih pemesanan digital atau langsung di kasir. Sistem ini mempertahankan alternatif layanan bagi pengguna yang belum terbiasa menggunakan teknologi. Namun, operasional perlu mengelola dua jalur pemesanan sekaligus.
+
+### Opsi yang Diprioritaskan
+
+Opsi B dan D digabungkan menjadi pendekatan **Hybrid Pilot Project**.
+
+Pengujian dilakukan pada satu titik layanan dengan tetap menyediakan pemesanan manual dan digital. Dengan demikian, pengguna dapat mencoba sistem baru tanpa menghilangkan pilihan layanan yang sudah berjalan.
+
+Trade-off yang diterima adalah implementasi membutuhkan waktu lebih lama dan petugas harus mengelola dua jalur pemesanan. Namun, risiko perubahan dapat dikendalikan dan setiap stakeholder memiliki kesempatan untuk mengevaluasi hasilnya.
+
+## 5. Negotiation Evidence
+
+*Simulasi berikut menggambarkan contoh percakapan dalam proses deliberasi.*
+
+**Fasilitator:** "Sebelum menentukan sistem yang akan digunakan, saya ingin memahami kekhawatiran setiap pihak. Apa hal yang paling penting untuk dijaga apabila sistem ini diterapkan?"
+
+**Mahasiswa:** "Kami ingin pemesanan lebih cepat. Selama jam makan siang, antrean sering membuat kami terlambat masuk kelas."
+
+**Pemilik Warung:** "Saya tidak menolak teknologi, tetapi saya khawatir sistem baru justru memperlambat pelayanan dan membuat uang hasil penjualan terlambat diterima."
+
+**Tim Teknis:** "Kami bisa mengembangkan sistem digital, tetapi implementasi penuh dalam waktu singkat memiliki risiko. Infrastruktur dan pengujian perlu dipersiapkan."
+
+**Kasir:** "Kalau semua transaksi dilakukan melalui aplikasi, apakah pekerjaan saya masih dibutuhkan?"
+
+**Fasilitator:** "Berarti ada beberapa kebutuhan yang perlu kita jaga sekaligus: kecepatan mahasiswa, kelancaran pendapatan warung, keandalan sistem, dan kepastian peran kasir. Apakah kita dapat mengevaluasi opsi yang memungkinkan layanan digital dan manual berjalan bersamaan terlebih dahulu?"
+
+**Manajemen Kampus:** "Saya dapat mempertimbangkan uji coba terbatas, selama ada laporan hasil dan tidak mengganggu kebijakan operasional."
+
+**Tim Teknis:** "Kami dapat memulai dengan satu titik layanan dan membatasi fitur pada pemesanan serta pencatatan transaksi."
+
+**Kasir:** "Saya lebih bisa menerima jika tetap ada peran untuk membantu pengguna yang kesulitan menggunakan aplikasi."
+
+Dari percakapan tersebut, terlihat bahwa perubahan posisi tidak terjadi karena satu pihak mengalah sepenuhnya. Setiap pihak mulai menemukan alternatif yang dapat mengakomodasi kepentingannya.
+
+## 6. Agreement dan Specific Dissent
+
+### Kesepakatan yang Direncanakan
+
+| Stakeholder | Agreement | Owner | Indikator Selesai |
+|---|---|---|---|
+| Mahasiswa | Mengikuti uji coba dan memberikan feedback penggunaan | Perwakilan mahasiswa | Tersedia catatan pengalaman pengguna |
+| Pemilik warung | Mengikuti pilot project tanpa menghentikan pembayaran manual | Pemilik warung peserta | Sistem diuji tanpa mengganggu transaksi manual |
+| Tim teknis | Menyiapkan prototipe pemesanan dan pencatatan transaksi | Koordinator teknis | Prototipe dapat menjalankan alur pemesanan dasar |
+| Manajemen kampus | Mengevaluasi dan memberikan persetujuan untuk uji coba terbatas | Perwakilan manajemen | Terdapat keputusan atau izin uji coba |
+| Kasir | Mengikuti pengenalan sistem dan membantu pengguna yang membutuhkan bantuan | Perwakilan kasir | Tersedia panduan penggunaan dan pembagian peran |
+
+### Specific Dissent
+
+Tidak seluruh pihak harus menyetujui semua aspek solusi.
+
+Dalam simulasi ini, tim teknis menyampaikan bahwa fitur pembayaran digital otomatis belum dapat disediakan pada tahap awal karena membutuhkan integrasi tambahan dan pengujian keamanan.
+
+Perwakilan mahasiswa juga masih menginginkan informasi status pesanan secara real-time.
+
+Kedua perbedaan tersebut dicatat sebagai unresolved issues, bukan dianggap telah disetujui. Pilot project tetap dapat berjalan dengan ruang lingkup pemesanan dan pencatatan transaksi dasar.
+
+### Next Step
+
+1. Tim teknis menyusun prototipe dengan ruang lingkup terbatas.
+2. Manajemen kampus meninjau kelayakan uji coba.
+3. Pemilik warung menentukan kesiapan operasional.
+4. Kasir memperoleh pengenalan sistem.
+5. Perwakilan mahasiswa menguji pengalaman penggunaan.
+
+Setiap keputusan implementasi tetap memerlukan persetujuan pihak yang memiliki kewenangan terkait.
+
+## 7. Relationship Review
+
+Proses negosiasi menunjukkan bahwa perbedaan kepentingan tidak selalu berarti adanya penolakan terhadap tujuan bersama.
+
+Keberatan pemilik warung terhadap sistem digital berkaitan dengan kebutuhan menjaga arus kas dan kelancaran usaha. Sementara itu, penolakan kasir terhadap otomatisasi berkaitan dengan kekhawatiran kehilangan pekerjaan, bukan semata-mata ketidaksukaan terhadap teknologi.
+
+Fasilitator perlu memastikan bahwa setiap pihak memperoleh kesempatan berbicara, terutama pihak yang terdampak langsung tetapi memiliki kewenangan lebih kecil.
+
+Dalam pendekatan ini, fasilitator tidak langsung menilai pendapat sebagai benar atau salah, tetapi merangkum kepentingan yang mendasarinya dan mengubah konflik menjadi kriteria untuk mencari alternatif solusi.
+
+Keputusan juga tidak boleh dianggap sebagai kesepakatan hanya karena tidak ada pihak yang menyampaikan keberatan. Setiap stakeholder perlu memperoleh kesempatan untuk mengonfirmasi komitmennya.
+
+## 8. AI Critique
+
+AI dapat digunakan sebagai alat bantu untuk mengidentifikasi kepentingan yang belum terakomodasi, menghasilkan alternatif solusi, dan mengevaluasi kemungkinan trade-off.
+
+Namun, AI tidak dapat menggantikan keputusan stakeholder karena tidak memiliki kewenangan untuk menyetujui kebijakan, menjamin pekerjaan seseorang, atau mengambil tanggung jawab atas konsekuensi implementasi.
+
+Dalam skenario ini, AI dapat membantu mengidentifikasi bahwa opsi hybrid berpotensi menjembatani kebutuhan mahasiswa dan kasir. Namun, keputusan untuk menjalankan pilot tetap harus mempertimbangkan persetujuan pemilik warung, manajemen kampus, dan kesiapan tim teknis.
+
+**Kesimpulan AI critique:** AI berperan sebagai decision-support tool, bukan decision maker. Hasil simulasi AI harus diperiksa kembali terhadap kondisi nyata dan pendapat pihak yang terdampak.
+
+## 9. Refleksi Individual
+
+Melalui simulasi Multi-Person Negotiation Challenge, saya memahami bahwa negosiasi dengan banyak stakeholder memiliki kompleksitas yang lebih tinggi dibandingkan negosiasi dua pihak. Setiap stakeholder memiliki objective, interest, constraint, dan authority yang berbeda sehingga solusi yang dianggap menguntungkan oleh satu pihak belum tentu dapat diterima oleh pihak lainnya.
+
+Hal yang paling penting adalah kemampuan membedakan position dan interest. Pada awalnya, penolakan pemilik warung terhadap sistem digital dapat terlihat sebagai bentuk ketidakmauan untuk berubah. Namun, setelah kepentingannya dianalisis, terlihat bahwa kekhawatiran tersebut lebih berkaitan dengan arus kas dan kelancaran operasional. Hal yang sama berlaku bagi kasir yang merasa terancam oleh otomatisasi karena khawatir kehilangan pekerjaan.
+
+Saya juga memahami bahwa tugas seorang fasilitator bukan memenangkan argumen atau memaksa seluruh pihak menyetujui satu pilihan. Fasilitator harus memberikan ruang yang adil, merangkum kepentingan, mengungkap constraint, serta memastikan bahwa setiap keberatan dicatat secara terbuka.
+
+Pendekatan hybrid pilot menjadi alternatif yang lebih realistis karena memungkinkan proses perubahan dilakukan secara bertahap. Meskipun demikian, kesepakatan tersebut belum dapat dianggap berhasil sebelum memperoleh persetujuan stakeholder dan menghasilkan bukti tindakan.
+
+Pembelajaran utama dari tantangan ini adalah bahwa keberhasilan negosiasi bukan ditentukan oleh keseragaman pendapat, tetapi oleh kemampuan membangun tindakan bersama tanpa mengabaikan kepentingan, batas kewenangan, dan martabat setiap pihak.
+
+---
+
+**Catatan status evidence:** Seluruh stakeholder map, percakapan, opsi, dan agreement dalam dokumen ini merupakan simulasi pembelajaran. Dokumentasi diskusi aktual, persetujuan stakeholder, dan hasil pelaksanaan perlu ditambahkan apabila kegiatan benar-benar dilakukan.
+

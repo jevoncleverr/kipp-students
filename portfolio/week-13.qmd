@@ -1,25 +1,499 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
-## Kompetensi target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+---
+title: "Public Contribution Challenge"
+week: 13
+status: "Draft — siap ditinjau dan diuji"
+self_score: "—"
+assessor_score: "—"
+description: "Public artifact, evidence, context, response, dan reputation."
+categories: [Public, Contribution, Data Engineering]
+---
 
-## Evidence wajib
+# Public Contribution Challenge
+## Data yang Salah Bisa Menghasilkan Keputusan yang Salah
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**Nama:** Jevon Cleverivello Aritonang  
+**Program studi:** Sistem dan Teknologi Informasi — Institut Teknologi Bandung  
+**Topik:** Data Quality dalam kehidupan sehari-hari  
+**Bentuk kontribusi publik:** Rancangan carousel edukasi media sosial
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+---
 
-{{< include ../includes/evidence-template.md >}}
+## 1. Public Character, Target, dan Objective
+
+### 1.1 Gagasan yang diangkat
+
+Dalam kehidupan sehari-hari, kita menggunakan berbagai layanan digital seperti aplikasi transportasi, belanja online, layanan pendidikan, dan perbankan. Di balik layanan tersebut, terdapat data yang dikumpulkan, disimpan, dan diolah untuk membantu sistem menghasilkan informasi maupun rekomendasi.
+
+Namun, tidak semua data otomatis benar dan dapat dipercaya. Data yang tidak lengkap, tidak akurat, duplikat, atau sudah tidak relevan dapat menghasilkan informasi yang menyesatkan.
+
+Saya mengangkat topik **data quality** karena kualitas data merupakan salah satu fondasi penting dalam pengambilan keputusan berbasis teknologi.
+
+### 1.2 Core Meaning
+
+> Teknologi dapat mengolah data dengan sangat cepat, tetapi kecepatan tersebut tidak menjamin hasilnya benar. Sebelum mempercayai hasil analisis atau keputusan yang dibuat berdasarkan data, kita perlu memahami apakah data yang digunakan memang berkualitas dan sesuai dengan tujuan penggunaannya.
+
+Makna inti yang harus dipertahankan:
+1. Data dapat mengandung kesalahan.
+2. Kesalahan data dapat memengaruhi hasil analisis dan keputusan.
+3. Kualitas data perlu diperiksa, bukan diasumsikan.
+4. Kualitas data memiliki beberapa dimensi dan bergantung pada tujuan penggunaannya.
+
+### 1.3 Public Character
+
+Saya memilih karakter sebagai **technology educator sekaligus citizen communicator**.
+
+Sebagai technology educator, saya bertanggung jawab menjelaskan konsep teknis menggunakan bahasa yang dapat dipahami masyarakat umum. Sebagai citizen communicator, saya ingin mengajak publik lebih kritis ketika menggunakan informasi digital.
+
+Saya tidak memosisikan diri sebagai pihak yang mengetahui seluruh persoalan data. Saya bertindak sebagai mahasiswa yang membagikan pengetahuan berdasarkan sumber yang dapat diperiksa.
+
+### 1.4 Target Public
+
+| Public | Karakteristik | Kebutuhan komunikasi |
+|---|---|---|
+| Mahasiswa | Sering menggunakan aplikasi digital dan informasi daring | Memahami hubungan data dan keputusan |
+| Pengguna aplikasi | Menggunakan layanan digital setiap hari | Mengetahui bahwa data dapat salah atau tidak lengkap |
+| Pelaku UMKM | Menggunakan data penjualan dan pelanggan | Memahami pentingnya pencatatan yang konsisten |
+| Masyarakat umum | Memiliki tingkat literasi teknologi beragam | Mendapat penjelasan sederhana dan relevan |
+
+**Primary target:** Mahasiswa dan pengguna aplikasi digital berusia produktif.
+
+**Secondary target:** Pelaku UMKM dan masyarakat umum yang ingin memahami penggunaan data dalam aktivitas sehari-hari.
+
+### 1.5 Communication Objective
+
+Tujuan komunikasi bukan sekadar memperoleh likes atau views, tetapi mendorong perubahan pemahaman dan perilaku.
+
+| Tahap | Objective | Indikator |
+|---|---|---|
+| Awareness | Menyadari bahwa data dapat mengandung kesalahan | Audiens mengenali contoh data yang bermasalah |
+| Understanding | Memahami beberapa dimensi kualitas data | Audiens dapat menjelaskan minimal tiga dimensi |
+| Informed discussion | Mempertanyakan asal dan kualitas informasi | Audiens mulai mengajukan pertanyaan kritis |
+| Behavior change | Memeriksa informasi sebelum menggunakannya | Audiens mencoba melakukan pengecekan |
+| Contribution | Membagikan pemahaman kepada orang lain | Audiens menyebarkan informasi yang benar |
+
+---
+
+## 2. TAIDA Map
+
+| Tahap | Strategi | Pesan | Bentuk interaksi |
+|---|---|---|---|
+| Target | Menentukan mahasiswa dan pengguna aplikasi digital | Data hadir dalam kehidupan sehari-hari | Identifikasi kebutuhan audiens |
+| Attention | Menggunakan pertanyaan yang dekat dengan pengalaman publik | "Pernah menerima rekomendasi atau informasi yang ternyata salah?" | Hook pada slide pertama |
+| Interest | Menjelaskan hubungan data dengan hasil sistem | Sistem mengolah data yang diberikan kepadanya | Ilustrasi sederhana |
+| Desire | Menunjukkan manfaat memahami kualitas data | Kita dapat lebih kritis dalam menggunakan informasi | Contoh penggunaan sehari-hari |
+| Action | Mengajak audiens memeriksa informasi sebelum mempercayainya | "Periksa sumber, kelengkapan, dan kebaruan data." | Ajakan menyimpan dan membagikan konten |
+
+**Primary action:** Mengajak audiens memeriksa sumber, tanggal, kelengkapan, dan konsistensi informasi sebelum menggunakannya sebagai dasar keputusan.
+
+Satu carousel tidak harus membuat seluruh audiens langsung mengubah perilaku. Target realistis dari artefak ini adalah meningkatkan pemahaman dan memicu satu kebiasaan pemeriksaan sederhana.
+
+---
+
+## 3. Public Narrative
+
+### 3.1 Struktur Narasi
+
+**Person and situation**
+
+Bayangkan seseorang sedang mencari informasi harga suatu barang melalui aplikasi. Ia menemukan harga yang terlihat murah, kemudian memutuskan untuk membeli.
+
+**Tension**
+
+Setelah transaksi berlangsung, ternyata informasi harga yang ditampilkan sudah tidak diperbarui. Informasi tersebut benar pada waktu tertentu, tetapi tidak lagi sesuai dengan kondisi saat ini.
+
+**Evidence and meaning**
+
+Kualitas data dapat dilihat melalui beberapa dimensi, seperti akurasi, kelengkapan, konsistensi, dan ketepatan waktu. Data yang tidak memenuhi kebutuhan penggunaan dapat menghasilkan kesimpulan yang keliru.
+
+**Possibility**
+
+Dengan memeriksa kualitas informasi, pengguna dapat membuat keputusan yang lebih berhati-hati.
+
+**Action**
+
+Periksa sumber, waktu pembaruan, dan kesesuaian informasi sebelum menggunakannya.
+
+### 3.2 Batasan Narasi
+
+Contoh harga tersebut merupakan ilustrasi hipotetis, bukan hasil observasi terhadap aplikasi atau perusahaan tertentu.
+
+Narasi ini juga tidak menyatakan bahwa semua kesalahan keputusan disebabkan oleh kualitas data. Keputusan dapat dipengaruhi oleh faktor lain, termasuk cara analisis, asumsi, konteks, dan pertimbangan manusia.
+
+---
+
+## 4. Fase 1 — Core Meaning Mapping
+
+### 4.1 Gagasan Teknis
+
+**Data Quality atau Kualitas Data**
+
+Data quality merupakan ukuran sejauh mana data memenuhi kebutuhan dan standar tertentu sehingga layak digunakan untuk tujuan yang dimaksud.
+
+### 4.2 Penjelasan Akademis
+
+Data quality merupakan karakteristik dataset yang dapat dinilai melalui sejumlah dimensi, antara lain accuracy, completeness, consistency, timeliness, validity, dan uniqueness.
+
+Penilaian kualitas data membantu organisasi memahami apakah data cukup dapat dipercaya untuk mendukung analisis, operasional, maupun pengambilan keputusan.
+
+### 4.3 Makna Inti
+
+Data yang banyak belum tentu data yang baik. Data perlu diperiksa apakah benar, lengkap, konsisten, terbaru, sesuai format, dan tidak memiliki duplikasi yang mengganggu penggunaannya.
+
+### 4.4 Detoks Jargon
+
+| Jargon teknis | Terjemahan bahasa publik |
+|---|---|
+| Data Quality | Seberapa layak dan dapat dipercaya suatu data |
+| Accuracy | Apakah isi data sesuai kenyataan |
+| Completeness | Apakah informasi penting sudah tersedia |
+| Consistency | Apakah informasi tetap selaras di berbagai tempat |
+| Timeliness | Apakah informasi masih cukup baru untuk digunakan |
+| Validity | Apakah data mengikuti format dan aturan yang benar |
+| Uniqueness | Apakah terdapat catatan yang tercatat berulang |
+| Data Validation | Proses memeriksa apakah data memenuhi aturan |
+| Data Cleaning | Proses memperbaiki atau menangani data bermasalah |
+
+Analogi utama yang digunakan adalah **daftar belanja**. Daftar belanja yang salah jumlah, memiliki barang tercatat dua kali, atau menggunakan harga lama dapat membuat seseorang mengambil keputusan yang kurang tepat. Data dalam sistem digital juga membutuhkan pemeriksaan sebelum digunakan.
+
+---
+
+## 5. Fase 2 — Empat Bahasa Publik
+
+### FORMAT A — Pitch 30 Detik
+
+**Target:** Pengguna aplikasi digital dan masyarakat umum.
+
+**Naskah (maksimal 45 kata):**
+
+"Setiap hari kita menggunakan aplikasi yang mengolah data untuk memberikan informasi dan rekomendasi. Tapi, bagaimana kalau datanya salah, tidak lengkap, atau sudah kedaluwarsa? Sebelum mempercayai hasilnya, mari belajar memeriksa kualitas data. Karena keputusan yang baik membutuhkan informasi yang dapat dipercaya."
+
+**Jumlah kata:** 43 kata.
+
+### FORMAT B — Penjelasan Lisan 3 Menit
+
+Pernahkah kalian melihat informasi harga yang ternyata sudah berubah ketika akan melakukan pembelian? Atau menemukan data yang sama tercatat dua kali?
+
+Hal-hal seperti ini terlihat sederhana, tetapi sebenarnya berkaitan dengan konsep penting dalam teknologi informasi, yaitu kualitas data atau data quality.
+
+Bayangkan kalian sedang membuat daftar belanja. Kalian mencatat lima barang, tetapi satu barang ternyata tercatat dua kali. Ada juga harga yang belum diperbarui dan satu barang yang jumlahnya belum ditulis.
+
+Jika daftar tersebut langsung digunakan untuk menghitung anggaran, hasilnya mungkin tidak sesuai dengan kebutuhan sebenarnya.
+
+Hal yang sama dapat terjadi pada sistem digital. Sistem komputer dapat memproses data dalam jumlah besar dengan cepat, tetapi hasilnya tetap bergantung pada kualitas data yang digunakan.
+
+Dalam data engineering, ada beberapa dimensi yang dapat digunakan untuk memahami kualitas data.
+
+Pertama, accuracy atau akurasi. Apakah informasi yang tercatat sesuai dengan kenyataan?
+
+Kedua, completeness atau kelengkapan. Apakah informasi penting sudah tersedia?
+
+Ketiga, consistency atau konsistensi. Apakah informasi yang sama memiliki nilai yang selaras di berbagai tempat?
+
+Keempat, timeliness atau ketepatan waktu. Apakah data masih cukup baru untuk digunakan?
+
+Kelima, validity atau validitas. Apakah data mengikuti format dan aturan yang ditetapkan?
+
+Keenam, uniqueness atau keunikan. Apakah ada data yang tercatat berulang sehingga dapat mengganggu perhitungan?
+
+Keenam dimensi ini membantu kita memahami bahwa data yang banyak belum tentu berkualitas.
+
+Namun, ada satu hal yang perlu diperhatikan. Tidak semua data harus memenuhi aturan yang sama. Kualitas data harus dinilai berdasarkan tujuan penggunaannya. Informasi yang cukup untuk membuat gambaran umum belum tentu cukup untuk keputusan yang membutuhkan ketelitian tinggi.
+
+Karena itu, ketika menerima informasi dari suatu aplikasi, dashboard, atau laporan, kita sebaiknya tidak langsung menganggap hasilnya pasti benar.
+
+Kita dapat memulai dengan tiga pertanyaan sederhana: dari mana informasi ini berasal, kapan informasi ini diperbarui, dan apakah informasi tersebut cukup lengkap untuk menjawab pertanyaan kita?
+
+Pada akhirnya, teknologi membantu kita memproses informasi. Namun, tanggung jawab untuk memahami konteks dan menggunakan informasi secara bijak tetap berada pada manusia.
+
+### FORMAT C — Ringkasan Profesional (±200 Kata)
+
+**Data Berkualitas sebagai Fondasi Pengambilan Keputusan**
+
+Penggunaan teknologi digital membuat masyarakat semakin bergantung pada data untuk memperoleh informasi dan menentukan pilihan. Mulai dari aplikasi belanja hingga sistem pendidikan, data digunakan untuk mendukung berbagai proses dan layanan.
+
+Namun, banyaknya data tidak selalu menjamin kualitas informasi yang dihasilkan. Data yang tidak akurat, tidak lengkap, tidak konsisten, atau sudah tidak relevan dapat memengaruhi hasil analisis dan keputusan.
+
+Salah satu konsep penting dalam pengelolaan data adalah data quality atau kualitas data. Kualitas data dapat dinilai melalui beberapa dimensi, seperti accuracy, completeness, consistency, timeliness, validity, dan uniqueness. Setiap dimensi memiliki fungsi berbeda dalam memastikan bahwa data sesuai dengan kebutuhan penggunaannya.
+
+Sebagai contoh, informasi harga produk yang belum diperbarui mungkin pernah benar, tetapi tidak lagi sesuai dengan kondisi saat ini. Oleh karena itu, kualitas data tidak hanya berkaitan dengan ketepatan isi, tetapi juga konteks dan waktu penggunaannya.
+
+Masyarakat tidak harus memahami seluruh proses teknis pengolahan data untuk menjadi pengguna informasi yang lebih kritis. Langkah sederhana seperti memeriksa sumber, tanggal pembaruan, dan kelengkapan informasi dapat membantu mengurangi risiko kesalahpahaman.
+
+Teknologi dapat mempercepat pengolahan data, tetapi kepercayaan terhadap hasilnya tetap membutuhkan pemeriksaan dan tanggung jawab manusia.
+
+### FORMAT D — Bahasa Visual
+
+**Judul visual:** Data yang Salah Bisa Menghasilkan Keputusan yang Salah
+
+**Format:** Carousel Instagram 7 slide, rasio 4:5.
+
+**Rancangan isi carousel:**
+
+| Slide | Headline | Isi visual |
+|---|---|---|
+| 1 | Data yang Salah Bisa Menghasilkan Keputusan yang Salah | Ilustrasi seseorang melihat dashboard dengan tanda peringatan |
+| 2 | Data Ada di Sekitar Kita | Contoh aplikasi belanja, transportasi, pendidikan, dan keuangan |
+| 3 | Data Banyak Belum Tentu Berkualitas | Ilustrasi dua kumpulan data: satu rapi dan satu memiliki kesalahan |
+| 4 | Kenali 6 Dimensi Kualitas Data | Accuracy, completeness, consistency, timeliness, validity, uniqueness |
+| 5 | Apa Dampaknya? | Ilustrasi data harga yang belum diperbarui dan keputusan pembelian |
+| 6 | Jadilah Pengguna Informasi yang Kritis | Periksa sumber, tanggal, kelengkapan, dan konsistensi |
+| 7 | Keputusan yang Baik Membutuhkan Data yang Layak | Ajakan menyimpan dan membagikan edukasi ini |
+
+**Rancangan layout:**
+
+```text
++---------------------------------------+
+| DATA YANG SALAH                       |
+| BISA MENGHASILKAN                     |
+| KEPUTUSAN YANG SALAH                  |
+|                                       |
+|       [Ilustrasi dashboard]           |
+|                                       |
+| Data banyak belum tentu benar.        |
+|                                       |
+|               Geser ->                |
++---------------------------------------+
+
++---------------------------------------+
+| 6 DIMENSI KUALITAS DATA               |
+|                                       |
+| [01] Accuracy       [02] Completeness |
+| [03] Consistency    [04] Timeliness   |
+| [05] Validity       [06] Uniqueness   |
+|                                       |
+| Periksa sebelum digunakan.            |
++---------------------------------------+
+```
+
+**Deskripsi alt text:**
+
+Carousel edukasi yang menjelaskan pentingnya kualitas data dalam kehidupan digital. Visual memperkenalkan enam dimensi kualitas data dan memberikan contoh sederhana tentang bagaimana data yang tidak akurat atau tidak diperbarui dapat memengaruhi keputusan.
+
+**Aksesibilitas:**
+- Menggunakan kontras warna yang jelas.
+- Menghindari teks terlalu kecil.
+- Tidak mengandalkan warna sebagai satu-satunya penanda informasi.
+- Menyertakan alt text pada setiap visual.
+- Menggunakan istilah teknis dengan penjelasan bahasa Indonesia.
+
+---
+
+## 6. Public Artifact dan Evidence
+
+### 6.1 Public Artifact
+
+Artefak utama yang dirancang adalah carousel edukasi berjudul:
+
+**"Data yang Salah Bisa Menghasilkan Keputusan yang Salah."**
+
+Tujuannya adalah mengubah konsep data quality yang biasanya dipelajari dalam konteks teknis menjadi pengetahuan praktis yang dapat dipahami pengguna teknologi sehari-hari.
+
+**Status artefak:** Draft konten, belum dipublikasikan.
+
+**Medium:** Instagram carousel.
+
+**Target distribusi:** Akun media sosial pribadi atau kanal edukasi mahasiswa.
+
+**Primary action:** Mengajak audiens memeriksa kualitas informasi sebelum menggunakannya.
+
+### 6.2 Sumber Evidence
+
+| Sumber | Informasi yang digunakan | Relevansi |
+|---|---|---|
+| UK Government — Government Data Quality Framework | Dimensi kualitas data dan pentingnya menjelaskan keterbatasan dataset | Landasan konsep |
+| IBM — What Are Data Quality Dimensions? | Enam dimensi utama kualitas data | Penjelasan teknis |
+| Government of Canada — Guidance on Data Quality | Kualitas data dan relevansinya terhadap keputusan berbasis bukti | Konteks pengambilan keputusan |
+
+**Referensi:**
+
+1. UK Government. *The Government Data Quality Framework*.  
+   https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework-guidance
+
+2. IBM. *What Are Data Quality Dimensions?*  
+   https://www.ibm.com/think/topics/data-quality-dimensions
+
+3. Government of Canada. *Guidance on Data Quality*.  
+   https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/information-management/guidance-data-quality.html
+
+### 6.3 Batas Evidence
+
+Materi ini menggunakan sumber dokumentasi dan panduan resmi untuk menjelaskan konsep kualitas data. Contoh aplikasi belanja dan daftar belanja merupakan ilustrasi untuk mempermudah pemahaman, bukan hasil penelitian lapangan.
+
+Saya tidak menggunakan ilustrasi tersebut sebagai bukti bahwa suatu perusahaan atau aplikasi tertentu memiliki masalah kualitas data.
+
+---
+
+## 7. Context-Collapse dan Reputation Check
+
+### 7.1 Potensi Context Collapse
+
+Context collapse terjadi ketika pesan yang awalnya dibuat untuk satu kelompok audiens dilihat oleh kelompok lain yang tidak memiliki konteks yang sama.
+
+Dalam artefak ini, beberapa risiko yang mungkin muncul adalah:
+
+| Risiko | Kemungkinan salah paham | Mitigasi |
+|---|---|---|
+| Audiens teknis | Menganggap enam dimensi sebagai satu-satunya standar universal | Menjelaskan bahwa dimensi dapat berbeda sesuai kebutuhan |
+| Masyarakat umum | Menganggap seluruh data digital tidak dapat dipercaya | Menjelaskan bahwa data tetap bermanfaat jika diperiksa |
+| Pelaku usaha | Menganggap semua data yang tidak lengkap pasti tidak berguna | Menjelaskan konteks dan tujuan penggunaan |
+| Pengguna media sosial | Menganggap semua keputusan salah berasal dari data buruk | Menjelaskan bahwa keputusan dipengaruhi banyak faktor |
+
+### 7.2 Screenshot Test
+
+Kalimat utama yang mungkin tersebar tanpa konteks:
+
+> "Data yang Salah Bisa Menghasilkan Keputusan yang Salah."
+
+Kalimat tersebut tetap benar sebagai prinsip umum, tetapi dapat disalahartikan seolah-olah semua keputusan berbasis data pasti bermasalah.
+
+Untuk menjaga konteks, konten harus menyertakan penjelasan bahwa data merupakan salah satu dasar keputusan, bukan satu-satunya faktor.
+
+### 7.3 Reputation Check
+
+| Dimensi | Pertanyaan pemeriksaan | Standar yang dituju |
+|---|---|---|
+| Competence | Apakah penjelasan sesuai konsep? | Menggunakan sumber yang relevan |
+| Honesty | Apakah contoh dan batasan dijelaskan? | Tidak mengklaim ilustrasi sebagai fakta |
+| Consistency | Apakah pesan antar-slide selaras? | Core meaning tidak berubah |
+| Care | Apakah bahasa menghargai audiens? | Tidak merendahkan pengguna yang belum memahami teknologi |
+| Accountability | Apakah koreksi dapat dilakukan? | Menyediakan kanal respons dan revisi |
+
+---
+
+## 8. Response dan Correction Plan
+
+Komunikasi publik tidak berhenti setelah konten dipublikasikan. Jika terdapat pertanyaan, kritik, atau kesalahan, saya perlu memberikan respons yang proporsional.
+
+### 8.1 Contoh Respons terhadap Kritik
+
+**Kritik 1:**
+"Apakah data yang tidak lengkap selalu buruk?"
+
+**Respons:**
+
+Tidak selalu. Kelengkapan data perlu dinilai berdasarkan tujuan penggunaannya. Ada informasi yang memang tidak diperlukan dalam suatu analisis. Hal yang penting adalah memahami apakah data yang tersedia sudah mencukupi untuk menjawab pertanyaan yang ingin diselesaikan.
+
+**Kritik 2:**
+"Kalau datanya sudah diproses komputer, bukankah hasilnya pasti benar?"
+
+**Respons:**
+
+Belum tentu. Komputer dapat memproses data sesuai aturan yang diberikan, tetapi proses tersebut tidak otomatis menjamin bahwa data awal sudah benar. Karena itu, pemeriksaan kualitas data tetap diperlukan.
+
+**Kritik 3:**
+"Apakah enam dimensi tersebut berlaku untuk semua jenis data?"
+
+**Respons:**
+
+Enam dimensi tersebut merupakan kerangka yang umum digunakan, tetapi kebutuhan pemeriksaan dapat berbeda berdasarkan jenis data dan tujuan penggunaannya. Tidak semua dimensi memiliki tingkat kepentingan yang sama dalam setiap konteks.
+
+### 8.2 Correction Plan
+
+Jika ditemukan kesalahan pada konten:
+
+1. Memeriksa kembali klaim dan sumber yang digunakan.
+2. Mengidentifikasi bagian yang keliru atau berpotensi menyesatkan.
+3. Memperbarui slide atau deskripsi konten.
+4. Memberikan catatan koreksi secara terbuka.
+5. Menjelaskan perubahan agar audiens memahami perbedaannya.
+
+**Contoh catatan koreksi:**
+
+"Revisi: Pada versi sebelumnya, penjelasan mengenai kualitas data terlalu menyederhanakan hubungan antara kelengkapan dan kegunaan data. Kelengkapan harus dinilai berdasarkan kebutuhan analisis. Terima kasih atas masukan yang diberikan."
+
+---
+
+## 9. Evaluasi Jalur Ganda
+
+Evaluasi dilakukan melalui dua jalur:
+
+**Jalur 1 — Task Evaluation**
+
+Menilai apakah audiens memahami konsep dan dapat menggunakan informasi yang disampaikan.
+
+**Jalur 2 — Relationship Evaluation**
+
+Menilai apakah komunikasi membangun kepercayaan, menghargai audiens, dan membuka ruang diskusi.
+
+### 9.1 Rencana Uji Pengguna
+
+Draft akan diuji kepada minimal tiga orang yang tidak memiliki latar belakang Data Engineering.
+
+Pertanyaan evaluasi:
+1. Apa pesan utama yang kamu tangkap?
+2. Apakah kamu dapat menjelaskan tiga dimensi kualitas data?
+3. Bagian mana yang masih membingungkan?
+4. Apakah konten terasa berlebihan atau menakut-nakuti?
+5. Apakah kamu mengetahui tindakan yang dapat dilakukan setelah membaca konten?
+
+### 9.2 Lembar Penilaian
+
+| Dimensi | Skor 1–3 | Bukti perilaku dan catatan |
+|---|---|---|
+| Kejernihan esensi | Belum diuji | Diisi setelah uji pengguna |
+| Kemerdekaan audiens | Belum diuji | Diisi setelah uji pengguna |
+| Kelenturan analogi | Belum diuji | Diisi setelah uji pengguna |
+| Kejujuran batas | Belum diuji | Diisi setelah uji pengguna |
+
+**Skala:**
+- 1 = Membingungkan atau berpotensi menyesatkan.
+- 2 = Cukup jelas, tetapi masih memerlukan perbaikan.
+- 3 = Jelas, akurat, dan mudah dipahami.
+
+### 9.3 Rekomendasi Perbaikan
+
+Bagian yang perlu diperhatikan pada putaran kedua:
+- Memastikan istilah teknis tidak mendominasi konten.
+- Mengganti contoh yang terlalu abstrak dengan situasi sehari-hari.
+- Memastikan setiap klaim memiliki sumber.
+- Memperjelas keterbatasan contoh.
+- Memastikan ajakan bertindak realistis dan tidak memaksa.
+
+**Catatan:** Evaluasi ini masih berupa rencana. Skor dan masukan aktual harus ditambahkan setelah pengujian benar-benar dilakukan.
+
+---
+
+## 10. Reflection
+
+Melalui tugas ini, saya memahami bahwa mengomunikasikan teknologi kepada publik bukan hanya tentang menyederhanakan istilah teknis. Tantangan utamanya adalah mempertahankan makna ketika pesan dipindahkan dari lingkungan akademik ke kehidupan sehari-hari.
+
+Sebagai mahasiswa Sistem dan Teknologi Informasi, saya terbiasa melihat data dari sisi teknis, seperti bagaimana data dikumpulkan, disimpan, diproses, dan dianalisis. Namun, masyarakat tidak selalu membutuhkan penjelasan mengenai seluruh proses tersebut. Mereka lebih membutuhkan pemahaman tentang bagaimana data memengaruhi keputusan yang mereka ambil.
+
+Saya juga menyadari bahwa komunikasi publik memiliki tanggung jawab yang lebih besar karena pesan dapat tersebar di luar audiens awal. Oleh karena itu, contoh harus diberi konteks, sumber harus dapat diperiksa, dan kesalahan harus dikoreksi secara terbuka.
+
+Ke depannya, saya ingin membiasakan diri menjelaskan konsep teknologi dengan bahasa yang lebih sederhana tanpa menghilangkan ketepatan maknanya. Bagi saya, kemampuan teknis akan lebih bermanfaat ketika dapat dipahami dan digunakan oleh orang lain.
+
+### Personal Commitment
+
+Saya berkomitmen untuk tidak hanya menghasilkan informasi yang terlihat meyakinkan, tetapi juga memastikan informasi tersebut memiliki dasar yang jelas, dapat diperiksa, dan memberikan manfaat bagi audiens.
+
+---
+
+## 11. Checklist Evidence Wajib
+
+- [x] Public character, target, dan objective.
+- [x] TAIDA map.
+- [x] Core meaning dan public narrative.
+- [x] Public artifact berupa rancangan carousel.
+- [x] Sumber evidence dan batas penggunaannya.
+- [x] Context-collapse dan reputation check.
+- [x] Contoh respons terhadap kritik.
+- [x] Correction plan.
+- [x] Rencana evaluasi task dan relationship.
+- [ ] Artefak final yang sudah dipublikasikan.
+- [ ] Bukti publikasi atau tautan konten.
+- [ ] Hasil uji pengguna dan masukan aktual.
+- [ ] Revisi berdasarkan feedback.
+
+**Status akhir:** Draft materi dan artefak telah disusun. Bukti publikasi dan hasil evaluasi perlu dilengkapi setelah kegiatan dilaksanakan.

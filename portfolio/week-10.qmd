@@ -1,10 +1,20 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
+categories: [TAIDA, Action]
+---
+
+---
+title: "Action & Agreement Challenge"
+week: 10
+status: "Dalam pengerjaan"
+self_score: "3"
+assessor_score: "—"
+description: "Analisis desire–action gap, barrier, authority, negotiation, agreement, dan action evidence melalui studi kasus pengembangan aplikasi UMKM SmartTrack."
 categories: [TAIDA, Action]
 ---
 
@@ -12,14 +22,127 @@ categories: [TAIDA, Action]
 
 Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
 
-## Evidence wajib
+## 1. Konteks dan Desired Outcome
 
-- Barrier dan authority map.
-- Options dan trade-off yang dibahas.
-- Agreement dengan owner/deadline serta bukti action atau review.
+Studi kasus yang digunakan adalah pengembangan **UMKM SmartTrack**, sebuah gagasan aplikasi sederhana untuk membantu pelaku UMKM mengelola pencatatan stok barang dan transaksi keuangan secara digital.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Selama ini, pencatatan masih dilakukan secara manual menggunakan buku atau spreadsheet sederhana. Cara tersebut berpotensi menimbulkan kesalahan pencatatan, keterlambatan pembaruan stok, serta kesulitan dalam memantau kondisi usaha.
 
-{{< include ../includes/evidence-template.md >}}
+**Desired outcome:**
+
+- Pemilik UMKM dapat memantau stok barang secara lebih terstruktur.
+- Transaksi masuk dan keluar dapat dicatat secara digital.
+- Informasi stok dan transaksi dapat diakses dengan lebih mudah.
+- Karyawan dapat menggunakan aplikasi tanpa proses adaptasi yang terlalu rumit.
+
+Meskipun solusi tersebut memiliki manfaat yang jelas, keinginan untuk menggunakannya belum otomatis menghasilkan tindakan. Terdapat beberapa hambatan yang perlu diselesaikan sebelum aplikasi dapat diterapkan.
+
+## 2. Barrier Map
+
+| Dimensi | Barrier yang ditemukan | Dampak terhadap action |
+|---|---|---|
+| Money | Anggaran pengembangan terbatas | Fitur perlu diprioritaskan |
+| Time | Pemilik UMKM memiliki waktu operasional yang terbatas | Diskusi dan pengujian berpotensi tertunda |
+| Effort | Karyawan sudah terbiasa dengan pencatatan manual | Dibutuhkan proses adaptasi |
+| Capability | Pengguna belum terbiasa menggunakan aplikasi digital | Antarmuka harus sederhana |
+| Risk | Kekhawatiran kehilangan atau kesalahan data | Sistem perlu diuji sebelum digunakan |
+| Change | Perubahan proses pencatatan dapat mengganggu operasional | Implementasi perlu dilakukan bertahap |
+
+**Analisis desire–action gap:**
+
+Hambatan utama bukan terletak pada kurangnya keinginan untuk melakukan digitalisasi, melainkan pada kesiapan untuk menjalankannya. Pemilik UMKM menginginkan pencatatan yang lebih efisien, tetapi masih mempertimbangkan waktu adaptasi, kemampuan karyawan, biaya, dan risiko kesalahan data.
+
+Karena itu, langkah yang lebih realistis adalah melakukan pengujian terbatas sebelum menerapkan sistem secara menyeluruh.
+
+## 3. Authority Map
+
+| Pihak | Authority | Batas kewenangan |
+|---|---|---|
+| Pemilik UMKM | Menyetujui penggunaan aplikasi, memberikan data, dan menentukan kebijakan operasional | Tidak menentukan detail teknis pengembangan |
+| Tim pengembang mahasiswa | Menentukan desain teknis, mengembangkan prototipe, dan melakukan pengujian | Tidak dapat menyetujui anggaran atau perubahan operasional UMKM |
+| Karyawan UMKM | Menguji aplikasi dan memberikan masukan berdasarkan pengalaman penggunaan | Tidak memiliki kewenangan menyetujui anggaran atau implementasi penuh |
+
+**Analisis authority:**
+
+Pemilik UMKM menjadi decision maker untuk keputusan penggunaan aplikasi. Tim pengembang bertanggung jawab pada aspek teknis, sedangkan karyawan berperan sebagai pengguna yang memberikan evaluasi.
+
+Dengan pembagian tersebut, keputusan implementasi perlu memperoleh persetujuan pemilik UMKM dan mempertimbangkan masukan dari calon pengguna.
+
+## 4. Options dan Trade-off
+
+Beberapa alternatif tindakan yang dapat dipertimbangkan adalah:
+
+| Opsi | Deskripsi | Keuntungan | Trade-off |
+|---|---|---|---|
+| A. Implementasi langsung | Menggunakan seluruh fitur aplikasi sekaligus | Digitalisasi dapat dilakukan lebih cepat | Risiko kesalahan dan kesulitan adaptasi lebih tinggi |
+| B. Pilot project | Menguji aplikasi pada sebagian proses terlebih dahulu | Risiko lebih terkendali dan memperoleh feedback awal | Membutuhkan waktu tambahan untuk pengujian |
+| C. Implementasi bertahap | Menerapkan fitur satu per satu | Pengguna memiliki waktu untuk beradaptasi | Implementasi keseluruhan membutuhkan waktu lebih lama |
+
+**Opsi yang dipilih: Pilot Project.**
+
+Pilot project dipilih karena paling sesuai dengan keterbatasan sumber daya dan kesiapan pengguna. Pengujian dapat dimulai dari fitur pencatatan stok sebelum dilanjutkan ke fitur transaksi keuangan.
+
+Trade-off yang diterima adalah proses implementasi membutuhkan waktu lebih lama, tetapi risiko perubahan operasional dapat dikurangi.
+
+## 5. Agreement dan Action Plan
+
+Berdasarkan pertimbangan tersebut, dirancang kesepakatan tindakan sebagai berikut.
+
+| No. | Owner | Action | Deadline (Simulasi) | Definition of Done |
+|---|---|---|---|---|
+| 1 | Pemilik UMKM | Menyerahkan contoh data stok dan transaksi | 9 Desember 2026 | Data tersedia dalam spreadsheet dan dapat digunakan tim pengembang |
+| 2 | Tim pengembang | Membuat prototipe fitur pencatatan stok | 13 Desember 2026 | Prototipe dapat menampilkan dan memperbarui jumlah stok |
+| 3 | Karyawan UMKM | Menguji prototipe dan memberikan feedback | 15 Desember 2026 | Tersedia catatan pengujian serta masukan pengguna |
+
+**Prasyarat dan sumber daya:**
+
+- Data stok dan transaksi dari pemilik UMKM.
+- Laptop dan perangkat pengembangan.
+- Akses ke prototipe aplikasi.
+- Waktu pengujian yang disepakati bersama.
+
+**Mekanisme tindak lanjut:**
+
+Setiap pihak melaporkan perkembangan melalui grup komunikasi proyek. Checkpoint direncanakan pada 11 Desember 2026 untuk memeriksa ketersediaan data dan perkembangan prototipe.
+
+Apabila terdapat kendala, pihak terkait perlu menyampaikan hambatan dan alternatif penyelesaiannya sebelum tenggat waktu.
+
+## 6. Commitment Loop dan Action Evidence
+
+| Fase | Rencana pelaksanaan | Evidence yang dibutuhkan |
+|---|---|---|
+| Promise | Pemilik UMKM menyetujui penyerahan data | Catatan kesepakatan |
+| Checkpoint | Memeriksa kelengkapan data dan perkembangan prototipe | Catatan progres |
+| Evidence & Review | Memeriksa fungsi prototipe dan hasil pengujian | Screenshot, tautan prototipe, dan hasil pengujian |
+| Acceptance | Pemilik UMKM mengevaluasi hasil pilot project | Feedback dan persetujuan hasil evaluasi |
+
+**Rencana evidence:**
+
+1. File spreadsheet yang berisi contoh data stok dan transaksi.
+2. Screenshot prototipe aplikasi.
+3. Dokumentasi pengujian fitur pencatatan stok.
+4. Catatan feedback dari karyawan UMKM.
+5. Dokumentasi checkpoint dan keputusan tindak lanjut.
+
+Evidence tersebut masih berupa kebutuhan dokumentasi yang direncanakan. Keberhasilan tindakan baru dapat dinyatakan setelah bukti aktual tersedia dan diperiksa oleh pihak terkait.
+
+## 7. Relationship Review
+
+Dalam skenario ini, potensi perbedaan pendapat dapat muncul antara pemilik UMKM yang menginginkan aplikasi segera digunakan dan tim pengembang yang membutuhkan waktu untuk memastikan kualitas sistem.
+
+Perbedaan tersebut perlu diselesaikan melalui komunikasi terbuka dengan menjelaskan risiko dan keterbatasan masing-masing pihak.
+
+Pendekatan yang digunakan adalah person-centered closing, yaitu memahami alasan di balik keraguan pengguna, menawarkan alternatif yang realistis, dan tidak memaksakan persetujuan.
+
+Pemilik UMKM tetap memiliki hak untuk menunda implementasi apabila belum siap. Tim pengembang juga perlu menyampaikan batas kemampuan teknis dan waktu secara transparan.
+
+## 8. Refleksi
+
+Melalui tantangan ini, saya memahami bahwa desire tidak selalu berujung pada action. Seseorang dapat menginginkan suatu perubahan, tetapi belum tentu memiliki sumber daya, kemampuan, atau kewenangan untuk langsung melaksanakannya.
+
+Barrier map membantu mengidentifikasi hambatan yang perlu diselesaikan, sedangkan authority map memperjelas siapa yang memiliki hak untuk mengambil keputusan.
+
+Selain itu, negosiasi tidak seharusnya berfokus pada memaksa pihak lain menerima solusi, tetapi pada menemukan alternatif yang dapat dijalankan bersama. Agreement yang baik harus memiliki penanggung jawab, tindakan spesifik, tenggat waktu, serta definisi selesai yang dapat diverifikasi.
+
+**Kesimpulan:** Keberhasilan TAIDA IV tidak hanya diukur dari tercapainya kesepakatan, tetapi dari kemampuan mengubah kesepakatan menjadi tindakan nyata yang dapat diperiksa dan dipertanggungjawabkan.
+

@@ -8,18 +8,342 @@ description: "Framing, deliberation, sufficient agreement, dan collective action
 categories: [Community, Deliberation]
 ---
 
-## Kompetensi target
+---
+title: "Community Communication Challenge"
+week: 12
+status: "Draft Lengkap — Simulasi Akademik"
+self_score: "—"
+assessor_score: "—"
+description: "Framing, deliberation, sufficient agreement, dan collective action."
+categories: [Community, Deliberation, Communication, Leadership]
+---
 
-Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
+# WEEK 12 — COMMUNITY COMMUNICATION CHALLENGE
 
-## Evidence wajib
+## 1. Identitas dan Konteks Kasus
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+**Judul Kasus:** Menciptakan Ruang Publik yang Nyaman bagi Seluruh Warga
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Isu utama:** Perbedaan kepentingan dalam penggunaan taman atau lapangan warga pada malam hari.
 
-{{< include ../includes/evidence-template.md >}}
+**Latar belakang:**
+
+Sebuah taman lingkungan digunakan oleh berbagai kelompok masyarakat. Pada siang hari, taman menjadi tempat bermain anak-anak, berolahraga, dan berjualan. Namun, pada malam hari, taman sering digunakan oleh kelompok remaja untuk berkumpul hingga larut malam.
+
+Kondisi tersebut menimbulkan perbedaan pendapat. Sebagian warga merasa terganggu oleh kebisingan, sementara kelompok remaja membutuhkan ruang berkumpul yang terjangkau dan terbuka. Pedagang juga bergantung pada aktivitas pengunjung untuk memperoleh penghasilan.
+
+Pengelola lingkungan menghadapi keterbatasan anggaran dan tenaga untuk menjaga ketertiban taman.
+
+**Tujuan komunikasi:**
+
+Menciptakan kesepahaman yang memungkinkan seluruh pihak menggunakan ruang publik secara adil tanpa mengabaikan kebutuhan, keamanan, dan kepentingan masing-masing kelompok.
+
+## 2. Community Person Map
+
+Community tidak dapat dipahami sebagai satu kelompok dengan satu kepentingan. Setiap individu memiliki pengalaman, kebutuhan, kekhawatiran, dan tingkat pengaruh yang berbeda.
+
+| Pemangku Kepentingan | Kepentingan | Kekhawatiran | Power / Pengaruh |
+|---|---|---|---|
+| Warga lansia | Ketenangan dan keamanan lingkungan | Kebisingan pada malam hari | Pengalaman dan legitimasi sosial |
+| Orang tua | Keamanan anak dan kebersihan taman | Anak terpapar lingkungan tidak aman | Pengaruh dalam komunitas keluarga |
+| Remaja | Ruang berkumpul dan berekspresi | Kehilangan ruang sosial | Partisipasi dan mobilisasi teman |
+| Pedagang kecil | Keberlangsungan pendapatan | Kehilangan pelanggan akibat pembatasan | Aktivitas ekonomi lokal |
+| Pengelola lingkungan | Ketertiban dan keberlanjutan fasilitas | Keterbatasan anggaran dan tenaga | Kewenangan pengelolaan |
+
+### Analisis Community
+
+Terdapat ketimpangan pengaruh di antara para pemangku kepentingan. Pengelola memiliki kewenangan formal, sedangkan warga lansia dan orang tua memiliki pengaruh sosial. Remaja dan pedagang berpotensi memiliki suara lebih kecil dalam pengambilan keputusan.
+
+Karena itu, proses deliberasi harus memastikan bahwa pihak yang memiliki kewenangan lebih besar tidak mendominasi keputusan.
+
+## 3. Fact, Story, Value, dan Position
+
+Pemisahan empat elemen ini penting agar konflik tidak hanya dipahami melalui tuntutan masing-masing pihak.
+
+| Pihak | Fact | Story / Interpretation | Value | Position |
+|---|---|---|---|---|
+| Lansia | Taman masih digunakan hingga malam | Aktivitas malam dianggap mengganggu ketenangan | Kesehatan dan keamanan | Taman ditutup pukul 21.00 |
+| Orang tua | Anak-anak menggunakan taman pada sore hari | Taman harus menjadi lingkungan yang aman | Perlindungan keluarga | Pengawasan dan aturan penggunaan |
+| Remaja | Tidak banyak ruang berkumpul gratis | Pembatasan dianggap menghilangkan ruang ekspresi | Kebebasan dan koneksi sosial | Jam penggunaan tidak dibatasi terlalu ketat |
+| Pedagang | Pendapatan bergantung pada pengunjung | Pembatasan jam dianggap mengurangi pelanggan | Keberlangsungan ekonomi | Tetap diperbolehkan berjualan |
+| Pengelola | Anggaran dan petugas terbatas | Pengelolaan malam hari sulit dilakukan | Ketertiban dan efisiensi | Pembatasan penggunaan taman |
+
+**Temuan utama:**
+
+Konflik tidak hanya muncul karena perbedaan fakta, tetapi juga karena interpretasi dan nilai yang berbeda.
+
+Contohnya, aktivitas remaja yang dianggap sebagai gangguan oleh sebagian warga dapat dipandang sebagai kebutuhan interaksi sosial oleh kelompok remaja.
+
+Fasilitator perlu membantu setiap pihak memahami alasan di balik posisi masing-masing sebelum mencari keputusan bersama.
+
+## 4. Reframing: Tiga Alternatif Frames
+
+Masalah yang sama dapat dipahami melalui beberapa sudut pandang. Pemilihan frame akan memengaruhi solusi yang dapat dibayangkan oleh komunitas.
+
+### Frame 1 — Ketertiban dan Keamanan
+
+Fokus pada keamanan lingkungan, kenyamanan warga, dan pengurangan kebisingan.
+
+Pertanyaan utama:
+
+Bagaimana taman dapat tetap digunakan tanpa mengganggu ketertiban dan keamanan lingkungan?
+
+### Frame 2 — Hak atas Ruang Publik
+
+Fokus pada akses yang adil terhadap fasilitas umum bagi seluruh kelompok masyarakat.
+
+Pertanyaan utama:
+
+Bagaimana setiap kelompok dapat memperoleh kesempatan menggunakan ruang publik tanpa merasa didiskriminasi?
+
+### Frame 3 — Keberlanjutan Komunitas
+
+Fokus pada hubungan sosial, aktivitas ekonomi, dan tanggung jawab bersama dalam menjaga fasilitas umum.
+
+Pertanyaan utama:
+
+Bagaimana taman dapat menjadi ruang bersama yang mendukung interaksi sosial sekaligus keberlangsungan aktivitas ekonomi warga?
+
+### Collaborative Frame yang Dipilih
+
+"Bagaimana seluruh warga dapat mengelola penggunaan taman pada malam hari agar tetap aman, nyaman, dan inklusif, sekaligus mempertahankan ruang interaksi sosial serta peluang ekonomi bagi masyarakat?"
+
+Frame ini tidak menyalahkan satu kelompok dan membuka ruang bagi berbagai alternatif penyelesaian.
+
+## 5. Community TAIDA Map
+
+| Tahap | Penerapan | Output |
+|---|---|---|
+| Target | Lansia, orang tua, remaja, pedagang, pengelola | Stakeholder teridentifikasi |
+| Attention | Mengangkat persoalan penggunaan taman | Kesadaran terhadap masalah bersama |
+| Interest | Memperkenalkan alternatif pengelolaan taman | Ketertarikan pada solusi |
+| Desire | Menunjukkan manfaat taman yang aman dan inklusif | Keinginan mencapai kondisi bersama |
+| Action | Menjalankan pilot project penggunaan taman | Tindakan kolektif |
+
+### Strategi Komunikasi
+
+Komunikasi tidak dilakukan hanya untuk menyampaikan keputusan, tetapi juga untuk mendengarkan respons setiap pihak.
+
+Setelah tindakan diterapkan, fasilitator perlu kembali mengevaluasi apakah solusi tersebut benar-benar memenuhi kebutuhan masyarakat.
+
+## 6. Option Generation: Lima Alternatif Solusi
+
+Sebelum melakukan voting atau menentukan keputusan, komunitas perlu menghasilkan beberapa alternatif.
+
+| Opsi | Solusi | Kelebihan | Trade-off |
+|---|---|---|---|
+| 1 | Pembatasan jam penggunaan taman | Memberikan kepastian waktu istirahat | Mengurangi waktu aktivitas malam |
+| 2 | Pembagian zona aktivitas | Mengurangi benturan aktivitas | Membutuhkan pengaturan ruang |
+| 3 | Jadwal penggunaan berdasarkan kelompok | Penggunaan lebih terorganisasi | Membutuhkan koordinasi |
+| 4 | Sistem relawan pengawasan | Meningkatkan tanggung jawab bersama | Membutuhkan partisipasi warga |
+| 5 | Pilot project penggunaan taman | Solusi dapat diuji dan dievaluasi | Membutuhkan waktu dan pemantauan |
+
+### Opsi yang Diprioritaskan
+
+Kelompok memilih kombinasi opsi 2, 4, dan 5 sebagai dasar pilot project.
+
+Pertimbangannya adalah solusi tersebut tidak langsung menghilangkan akses kelompok tertentu, tetapi mengatur penggunaan ruang melalui pembagian aktivitas dan tanggung jawab bersama.
+
+## 7. Deliberation Evidence
+
+### A. Tahapan Deliberasi
+
+Simulasi deliberasi dilakukan dengan lima perwakilan pemangku kepentingan.
+
+| Tahap | Aktivitas | Hasil |
+|---|---|---|
+| Listening | Mendengarkan kekhawatiran setiap pihak | Kebutuhan utama teridentifikasi |
+| Fact Checking | Memisahkan fakta dan asumsi | Kesalahpahaman mulai diklarifikasi |
+| Reframing | Mengubah tuduhan menjadi masalah bersama | Fokus diskusi lebih konstruktif |
+| Option Generation | Menghasilkan lima alternatif | Pilihan penyelesaian semakin luas |
+| Deliberation | Membandingkan manfaat dan risiko | Trade-off dapat dipahami |
+| Agreement | Menentukan pilot project | Kesepakatan sementara terbentuk |
+
+### B. Contoh Interaksi Deliberasi
+
+**Warga lansia:**
+
+"Kami tidak melarang anak muda berkumpul, tetapi suara yang terlalu keras membuat kami kesulitan beristirahat."
+
+**Remaja:**
+
+"Kami juga membutuhkan tempat berkumpul. Tidak semua dari kami memiliki fasilitas atau tempat lain untuk berinteraksi."
+
+**Pedagang:**
+
+"Jika taman ditutup terlalu cepat, pendapatan kami bisa berkurang karena sebagian pelanggan datang pada malam hari."
+
+**Pengelola:**
+
+"Kami memahami semua kebutuhan tersebut, tetapi pengawasan malam hari memiliki keterbatasan tenaga dan anggaran."
+
+**Fasilitator:**
+
+"Sepertinya semua pihak sebenarnya memiliki tujuan yang dapat dipertemukan, yaitu mempertahankan taman sebagai ruang publik yang nyaman. Bagaimana jika kita mencoba pembagian zona dan pengaturan waktu terlebih dahulu, kemudian mengevaluasi dampaknya?"
+
+### C. Hasil Deliberasi
+
+Dari diskusi tersebut, muncul beberapa kesamaan:
+
+1. Semua pihak menginginkan taman tetap dapat digunakan.
+2. Keamanan dan kebersihan harus menjadi tanggung jawab bersama.
+3. Kebisingan perlu dikendalikan, terutama pada malam hari.
+4. Remaja tetap membutuhkan ruang interaksi sosial.
+5. Pedagang membutuhkan kepastian mengenai akses aktivitas ekonomi.
+
+Kesepakatan tidak berarti semua pihak memiliki pendapat yang sama. Kesepakatan berarti mereka bersedia mencoba tindakan yang dianggap cukup adil dan dapat dievaluasi.
+
+## 8. Sufficient Agreement dan Safeguards
+
+### A. Bagian yang Disepakati
+
+- Taman tetap menjadi fasilitas publik.
+- Aktivitas malam perlu memiliki aturan yang jelas.
+- Kebersihan dan keamanan menjadi tanggung jawab bersama.
+- Penggunaan taman perlu dievaluasi secara berkala.
+- Setiap kelompok berhak menyampaikan keberatan.
+
+### B. Bagian yang Belum Sepenuhnya Disepakati
+
+- Jam penutupan taman.
+- Batas aktivitas pedagang pada malam hari.
+- Besarnya tanggung jawab pengawasan remaja.
+- Pembagian anggaran untuk fasilitas keamanan.
+
+Perbedaan tersebut tidak harus diselesaikan secara paksa sebelum tindakan awal dapat dilakukan.
+
+### C. Safeguards
+
+| Risiko | Perlindungan |
+|---|---|
+| Remaja kehilangan akses ruang publik | Menyediakan zona berkumpul yang jelas |
+| Lansia terganggu kebisingan | Menetapkan batas kebisingan dan jam tenang |
+| Pedagang kehilangan pendapatan | Menyediakan area berjualan yang teratur |
+| Pengawasan tidak berjalan | Membentuk jadwal relawan |
+| Terjadi konflik baru | Menyediakan mekanisme pengaduan |
+| Kelompok minoritas tidak didengar | Membuka forum evaluasi bagi semua pihak |
+
+**Prinsip penting:** Silence is not agreement. Tidak adanya penolakan bukan berarti semua orang menyetujui keputusan.
+
+## 9. Collective Action: Pilot Project
+
+### Nama Program
+
+**Taman Bersama: Ruang Publik Aman dan Inklusif**
+
+### Tujuan
+
+Menguji sistem pengelolaan taman yang mempertimbangkan kebutuhan berbagai kelompok masyarakat.
+
+### Durasi
+
+Empat minggu.
+
+### Rencana Pelaksanaan
+
+| Minggu | Aktivitas | Output |
+|---|---|---|
+| 1 | Sosialisasi dan pembagian zona | Aturan penggunaan disepakati |
+| 2 | Implementasi pembagian zona dan jadwal | Sistem mulai berjalan |
+| 3 | Pemantauan aktivitas dan pengumpulan masukan | Data awal diperoleh |
+| 4 | Evaluasi bersama | Keputusan perbaikan ditetapkan |
+
+### Pembagian Tanggung Jawab
+
+| Pihak | Tindakan | Indikator |
+|---|---|---|
+| Lansia dan orang tua | Memberikan masukan mengenai kenyamanan | Masukan terdokumentasi |
+| Remaja | Menjaga kebersihan dan ketertiban | Tidak ada pelanggaran aturan yang dilaporkan |
+| Pedagang | Menjaga area berjualan | Area tetap bersih dan tertata |
+| Pengelola | Mengatur zona dan jadwal relawan | Aturan tersedia dan dapat diakses |
+| Fasilitator | Mengumpulkan feedback | Laporan evaluasi tersedia |
+
+### Kondisi Stop atau Scale
+
+Pilot project dapat dihentikan sementara jika terjadi masalah keamanan serius, pelanggaran hak penggunaan ruang publik, atau dampak negatif yang tidak dapat dikendalikan.
+
+Program dapat diperluas jika indikator kenyamanan, kebersihan, partisipasi, dan keamanan menunjukkan perbaikan serta seluruh kelompok memiliki akses yang layak.
+
+## 10. Deliberation Safeguards
+
+Untuk menjaga proses deliberasi tetap adil, diterapkan beberapa prinsip berikut:
+
+1. **Equal Opportunity to Speak:** Setiap pihak mendapatkan kesempatan bicara.
+2. **Fair Paraphrasing:** Fasilitator menyampaikan kembali pendapat tanpa mengubah makna.
+3. **Minority Protection:** Kepentingan kelompok dengan pengaruh lebih kecil tetap diperhitungkan.
+4. **Transparency:** Dasar pengambilan keputusan dijelaskan kepada seluruh pihak.
+5. **Right to Disagree:** Setiap pihak tetap boleh menyampaikan ketidaksetujuan.
+6. **Accountability:** Setiap kesepakatan harus memiliki penanggung jawab dan indikator keberhasilan.
+
+## 11. Review Plan dan Relationship Evaluation
+
+Keberhasilan collective action tidak hanya dilihat dari penyelesaian masalah, tetapi juga dari kualitas hubungan antarpihak.
+
+### A. Task Outcome
+
+Indikator evaluasi:
+
+- Apakah pembagian zona berjalan?
+- Apakah tingkat kebisingan lebih terkendali?
+- Apakah taman tetap dapat digunakan oleh seluruh kelompok?
+- Apakah tanggung jawab pengawasan berjalan?
+- Apakah pedagang tetap memiliki akses ekonomi?
+
+### B. Relationship Outcome
+
+Indikator evaluasi:
+
+- Apakah setiap pihak merasa didengarkan?
+- Apakah kepercayaan antarwarga meningkat?
+- Apakah konflik dapat dibicarakan tanpa serangan personal?
+- Apakah kelompok dengan pengaruh kecil memperoleh ruang bicara?
+- Apakah seluruh pihak bersedia bekerja sama kembali?
+
+### C. Jadwal Review
+
+Evaluasi dilakukan pada akhir minggu kedua dan keempat.
+
+Hasil evaluasi akan digunakan untuk:
+- Mempertahankan kebijakan yang efektif.
+- Memperbaiki kebijakan yang belum berjalan.
+- Mengubah pembagian zona jika diperlukan.
+- Menghentikan aktivitas yang menimbulkan risiko serius.
+- Menentukan apakah program dapat dilanjutkan.
+
+## 12. AI Transparency Statement
+
+AI digunakan sebagai pendamping dalam proses penyusunan analisis akademik.
+
+**Peran AI:**
+- Membantu mengidentifikasi perspektif pemangku kepentingan.
+- Menyusun alternatif framing masalah.
+- Mengembangkan opsi penyelesaian konflik.
+- Membantu menyusun struktur pilot project.
+- Mengidentifikasi risiko dan indikator evaluasi.
+
+**Batas penggunaan AI:**
+
+Hasil analisis AI tidak dianggap sebagai bukti konsultasi masyarakat. Perspektif yang dihasilkan merupakan simulasi berdasarkan kasus yang disusun, bukan representasi langsung dari seluruh warga.
+
+Keputusan nyata tetap membutuhkan komunikasi, validasi, dan persetujuan dari pihak-pihak yang terdampak.
+
+## 13. Refleksi Pembelajaran
+
+Melalui Community Communication Challenge, saya memahami bahwa membangun komunikasi komunitas bukan sekadar mencari keputusan yang disetujui mayoritas.
+
+Setiap orang memiliki kebutuhan dan pengalaman yang berbeda. Oleh karena itu, seorang fasilitator harus mampu mendengarkan perspektif yang beragam, memisahkan fakta dari interpretasi, serta mengubah konflik menjadi kesempatan untuk menemukan solusi bersama.
+
+Saya juga memahami bahwa consensus penuh tidak selalu realistis. Sufficient agreement dapat menjadi pendekatan yang lebih praktis selama keputusan tetap adil, memiliki safeguards, dan menyediakan ruang evaluasi.
+
+Hal yang paling penting adalah bahwa tindakan kolektif tidak berhenti pada kesepakatan. Setiap tindakan harus menghasilkan pembelajaran yang dapat memperbaiki hubungan dan kualitas kehidupan komunitas.
+
+## 14. Kesimpulan
+
+Community communication membutuhkan kemampuan untuk memahami manusia sebelum menentukan solusi.
+
+Melalui pendekatan TAIDA, proses komunikasi dimulai dengan mengenali pihak-pihak yang terlibat, membangun perhatian terhadap masalah bersama, mengembangkan ketertarikan terhadap alternatif solusi, menumbuhkan keinginan mencapai common good, dan mewujudkannya melalui collective action.
+
+**Prinsip yang saya pegang:**
+
+*Persons before factions. Facts before attacks. Options before voting. Action with safeguards. Learning after action.*
+
