@@ -1,0 +1,314 @@
+
+---
+title: "Meningkatkan Kesadaran dan Kepedulian Mahasiswa terhadap Permasalahan Akademik"
+subtitle: "Membangun Kebiasaan Belajar yang Lebih Efektif melalui Pendekatan TAIDA"
+author: "Jevon Cleverivello Aritonang"
+lang: id
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: slide
+    width: 1280
+    height: 720
+    margin: 0.08
+    center: false
+    navigation-mode: linear
+    controls-layout: edges
+    auto-stretch: true
+    title-slide: true
+    include-in-header:
+      - text: |
+          <style>
+          :root {
+            --navy: #0B2A5B;
+            --blue: #1D5FD0;
+            --sky: #5BA8F5;
+            --light: #EAF1FB;
+            --ink: #25334A;
+          }
+
+          .reveal {
+            font-family: Arial, sans-serif;
+            font-size: 25px;
+            color: var(--ink);
+          }
+
+          .reveal .slides {
+            text-align: left;
+          }
+
+          .reveal h1 {
+            font-size: 2.05em;
+            line-height: 1.2;
+            color: var(--navy);
+            font-weight: 800;
+            text-transform: none;
+          }
+
+          .reveal h2 {
+            color: var(--navy);
+            font-size: 1.55em;
+            font-weight: 800;
+            text-transform: none;
+            border-left: 7px solid var(--blue);
+            padding-left: 18px;
+            margin-bottom: 28px;
+          }
+
+          .reveal h3 {
+            color: var(--blue);
+            font-size: 1.05em;
+            text-transform: none;
+            margin-bottom: 8px;
+          }
+
+          .reveal p {
+            line-height: 1.4;
+            margin: 12px 0;
+          }
+
+          .reveal ul {
+            display: block;
+            margin-left: 0.8em;
+          }
+
+          .reveal li {
+            margin-bottom: 13px;
+            line-height: 1.3;
+          }
+
+          .reveal strong {
+            color: var(--blue);
+          }
+
+          .reveal blockquote {
+            width: 90%;
+            padding: 20px 25px;
+            border-left: 6px solid var(--sky);
+            background: var(--light);
+            color: var(--navy);
+            box-shadow: none;
+            font-style: italic;
+          }
+
+          .reveal .slide-number {
+            color: var(--blue);
+            background: transparent;
+          }
+
+          .reveal .progress {
+            color: var(--blue);
+          }
+
+          .reveal .title h1 {
+            color: var(--navy);
+            font-size: 2.1em;
+          }
+
+          .reveal .title h2 {
+            border: none;
+            padding: 0;
+            color: var(--blue);
+            font-size: 1.1em;
+          }
+
+          .reveal .title p {
+            color: #64748B;
+          }
+
+          .reveal table {
+            font-size: 0.78em;
+            border-collapse: collapse;
+            width: 100%;
+          }
+
+          .reveal th {
+            background: var(--navy);
+            color: white;
+          }
+
+          .reveal th, .reveal td {
+            padding: 12px 15px;
+            border: 1px solid #D5DFED;
+          }
+
+          .reveal tr:nth-child(even) {
+            background: var(--light);
+          }
+
+          </style>
+---
+
+## Permasalahan Akademik Mahasiswa
+
+### Tantangan dalam Kehidupan Perkuliahan
+
+Mahasiswa Informatika menghadapi tuntutan akademik yang tidak hanya membutuhkan pemahaman teori, tetapi juga kemampuan praktik dan manajemen diri.
+
+**Lima permasalahan yang sering dihadapi:**
+
+1. **Prokrastinasi**  
+   Menunda tugas hingga mendekati deadline.
+
+2. **Kesulitan memahami materi**  
+   Algoritma, matematika diskrit, dan struktur data membutuhkan latihan konsisten.
+
+3. **Manajemen waktu**  
+   Sulit membagi waktu antara kuliah, organisasi, dan kehidupan pribadi.
+
+4. **Belajar tidak konsisten**  
+   Intensitas belajar meningkat hanya ketika ujian mendekat.
+
+5. **Ketergantungan pada AI**  
+   Mengandalkan jawaban instan tanpa memahami proses penyelesaian.
+
+**Dampak:** Motivasi menurun, tekanan akademik meningkat, dan proses pembelajaran menjadi kurang optimal.
+
+---
+
+## TARGET & ATTENTION
+
+### Siapa yang Ingin Kita Jangkau?
+
+**TARGET UTAMA**
+
+Mahasiswa Informatika ITB, khususnya tahun pertama dan kedua.
+
+Karakteristik:
+- Jadwal kuliah dan praktikum padat.
+- Menghadapi materi teknis yang kompleks.
+- Memiliki aktivitas organisasi dan non-akademik.
+- Sedang membangun pola belajar mandiri.
+
+### Bagaimana Menarik Perhatian Mereka?
+
+**ATTENTION**
+
+Membangun kesadaran melalui permasalahan yang dekat dengan kehidupan sehari-hari mahasiswa.
+
+> "Tugas belum selesai, praktikum menumpuk, ujian semakin dekat. Apakah kamu benar-benar belajar, atau hanya bertahan sampai semester berakhir?"
+
+**Media komunikasi:**
+- Poster dan infografis digital.
+- Konten edukatif Instagram.
+- Diskusi ringan antarmahasiswa.
+
+---
+
+## INTEREST: Mengenalkan Solusi
+
+### Belajar Lebih Efektif, Bukan Sekadar Lebih Lama
+
+Lima metode yang dapat diterapkan untuk memperbaiki kebiasaan belajar:
+
+**01 — Active Recall**
+
+Mengingat kembali materi tanpa melihat catatan untuk menguji pemahaman.
+
+**02 — Spaced Repetition**
+
+Mengulang materi secara berkala agar lebih mudah diingat dalam jangka panjang.
+
+**03 — Time Blocking**
+
+Membagi waktu secara terencana untuk belajar, tugas, organisasi, dan istirahat.
+
+**04 — Peer Learning**
+
+Berdiskusi dan belajar bersama teman untuk bertukar pemahaman.
+
+**05 — AI secara Bijak**
+
+Memanfaatkan AI sebagai pendamping belajar, bukan pengganti proses berpikir.
+
+**Pesan utama:** Metode belajar yang tepat dapat membantu mahasiswa memahami materi secara lebih efektif.
+
+---
+
+## DESIRE: Membangun Keinginan untuk Berubah
+
+### Apa yang Akan Didapatkan?
+
+Perubahan kebiasaan belajar diharapkan memberikan manfaat nyata:
+
+- **Pemahaman lebih mendalam** — tidak hanya menghafal, tetapi memahami konsep.
+- **Tekanan lebih terkendali** — tugas dapat diselesaikan secara bertahap.
+- **Persiapan lebih matang** — lebih siap menghadapi ujian dan praktikum.
+- **Waktu lebih seimbang** — aktivitas akademik dan pribadi lebih terorganisasi.
+- **Kepercayaan diri meningkat** — lebih mampu menyelesaikan persoalan teknis secara mandiri.
+
+> "Kuliah bukan tentang seberapa sering kamu berhasil melewati deadline, tetapi seberapa banyak hal yang benar-benar kamu pahami."
+
+**Tujuan:** Membentuk mahasiswa yang lebih mandiri, konsisten, dan bertanggung jawab terhadap proses belajarnya.
+
+---
+
+## ACTION: Mulai dari Langkah Nyata
+
+### Enam Langkah Perubahan
+
+**01. Susun Jadwal Mingguan**
+
+Buat jadwal belajar yang realistis dan sesuai aktivitas.
+
+**02. Tentukan Prioritas**
+
+Kerjakan tugas berdasarkan urgensi, tingkat kesulitan, dan deadline.
+
+**03. Belajar Secara Konsisten**
+
+Sediakan waktu khusus untuk belajar mandiri setiap hari.
+
+**04. Bentuk Kelompok Belajar**
+
+Diskusikan materi sulit bersama teman.
+
+**05. Evaluasi Progres**
+
+Identifikasi materi yang sudah dan belum dipahami setiap minggu.
+
+**06. Manfaatkan Konsultasi**
+
+Jangan ragu meminta bantuan dosen, asisten, atau teman.
+
+
+---
+
+## Implementasi Pendekatan TAIDA
+
+### Dari Kesadaran Menuju Perubahan Perilaku
+
+| Tahap | Strategi | Hasil yang Diharapkan |
+|---|---|---|
+| **T — Target** | Menentukan mahasiswa Informatika ITB sebagai sasaran | Audiens tepat |
+| **A — Attention** | Mengangkat masalah akademik sehari-hari | Kesadaran terbentuk |
+| **I — Interest** | Mengenalkan metode belajar efektif | Ketertarikan muncul |
+| **D — Desire** | Menjelaskan manfaat perubahan | Motivasi meningkat |
+| **A — Action** | Mendorong penerapan kebiasaan baru | Perubahan dilakukan |
+
+**Indikator keberhasilan:**
+- Mahasiswa mengenali permasalahan akademiknya.
+- Mahasiswa mengetahui alternatif metode belajar.
+- Mahasiswa mulai menerapkan kebiasaan belajar yang lebih terstruktur.
+- Mahasiswa melakukan evaluasi terhadap progresnya.
+
+---
+
+## Kesimpulan
+
+### Perubahan Dimulai dari Kesadaran
+
+Permasalahan akademik bukan sesuatu yang harus dibiarkan. Mahasiswa dapat mengambil peran aktif untuk memperbaiki proses belajarnya melalui kebiasaan yang lebih terencana.
+
+**TAIDA membantu mengarahkan proses perubahan:**
+
+1. **Target** — Menentukan siapa yang ingin dijangkau.
+2. **Attention** — Membangun kesadaran terhadap masalah.
+3. **Interest** — Memperkenalkan solusi yang relevan.
+4. **Desire** — Menumbuhkan motivasi untuk berubah.
+5. **Action** — Mewujudkan perubahan melalui tindakan nyata.
+
+> "Perubahan kecil yang dilakukan secara konsisten dapat menjadi fondasi kehidupan akademik yang lebih produktif, seimbang, dan bermakna."
+
+### Mulai dari kesadaran, lanjutkan dengan tindakan.
