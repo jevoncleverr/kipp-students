@@ -4,12 +4,40 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
+**ID artefak, PR, dan hasil validasi:**
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+- **C-V01:** [PR #9 – Case Study](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)
+- **K-V02:** [PR #56 – Presentasi Akademik, Storytelling, dan TAIDA](https://github.com/azral1962/kipp-triune-academic-commons/pull/56)
+- **Tim:** Tim 10
+- **Kontributor:** Jevon Cleverivello Aritonang
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| **Review lintas tim – C-V01** | Ditemukan beberapa hal yang perlu diperjelas, yaitu ketidakkonsistenan status verifikasi 12 angka, penggunaan versi infografik v0.2 dan v1.0, status uji pengguna U01/U02, serta dokumentasi peer review. | Memberikan masukan melalui fitur review GitHub dengan keputusan Request changes. Pembuat artefak diminta menyelaraskan dokumentasi dan memperjelas status setiap tahapan. Revisi dari pembuat artefak masih menunggu. | Jevon Cleverivello Aritonang (Tim 10). [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) |
+| **Penyusunan artefak – K-V02** | Materi perlu menjelaskan cara menyusun presentasi akademik yang terstruktur, menyesuaikan penyampaian dengan audiens, serta menggunakan storytelling dan visualisasi untuk menyampaikan informasi. | Menyusun materi Knowledge yang mencakup sasaran pembelajaran, konsep inti, peta konsep, contoh penerapan teknologi, latihan, evaluasi, referensi, dan catatan penggunaan AI. Artefak telah diajukan melalui Draft Pull Request dan masih menunggu review. | Jevon Cleverivello Aritonang (Tim 10). [PR #56](https://github.com/azral1962/kipp-triune-academic-commons/pull/56) |
+| **Uji pengguna di luar tim – K-V02** | Uji pengguna dengan minimal dua orang di luar tim belum dilaksanakan. Belum tersedia data mengenai pemahaman, kendala, maupun pengalaman pengguna saat mempelajari materi. | Pengujian direncanakan dengan memberikan tugas membaca dan memahami materi K-V02 kepada minimal dua pengguna. Hasil pengujian akan digunakan untuk mengevaluasi kejelasan penjelasan, struktur materi, dan efektivitas contoh serta latihan. Hasil aktual akan dicatat setelah pengujian dilakukan. | Jevon Cleverivello Aritonang (Tim 10). [PR #56](https://github.com/azral1962/kipp-triune-academic-commons/pull/56) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+## Deklarasi Penggunaan AI
+
+Dalam proses penyusunan artefak K-V02, ChatGPT (GPT-6) digunakan sebagai alat bantu untuk mendukung proses pengembangan materi. Penggunaannya meliputi:
+
+1. **Penyusunan struktur materi:** Membantu merancang urutan pembahasan agar materi tersusun secara sistematis dan mudah diikuti.
+2. **Pengembangan konsep:** Membantu menjelaskan konsep presentasi akademik, storytelling, TAIDA, dan prinsip visualisasi.
+3. **Pengembangan contoh dan latihan:** Membantu menyusun contoh penerapan teknologi, latihan, serta pertanyaan evaluasi pemahaman.
+4. **Penyuntingan bahasa:** Membantu memperbaiki kejelasan kalimat, alur penjelasan, dan konsistensi istilah.
+
+**Keluaran AI yang digunakan:** Rekomendasi struktur materi, alternatif penjelasan konsep, rancangan contoh penerapan, dan ide latihan yang kemudian disesuaikan dengan kebutuhan artefak.
+
+**Keluaran AI yang tidak langsung digunakan:** Informasi, klaim, dan referensi yang belum dapat dipastikan kebenarannya tidak digunakan sebagai fakta final tanpa pemeriksaan lebih lanjut.
+
+**Pemeriksaan manusia:** Penulis tetap bertanggung jawab untuk memeriksa kesesuaian konsep, ketepatan contoh, relevansi sumber, dan kualitas keseluruhan materi sebelum artefak dinyatakan selesai.
+
+**Keterbatasan:** AI dapat menghasilkan informasi yang kurang tepat, penjelasan yang terlalu umum, maupun referensi yang tidak akurat. Oleh karena itu, AI digunakan sebagai alat bantu penyusunan dan penyuntingan, bukan sebagai pengganti verifikasi sumber, penilaian kritis, maupun tanggung jawab penulis.
+
+## Catatan Review dan Pengujian
+
+Review lintas tim terhadap C-V01 telah dilakukan melalui PR #9 dengan memberikan masukan mengenai konsistensi dokumentasi dan kejelasan status pengerjaan. Tindak lanjut berupa revisi masih menunggu pembuat artefak.
+
+Sementara itu, K-V02 telah diajukan melalui PR #56 dalam status Draft. Proses review dan pengujian pengguna masih perlu dilakukan sebelum artefak dinyatakan siap.
+
+Hasil pengujian pengguna, temuan tambahan, serta perubahan yang dilakukan setelah proses review akan diperbarui berdasarkan bukti pelaksanaan yang sebenarnya.

@@ -4,7 +4,110 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:**
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+- **Artefak K-V02:** [Presentasi Akademik, Storytelling, dan TAIDA](https://github.com/azral1962/kipp-triune-academic-commons/blob/main/topics/05-visualization-presentation/01-knowledge/05-01-02-k-v02.qmd)
+- **Pull Request:** [PR #56 – K-V02](https://github.com/azral1962/kipp-triune-academic-commons/pull/56)
+- **Repositori:** [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons)
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## 1. Kebutuhan Pengguna
+
+Artefak K-V02 dikembangkan untuk membantu mahasiswa dan pembelajar memahami cara menyusun serta menyampaikan presentasi akademik secara efektif. Presentasi tidak hanya berfungsi sebagai media untuk memindahkan informasi kepada audiens, tetapi juga sebagai sarana membangun pemahaman melalui penyampaian yang terstruktur, penggunaan visualisasi, dan storytelling.
+
+Beberapa kebutuhan yang menjadi fokus pengembangan materi adalah:
+
+1. Memahami struktur dan tujuan presentasi akademik.
+2. Menyesuaikan isi serta cara penyampaian dengan karakteristik audiens.
+3. Menggunakan storytelling untuk membangun alur penyampaian yang lebih menarik dan mudah dipahami.
+4. Memanfaatkan visualisasi untuk menyederhanakan informasi yang kompleks.
+5. Memahami TAIDA sebagai pendekatan untuk menyusun alur penyampaian yang terarah.
+
+## 2. Demonstrasi Penggunaan Artefak
+
+Demonstrasi K-V02 dirancang dengan memperlihatkan bagaimana materi dapat digunakan secara bertahap oleh pembelajar.
+
+| Tahap | Demonstrasi | Hasil yang diharapkan |
+|---|---|---|
+| Memahami materi | Membaca tujuan pembelajaran, konsep inti, dan peta konsep | Pengguna memahami gambaran umum materi |
+| Mempelajari konsep | Mempelajari prinsip presentasi akademik, storytelling, dan visualisasi | Pengguna memahami konsep dasar yang diperlukan |
+| Melihat contoh | Mengamati contoh penerapan teknologi dalam penyampaian informasi | Pengguna dapat menghubungkan teori dengan situasi nyata |
+| Mengerjakan latihan | Mencoba latihan dan evaluasi yang tersedia | Pengguna dapat mengukur pemahaman secara mandiri |
+| Menerapkan materi | Menggunakan konsep yang dipelajari untuk menyusun presentasi | Pengguna mampu menyusun penyampaian yang lebih terstruktur |
+
+## 3. Penerapan TAIDA dalam Penyajian
+
+TAIDA digunakan sebagai kerangka untuk membangun alur penyajian yang tidak hanya informatif, tetapi juga mendorong audiens memahami masalah dan mempertimbangkan tindakan.
+
+| Tahap | Penerapan dalam K-V02 |
+|---|---|
+| **Tracking** | Mengidentifikasi kebutuhan audiens, topik, serta informasi awal yang perlu dipahami |
+| **Analyzing** | Menganalisis informasi, menentukan pesan utama, dan memilih informasi yang relevan |
+| **Imaging** | Membayangkan bentuk penyampaian yang efektif melalui storytelling, struktur narasi, dan visualisasi |
+| **Deciding** | Menentukan pesan, contoh, media, dan pendekatan penyajian yang paling sesuai |
+| **Acting** | Menyampaikan presentasi serta mengevaluasi pemahaman dan respons audiens |
+
+Melalui pendekatan tersebut, presentasi dipandang sebagai proses yang dimulai dari memahami kebutuhan audiens hingga menyampaikan pesan dan mengevaluasi hasilnya.
+
+## 4. Peran II, CI, dan AI
+
+Pengembangan dan penyajian artefak melibatkan tiga bentuk kontribusi yang saling melengkapi.
+
+| Elemen | Peran dalam pengembangan K-V02 | Contoh penerapan |
+|---|---|---|
+| **II (Individual Intelligence)** | Kemampuan individu dalam memahami materi, berpikir kritis, menyusun ide, dan mengambil keputusan | Menentukan tujuan pembelajaran, memilih konsep utama, serta memeriksa ketepatan materi |
+| **CI (Collective Intelligence)** | Kolaborasi dan pertukaran pengetahuan untuk meningkatkan kualitas artefak | Diskusi dengan anggota tim, pertukaran masukan, dan review lintas tim |
+| **AI (Artificial Intelligence)** | Membantu proses eksplorasi ide, penyusunan struktur, pengembangan contoh, dan penyuntingan | Menggunakan ChatGPT sebagai alat bantu penyusunan materi dan alternatif penjelasan |
+
+Ketiga elemen tersebut tidak berdiri sendiri. II menjadi dasar penilaian dan pengambilan keputusan, CI memperkaya hasil melalui kolaborasi, sedangkan AI membantu mempercepat proses pengembangan. Hasil akhir tetap memerlukan pemeriksaan dan tanggung jawab manusia.
+
+## 5. Hasil Pengembangan dan Validasi
+
+Hasil yang telah dicapai dalam pengembangan K-V02 meliputi:
+
+- Penyusunan materi mengenai presentasi akademik, storytelling, dan TAIDA.
+- Pengorganisasian materi melalui tujuan pembelajaran, konsep inti, dan peta konsep.
+- Penambahan contoh penerapan teknologi agar konsep lebih mudah dihubungkan dengan praktik.
+- Penyusunan latihan dan evaluasi untuk mendukung pembelajaran mandiri.
+- Penyusunan deklarasi penggunaan AI dan penjelasan mengenai pemeriksaan manusia.
+
+Artefak telah diajukan melalui PR #56 dalam status Draft. Oleh karena itu, proses review akhir, uji pengguna, dan validasi dampak pembelajaran masih perlu dilanjutkan.
+
+## 6. Perubahan dan Dampak yang Diharapkan
+
+Pengembangan K-V02 diarahkan untuk menghasilkan perubahan dari proses penyampaian informasi yang hanya berfokus pada isi menjadi penyajian yang memperhatikan kebutuhan audiens, alur cerita, dan efektivitas visualisasi.
+
+| Aspek | Sebelum mempelajari materi | Dampak yang diharapkan |
+|---|---|---|
+| Struktur presentasi | Penyampaian informasi belum tentu memiliki alur yang jelas | Materi dapat disusun secara sistematis |
+| Pemahaman audiens | Penyampaian cenderung berfokus pada sudut pandang presenter | Penyajian lebih memperhatikan kebutuhan audiens |
+| Storytelling | Informasi disampaikan secara terpisah | Informasi memiliki alur yang saling terhubung |
+| Visualisasi | Visual hanya digunakan sebagai pelengkap | Visual membantu menjelaskan informasi dan memperkuat pesan |
+| Evaluasi | Keberhasilan presentasi sulit diukur | Pemahaman audiens dapat dievaluasi melalui latihan dan umpan balik |
+
+Dampak tersebut merupakan target pembelajaran yang diharapkan dan belum dapat dinyatakan sebagai hasil terukur sebelum uji pengguna dilaksanakan.
+
+## 7. Pertanyaan, Saran, dan Tindak Lanjut Showcase
+
+Catatan berikut disiapkan sebagai dokumentasi untuk menampung masukan selama showcase. Isinya perlu diperbarui berdasarkan pertanyaan dan saran yang benar-benar diterima.
+
+| Pertanyaan atau saran dari tim lain | Jawaban atau tanggapan | Tindak lanjut |
+|---|---|---|
+| Bagaimana TAIDA dapat diterapkan dalam presentasi akademik? | TAIDA dapat digunakan untuk membantu presenter memahami kebutuhan audiens, menganalisis informasi, merancang penyajian, menentukan pendekatan, dan melaksanakan presentasi. | Memperjelas contoh penerapan setiap tahap TAIDA dalam materi. |
+| Mengapa storytelling diperlukan dalam presentasi akademik? | Storytelling membantu menghubungkan informasi menjadi alur yang lebih mudah diikuti tanpa mengurangi ketepatan substansi akademik. | Memastikan contoh storytelling tetap relevan dengan konteks akademik. |
+| Bagaimana memastikan visualisasi tidak justru membuat audiens bingung? | Visualisasi perlu memiliki tujuan yang jelas, menyajikan informasi relevan, dan mendukung pesan utama. | Meninjau kembali contoh visualisasi dan keterkaitannya dengan materi. |
+| Bagaimana memastikan penggunaan AI tidak mengurangi validitas materi? | AI digunakan sebagai alat bantu. Informasi, konsep, dan referensi tetap perlu diperiksa oleh manusia sebelum digunakan. | Mempertahankan deklarasi AI dan proses verifikasi sumber. |
+
+**Catatan:** Pertanyaan dan saran di atas merupakan contoh bahan diskusi, bukan catatan bahwa pertanyaan tersebut sudah diterima dalam showcase. Dokumentasi final perlu memuat masukan aktual, identitas tim pemberi masukan jika relevan, jawaban, dan tindak lanjut yang dilakukan.
+
+## 8. Keterbatasan dan Rencana Pengembangan
+
+Beberapa keterbatasan yang masih perlu diperhatikan adalah:
+
+1. Uji pengguna dengan minimal dua orang di luar tim belum dilaksanakan sehingga efektivitas materi belum memiliki bukti pengujian langsung.
+2. Dampak pembelajaran belum dapat diukur secara kuantitatif.
+3. Contoh penerapan masih dapat dikembangkan agar mencakup lebih banyak konteks presentasi akademik.
+4. Materi masih memerlukan review untuk memastikan konsistensi konsep, kejelasan penjelasan, dan relevansi referensi.
+
+Rencana pengembangan berikutnya adalah melaksanakan uji pengguna, mengumpulkan masukan dari tim lain, memperbaiki materi berdasarkan temuan, serta memperbarui dokumentasi dan status artefak pada repositori.
+
+Dengan demikian, K-V02 diharapkan tidak hanya menjadi kumpulan materi mengenai presentasi akademik, tetapi juga menjadi panduan pembelajaran yang dapat diterapkan untuk menyusun dan menyampaikan presentasi secara lebih terarah, komunikatif, dan bertanggung jawab.

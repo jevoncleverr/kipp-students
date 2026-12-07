@@ -4,11 +4,14 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
+**Tim, tema, periode dan tautan repo resmi:**
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+- **Tim:** Tim 10
+- **Tema:** Visualization and Presentation
+- **Periode:** UAS 2026
+- **Repository:** [KIPP Triune Academic Commons](https://github.com/azral1962/kipp-triune-academic-commons)
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
-
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+| **K-V02 – Presentasi akademik, storytelling, dan TAIDA** | Materi dirancang untuk membantu peserta memahami cara menyusun presentasi akademik yang terstruktur, menyesuaikan penyampaian dengan audiens, serta menggunakan storytelling dan visualisasi untuk menyampaikan informasi. Bukti discovery dari minimal 3 calon pengguna masih perlu dilengkapi. | **Jevon Cleverivello Aritonang (Tim 10):** menyusun dan mengembangkan materi Knowledge, mencakup sasaran pembelajaran, konsep inti, peta konsep, contoh penerapan teknologi, latihan, evaluasi, referensi, serta catatan penggunaan AI. | [PR #56](https://github.com/azral1962/kipp-triune-academic-commons/pull/56) | Draft PR sudah dibuat dan branch telah di-push ke fork. Menunggu review dan perbaikan lanjutan. |
+| **C-V01 – Case Study: VKS, diagram proses, dan infografik** | Review dilakukan dengan memeriksa kejelasan dokumentasi, konsistensi status pengerjaan, versi infografik, pengujian pengguna, dan dokumentasi peer review. | **Jevon Cleverivello Aritonang (Tim 10):** reviewer lintas tim yang memberikan masukan terkait konsistensi dokumentasi dan status penyelesaian artefak. | [PR #9](https://github.com/azral1962/kipp-triune-academic-commons/pull/9) | Request changes – menunggu revisi dari pembuat artefak.

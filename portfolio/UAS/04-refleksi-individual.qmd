@@ -4,12 +4,40 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+# Jevon Cleverivello Aritonang — [NIM]
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
+## 1. Kontribusi
 
-## [Nama — NIM]
+Dalam pengerjaan proyek KIPP Triune Academic Commons, saya berkontribusi sebagai penyusun artefak Knowledge K-V02 dengan topik **Presentasi Akademik, Storytelling, dan TAIDA**. Saya bertanggung jawab dalam menyusun struktur materi, mengembangkan penjelasan konsep, menambahkan contoh penerapan teknologi, serta menyiapkan latihan dan evaluasi agar materi tidak hanya bersifat informatif, tetapi juga dapat digunakan untuk pembelajaran mandiri.
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+Selain menyusun K-V02, saya juga berkontribusi dalam proses review lintas tim terhadap artefak C-V01 melalui PR #9. Saya memeriksa konsistensi dokumentasi, status verifikasi, versi infografik, serta kelengkapan dokumentasi pengujian pengguna. Dari proses tersebut, saya memberikan masukan agar informasi yang disajikan lebih konsisten dan dapat dipertanggungjawabkan.
+
+Bukti kontribusi:
+- [PR #56 – K-V02: Presentasi Akademik, Storytelling, dan TAIDA](https://github.com/azral1962/kipp-triune-academic-commons/pull/56)
+- [PR #9 – Review C-V01](https://github.com/azral1962/kipp-triune-academic-commons/pull/9)
+
+## 2. Komunikasi dan Kolaborasi
+
+Salah satu pengalaman kolaborasi yang cukup berarti bagi saya adalah ketika melakukan review terhadap C-V01. Saat memeriksa artefak tersebut, saya menemukan beberapa informasi yang belum konsisten, terutama mengenai status verifikasi angka dan versi infografik yang digunakan.
+
+Saya kemudian menyampaikan masukan melalui review GitHub agar pembuat artefak dapat memperjelas perbedaan antara pekerjaan yang sudah selesai dan pekerjaan yang masih perlu ditindaklanjuti. Pengalaman ini mengajarkan saya bahwa kolaborasi tidak hanya berarti membagi pekerjaan, tetapi juga berani memberikan masukan yang spesifik dan konstruktif untuk meningkatkan kualitas hasil bersama.
+
+Saya juga belajar bahwa komunikasi dalam pengembangan proyek perlu didukung oleh bukti yang jelas, seperti komentar, perubahan kode atau dokumen, serta status pekerjaan yang dapat diperiksa oleh anggota tim lainnya.
+
+## 3. Integritas AI
+
+Dalam penyusunan K-V02, saya menggunakan ChatGPT (GPT-6) sebagai alat bantu untuk mengeksplorasi ide, menyusun kerangka materi, mengembangkan alternatif penjelasan, membuat contoh penerapan, serta memperbaiki kejelasan bahasa.
+
+Namun, saya tidak menjadikan keluaran AI sebagai sumber kebenaran utama. Saya tetap perlu memeriksa kesesuaian konsep, relevansi contoh, dan keakuratan referensi sebelum memasukkannya ke dalam materi. Informasi atau referensi yang belum dapat dipastikan kebenarannya tidak seharusnya digunakan sebagai fakta final.
+
+Dari proses ini, saya memahami bahwa AI dapat membantu mempercepat pekerjaan, tetapi tetap memiliki keterbatasan seperti kemungkinan menghasilkan informasi yang keliru, penjelasan yang terlalu umum, atau referensi yang tidak akurat. Keputusan akhir mengenai isi dan kualitas materi tetap menjadi tanggung jawab saya sebagai penulis.
+
+## 4. Pembelajaran dan Perbaikan
+
+Melalui proyek ini, saya belajar bahwa membuat materi Knowledge yang baik bukan sekadar mengumpulkan informasi dan menyusunnya menjadi dokumen. Materi perlu memiliki tujuan pembelajaran yang jelas, alur penjelasan yang logis, contoh yang relevan, serta evaluasi yang dapat membantu pembaca mengetahui sejauh mana mereka memahami materi.
+
+Saya juga memperoleh pemahaman bahwa proses review merupakan bagian penting dari pengembangan artefak. Sebuah dokumen yang terlihat lengkap belum tentu memiliki dokumentasi yang konsisten atau sudah tervalidasi. Karena itu, setiap klaim penyelesaian perlu didukung oleh bukti yang sesuai.
+
+Satu hal yang ingin saya perbaiki ke depannya adalah melakukan validasi dengan pengguna lebih awal, bukan hanya mengandalkan penilaian pribadi terhadap materi. Saya ingin membiasakan diri menguji apakah materi benar-benar mudah dipahami oleh orang lain, mencatat kesulitan yang mereka temui, dan melakukan revisi berdasarkan hasil pengujian tersebut.
+
+Secara keseluruhan, proyek ini mengajarkan saya untuk lebih memperhatikan kualitas proses, bukan hanya hasil akhir. Saya menjadi lebih memahami pentingnya tanggung jawab individu, kolaborasi, dan penggunaan AI secara kritis dalam menghasilkan artefak akademik yang bermanfaat.
