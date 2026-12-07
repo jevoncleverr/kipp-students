@@ -4,7 +4,7 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
-# Jevon Cleverivello Aritonang — [NIM]
+# Jevon Cleverivello Aritonang — 18225051
 
 ## 1. Kontribusi
 

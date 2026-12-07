@@ -3,15 +3,6 @@ title: "Portfolio UAS — KIPP Triune Academic Commons"
 status: "Belum dimulai"
 ---
 
----
-title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Dalam pengerjaan"
----
-
----
-title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Dalam pengerjaan"
----
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah merupakan pengelompokan bukti portfolio, bukan target karya tambahan.
 
