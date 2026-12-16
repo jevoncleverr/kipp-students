@@ -39,7 +39,15 @@ Initial state saya adalah merasa bahwa hasil desain yang sudah dibuat masih belu
 | Reactive character | "Perfectionist" yang ingin semua bagian desain segera terlihat bagus dan rapi. |
 | Desired character | "Reflective designer" yang mengevaluasi desain berdasarkan kebutuhan user dan menentukan fitur yang memang relevan. |
 
-Initial story membuat saya melihat kekurangan desain sebagai tanda bahwa kami belum memberikan usaha secara maksimal. Setelah berdiskusi dengan teman satu kelompok dan melihat kembali kebutuhan user, saya menyadari bahwa memperbaiki desain bukan hanya tentang membuatnya terlihat lebih bagus, tetapi juga memastikan fitur yang digunakan memang relevan bagi user.
+Initial story membuat saya melihat kekurangan desain sebagai tanda bahwa kami belum memberikan usaha secara maksimal. Namun, setelah saya refleksikan, munculnya karakter "Perfectionist" tidak hanya berasal dari standar pribadi saya terhadap kualitas desain, tetapi juga dipengaruhi oleh konteks eksternal selama EISD Competition.
+
+Dalam kompetisi tersebut, saya memiliki tanggung jawab sebagai bagian dari tim untuk menghasilkan desain yang dapat dipertanggungjawabkan berdasarkan kebutuhan user. Situasi kompetisi menghadirkan tekanan berupa keterbatasan waktu pengerjaan dan tuntutan untuk menghasilkan solusi yang baik. Selain itu, keputusan desain tidak hanya berdampak pada pekerjaan saya sendiri, tetapi juga pada kualitas hasil kerja bersama teman satu kelompok. Hal ini membuat saya merasa perlu memastikan setiap bagian desain sudah maksimal agar tidak menghambat hasil akhir tim.
+
+Namun, saya menyadari bahwa dengan waktu pengerjaan yang terbatas, tidak semua bagian desain dapat disempurnakan secara bersamaan. Kondisi tersebut membuat saya perlu menentukan prioritas, yaitu bagian mana yang harus segera diperbaiki dan mana yang masih dapat dipertimbangkan kembali. Dari sini, saya mulai memahami bahwa bertanggung jawab terhadap kualitas hasil kerja tim bukan berarti harus menyempurnakan semuanya, melainkan mampu menentukan perbaikan yang paling berdampak terhadap kebutuhan user.
+
+Dalam konteks tersebut, karakter "Perfectionist" muncul karena saya cenderung menghubungkan kekurangan desain dengan kemungkinan bahwa kontribusi kami belum cukup baik. Saya menjadi lebih berfokus pada hal-hal yang belum sempurna. Namun, melalui diskusi dengan teman satu kelompok dan evaluasi kembali terhadap kebutuhan user, saya menyadari bahwa standar kualitas tidak seharusnya hanya ditentukan oleh seberapa lengkap atau bagus tampilan desain, tetapi juga oleh seberapa tepat solusi tersebut menjawab kebutuhan user.
+
+Saya kemudian mencoba mengambil peran sebagai "Reflective designer", yaitu karakter yang mampu mempertimbangkan tekanan kompetisi, tanggung jawab bersama, dan kebutuhan user sebelum menentukan tindakan. Dengan demikian, saya tidak harus memperbaiki semua hal hanya karena merasa belum sempurna, tetapi perlu menentukan prioritas berdasarkan dampaknya terhadap pengalaman pengguna dan kualitas solusi yang dihasilkan.
 
 ## Alternative narratives
 1. **Improvement opportunity:** kekurangan pada desain dapat digunakan untuk menemukan bagian yang masih perlu diperbaiki sebelum hasil akhir dikumpulkan.
@@ -85,12 +93,12 @@ Outcome tersebut dicatat sebagai hasil akhir kompetisi, bukan sebagai bukti bahw
 ## Analisis komunikasi
 | Elemen | Evidence dan analisis |
 |---|---|
-| Person & character | Saya berperan sebagai anggota tim yang mengevaluasi desain bersama teman satu kelompok. Reactive character yang muncul adalah "Perfectionist", sedangkan desired character adalah "Reflective designer" yang mempertimbangkan kebutuhan user sebelum menentukan perubahan desain. |
-| Objective & state | Initial state adalah merasa desain belum maksimal, dengan masalah yang terlihat pada user flow, UI consistency, dan relevansi beberapa fitur. Objective saya adalah membuat desain lebih rapi sekaligus lebih sesuai dengan kebutuhan user. |
-| Repertoire & language | Saya menggunakan evaluasi desain, diskusi dengan teman satu kelompok, feedback mengenai fitur, serta AI sebagai alat bantu validasi dan berpikir. Fokus evaluasi berubah dari "bagaimana membuat desain lebih bagus" menjadi "apakah fitur dan alur ini sesuai dengan kebutuhan user". |
-| Response & adaptation | Setelah melihat kekurangan desain, saya tidak hanya memperbaiki tampilan. Saya dan tim juga mengevaluasi fitur yang digunakan, menambahkan fitur yang relevan, dan mengurangi fitur yang tidak sesuai dengan user. |
-| Agreement/action | Internal agreement saya adalah mengevaluasi desain berdasarkan kebutuhan user. Agreement tersebut diterjemahkan menjadi tindakan berupa perbaikan user flow, UI consistency, serta penyesuaian fitur. |
-| Relationship outcome | Diskusi bersama teman satu kelompok menjadi bagian dari proses menentukan perubahan desain dan melakukan perbaikan bersama. Outcome kompetisi adalah tim memperoleh Juara 2 EISD Competition. |
+| Person & character | Saya berperan sebagai anggota tim UI/UX yang mengevaluasi desain bersama teman satu kelompok. Reactive character yang muncul adalah "Perfectionist", sedangkan desired character adalah "Reflective designer". Munculnya karakter Perfectionist tidak hanya dipengaruhi standar pribadi, tetapi juga konteks EISD Competition, tanggung jawab terhadap hasil kerja bersama, dan keterbatasan waktu pengerjaan. Ekspektasi untuk menghasilkan desain yang baik membuat saya cenderung melihat kekurangan sebagai tanda bahwa pekerjaan belum maksimal. Namun, saya belajar bahwa tanggung jawab terhadap tim bukan berarti harus menyempurnakan semua hal, melainkan menentukan prioritas berdasarkan kebutuhan user. |
+| Objective & state | Initial state adalah merasa desain belum maksimal, dengan masalah pada user flow, UI consistency, dan relevansi beberapa fitur. Objective saya adalah menghasilkan desain yang lebih baik dengan mempertimbangkan keterbatasan waktu kompetisi dan kebutuhan user. |
+| Repertoire & language | Saya menggunakan evaluasi desain, diskusi dengan teman satu kelompok, feedback mengenai fitur, serta AI sebagai alat bantu validasi dan berpikir. Fokus evaluasi berubah dari "bagaimana membuat desain lebih bagus" menjadi "apakah fitur dan alur ini sesuai dengan kebutuhan user dan tujuan solusi?". |
+| Response & adaptation | Setelah melihat kekurangan desain, saya tidak langsung memperbaiki semuanya tanpa prioritas. Saya dan tim mengevaluasi fitur yang digunakan, menambahkan fitur yang relevan, mengurangi fitur yang tidak sesuai dengan user, serta memperbaiki user flow dan UI consistency. |
+| Agreement/action | Internal agreement saya adalah mengevaluasi desain berdasarkan kebutuhan user dan menentukan prioritas perbaikan secara rasional, bukan hanya berdasarkan keinginan untuk membuat desain terlihat sempurna. Agreement tersebut diterjemahkan menjadi tindakan perbaikan desain bersama teman satu kelompok. |
+| Relationship outcome | Diskusi bersama teman satu kelompok menjadi bagian dari proses menentukan perubahan desain. Tanggung jawab terhadap hasil kerja tim mendorong saya untuk mempertimbangkan keputusan bersama, bukan hanya standar pribadi. Outcome kompetisi adalah tim memperoleh Juara 2 EISD Competition. |
 
 
 ## Penggunaan AI
@@ -121,8 +129,8 @@ Next practice: Pada proyek UI/UX berikutnya, saya akan meminta feedback lebih aw
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 3 | Saya dapat mengenali reaksi perfectionist ketika melihat desain belum maksimal dan mengubah pendekatan menjadi evaluasi yang lebih berorientasi pada user. |
-| Objective & State | 3 | Saya memiliki tujuan untuk memperbaiki desain, kemudian memperjelasnya menjadi perbaikan user flow, UI consistency, dan relevansi fitur terhadap kebutuhan user. |
+| Person & Character | 3 | Saya dapat mengenali karakter Perfectionist yang muncul bukan hanya karena standar pribadi, tetapi juga karena konteks kompetisi, keterbatasan waktu, dan tanggung jawab terhadap hasil kerja tim. Saya belajar mengubahnya menjadi Reflective designer yang menentukan prioritas berdasarkan kebutuhan user. |
+| Objective & State | 3 | Saya memiliki tujuan memperbaiki desain, kemudian memperjelasnya menjadi perbaikan user flow, UI consistency, dan relevansi fitur terhadap kebutuhan user. |
 | Repertoire, Language & AI | 4 | Saya menggunakan evaluasi desain, diskusi tim, feedback, dan AI sebagai alat bantu validasi serta berpikir, dengan keputusan akhir tetap dilakukan oleh tim. |
 | Response & Adaptation | 4 | Saya menggunakan hasil evaluasi dan feedback untuk mengubah desain, termasuk menambahkan fitur yang relevan dan mengurangi fitur yang tidak sesuai dengan user. |
 | Agreement, Action & Relationship | 3 | Internal agreement untuk berorientasi pada kebutuhan user diterjemahkan menjadi tindakan perbaikan desain bersama teman satu kelompok. |
