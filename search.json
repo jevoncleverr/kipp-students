@@ -7355,33 +7355,55 @@
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#kompetensi-target-1",
-    "href": "portfolio/week-07.html#kompetensi-target-1",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Kompetensi target",
-    "text": "Kompetensi target\nMenghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
     "objectID": "portfolio/week-07.html#konteks-performance",
     "href": "portfolio/week-07.html#konteks-performance",
     "title": "Problem–Solution Interest Pitch",
     "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Pengalaman terjadi dalam konteks pengerjaan konfigurasi jaringan komputer kelompok menggunakan Cisco Packet Tracer untuk simulasi topologi multi-gedung, VLAN, dan static routing. Menjelang tenggat pengumpulan tugas, sering terjadi kesalahan konfigurasi (error) silang antar-switch atau routing yang terputus, namun sulit dilacak penyebab utamanya karena setiap anggota bekerja secara terpisah pada file simulasi yang berbeda.\nPersons dan relationship: Pihak yang terlibat adalah saya sebagai anggota tim yang bertanggung jawab pada integrasi topologi jaringan, rekan satu kelompok sebagai pelaksana konfigurasi (Operator/User), serta dosen pengampu mata kuliah jaringan (Decision Maker) yang menilai ketepatan topologi.\nObjective dan initial state: Objective saya adalah merancang panduan troubleshooting jaringan yang ringkas dan bebas dari kerumitan teknis berlebih, serta menumbuhkan minat (Interest) rekan kelompok agar mau menggunakan standar konfigurasi bersama tanpa merasa terbebani.\nInitial state menunjukkan bahwa rekan kelompok berada pada tahap Aware (menyadari konfigurasi sering gagal ping dan membingungkan), namun cenderung mencoba-coba (trial-and-error) secara acak tanpa dokumentasi yang terstruktur.",
+    "text": "Konteks performance\nTanggal dan setting: Pengalaman ini berkaitan dengan pembelajaran dan pengerjaan konfigurasi jaringan menggunakan Cisco Packet Tracer. Pengerjaan simulasi dilakukan secara individual. Dalam prosesnya, saya pernah mendengar teman mengeluhkan kesulitan ketika menghadapi permasalahan konfigurasi dan mencari penyebab kesalahan jaringan.\nPersons dan relationship: Pihak yang terlibat adalah saya sebagai orang yang sedang mempelajari konfigurasi jaringan dan teman sebagai seseorang yang memiliki pengalaman menggunakan Cisco Packet Tracer. Teman tersebut menjadi sumber informasi mengenai kendala troubleshooting sekaligus target audiens potensial untuk solusi yang saya rancang.\nObjective dan initial state: Tujuan saya adalah mengidentifikasi kebutuhan pengguna dan menyusun panduan troubleshooting yang ringkas. Panduan tersebut dirancang untuk membantu pemeriksaan port, VLAN, dan routing secara lebih terstruktur. Saya ingin menghubungkan solusi dengan kesulitan yang pernah disampaikan teman, kemudian membangun ketertarikan terhadap manfaat praktisnya.\nPada awal interaksi, teman sudah memiliki pengalaman menggunakan Cisco Packet Tracer dan mampu menjelaskan proses pembuatan topologi serta langkah pemeriksaan jaringan. Dengan demikian, saya tidak menganggap teman sebagai pengguna yang sama sekali belum memahami konfigurasi jaringan.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
     ]
   },
   {
-    "objectID": "portfolio/week-07.html#evidence-wajib-1",
-    "href": "portfolio/week-07.html#evidence-wajib-1",
+    "objectID": "portfolio/week-07.html#attention-evidence-dan-problemsolution-link",
+    "href": "portfolio/week-07.html#attention-evidence-dan-problemsolution-link",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Evidence wajib",
-    "text": "Evidence wajib\n\n1. Attention evidence dan problem–solution link\nBerdasarkan Pernyataan Masalah Pelanggan (Customer Problem Statement) yang telah dikonfirmasi, solusi harus menempel secara presisi:\n\nObservasi Masalah: Rekan kelompok sering mengalami kegagalan koneksi (request timed out) saat menggabungkan file Cisco Packet Tracer, tetapi kesulitan melacak letak kesalahan konfigurasi port, IP gateway, atau trunking VLAN karena tidak ada acuan langkah pemeriksaan yang runtut.\nTautan Solusi (Problem–Solution Link): Alih-alih membuat modul dokumentasi tebal atau simulasi live server fisik yang rumit, solusi yang diusulkan adalah Dokumentasi Ceklis Langkah Troubleshooting Jaringan Ringkas (1 Halaman) yang berisi 3 langkah utama pemeriksaan port, VLAN, dan next-hop routing.\n\n\n\n2. Interest pitch dengan evidence atau demonstration\nBerikut adalah naskah pitch minat 60 detik yang ditujukan kepada rekan satu kelompok (panjang: 104 kata):\n\n“Kemarin kita sempat pusing karena simulasi Cisco Packet Tracer gagal ping antar-VLAN dan sulit melacak letak salahnya di file masing-masing. Untuk membantu mengatasinya, kita bisa merujuk pada ceklis panduan troubleshooting satu halaman untuk mengecek port trunk dan routing. Cara kerjanya, kita cukup mencocokkan status lampu indikator switch dan tabel routing dengan 3 langkah cepat di ceklis ini. Memang ini tidak otomatis memperbaiki error, tapi dengan cara ini kita tidak perlu merombak ulang konfigurasi dari awal. Apakah ceklis ringkas ini layak kita pakai bersama malam ini?”\n\nMatriks Detoks Fitur Pendukung: - Fitur A (Pertahankan): Ceklis langkah troubleshooting port, VLAN, dan routing 1 halaman. Memberikan nilai kecepatan pelacakan error bagi rekan kelompok dan konsistensi topologi bagi tim. - Fitur B (Pangkas): Pembuatan skrip otomatisasi konfigurasi berbasis Python/CLI massal. Dipangkas karena anggota tim belum terbiasa dengan otomatisasi CLI tingkat lanjut dan justru menambah potensi error baru. - Fitur C (Pangkas): Integrasi simulasi live server fisik atau diagram topologi otomatis berbayar. Dipangkas karena membebani perangkat komputer lokal dan tidak sesuai dengan kebutuhan mendesak pengerjaan tugas Cisco Packet Tracer saat itu.\n\n\n3. Response, state assessment, hidden concern, dan adaptation\nSimulasi Lapangan dan Umpan Rencana: - State Assessment Audiens: Rekan kelompok berada pada transisi Aware menuju Interest, namun memiliki Hidden Concern (ketakutan tersembunyi) bahwa panduan tambahan tersebut akan menambah beban bacaan di tengah kepanikan mengejar tenggat waktu. - Respons yang Diantisipasi: Rekan merespons: “Duh, males baca panduan panjang kalau lagi buru-buru mau kumpul, mending coba-coba sendiri aja.” - Adaptasi Komunikasi: Menanggapi kekhawatiran tersebut, saya langsung menunjukkan bahwa dokumen tersebut bukan buku tebal, melainkan hanya infografis ceklis 3 poin ringkas yang bisa dibaca dalam waktu 30 detik.",
+    "section": "1. Attention Evidence dan Problem–Solution Link",
+    "text": "1. Attention Evidence dan Problem–Solution Link\n\nAttention evidence\nSaya mengetahui adanya permasalahan ketika teman pernah menyampaikan keluhan mengenai kesulitan troubleshooting Cisco Packet Tracer. Untuk memahami kondisinya, saya menanyakan apakah teman tersebut dapat mengatasi masalah yang dialaminya.\nTeman menjawab bahwa ia bisa mengatasinya. Dalam percakapan tersebut, teman kemudian menjelaskan cara membuat topologi Cisco Packet Tracer dan langkah-langkah yang perlu dilakukan, termasuk cara melakukan troubleshooting.\nPercakapan tersebut memberikan dua informasi penting:\n\nTerdapat kesulitan troubleshooting yang pernah dialami dan dikeluhkan oleh teman.\nTeman memiliki pengalaman dan pengetahuan praktis yang dapat dibagikan untuk membantu proses pembelajaran konfigurasi jaringan.\n\nBatasan evidence: Percakapan ini membuktikan adanya pembahasan mengenai permasalahan dan troubleshooting, tetapi belum membuktikan bahwa teman membutuhkan atau tertarik menggunakan panduan ceklis yang saya buat.\n\n\nProblem–solution link\nBerdasarkan permasalahan yang diketahui, saya merancang solusi berupa Ceklis Troubleshooting Cisco Packet Tracer Satu Halaman.\nSolusi ini tidak ditujukan untuk menggantikan pemahaman konfigurasi jaringan atau memperbaiki error secara otomatis. Tujuannya adalah menyediakan urutan pemeriksaan yang ringkas agar pengguna dapat menelusuri kemungkinan penyebab kesalahan secara lebih sistematis.\n\n\n\n\n\n\n\n\nPermasalahan\nMekanisme solusi\nNilai yang ditawarkan\n\n\n\n\nKesulitan memeriksa koneksi dan status interface\nPemeriksaan port dan koneksi\nMempermudah pemeriksaan kondisi dasar jaringan.\n\n\nKemungkinan ketidaksesuaian VLAN dan IP\nPemeriksaan VLAN, access/trunk, IP address, dan gateway\nMembantu menemukan kesalahan konfigurasi pada perangkat dan jaringan.\n\n\nKesulitan menelusuri jalur paket\nPemeriksaan tabel routing dan next-hop\nMembantu mengidentifikasi kemungkinan masalah pada proses routing.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#artefak-solusi-ceklis-troubleshooting",
+    "href": "portfolio/week-07.html#artefak-solusi-ceklis-troubleshooting",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "2. Artefak Solusi: Ceklis Troubleshooting",
+    "text": "2. Artefak Solusi: Ceklis Troubleshooting\nCeklis pernah dibuat sebagai solusi pendukung, tetapi file aslinya sudah tidak tersedia. Oleh karena itu, bagian berikut merupakan rekonstruksi artefak berdasarkan ingatan terhadap tiga bagian utama dokumen, bukan salinan dokumen asli.\n\nRekonstruksi ceklis satu halaman\nA. Pemeriksaan port dan koneksi - Pastikan kabel terhubung ke port yang sesuai. - Periksa status interface pada perangkat. - Pastikan interface dalam kondisi aktif. - Periksa konfigurasi dasar koneksi antarperangkat.\nB. Pemeriksaan VLAN dan IP - Pastikan port telah dimasukkan ke VLAN yang sesuai. - Periksa konfigurasi access port dan trunk port. - Periksa kesesuaian IP address dan subnet mask. - Pastikan default gateway mengarah ke alamat yang benar.\nC. Pemeriksaan routing - Periksa tabel routing pada router. - Pastikan network tujuan memiliki jalur yang sesuai. - Periksa konfigurasi next-hop. - Lakukan pengujian konektivitas menggunakan ping atau traceroute.\nTujuan artefak: Membantu pengguna melakukan pemeriksaan secara berurutan sebelum mengubah konfigurasi secara acak.\nCatatan validitas: Rekonstruksi ini dibuat kembali untuk melengkapi dokumentasi portofolio. Artefak asli tidak tersedia dan rekonstruksi ini belum pernah ditunjukkan atau diuji langsung oleh teman yang menjadi target audiens.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#interest-pitch",
+    "href": "portfolio/week-07.html#interest-pitch",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "3. Interest Pitch",
+    "text": "3. Interest Pitch\n\nTarget audiens\nTeman yang pernah mengeluhkan kesulitan troubleshooting Cisco Packet Tracer dan memiliki pengalaman dalam membuat topologi serta melakukan konfigurasi jaringan.\n\n\nFokus relevansi\n\nMengurangi proses mencoba-coba konfigurasi tanpa urutan pemeriksaan.\nMenyediakan panduan singkat untuk menelusuri sumber error.\nMempermudah pemeriksaan port, VLAN, dan routing.\n\n\n\nRancangan pitch 60 detik\n\n“Saat menggunakan Cisco Packet Tracer, terkadang kita sudah membuat topologi dan konfigurasi, tetapi masih kesulitan menemukan penyebab koneksi yang bermasalah. Salah satu cara untuk membantu proses pemeriksaan adalah menggunakan ceklis troubleshooting satu halaman. Isinya dibagi menjadi tiga bagian: pemeriksaan port dan koneksi, VLAN dan IP, serta routing. Dengan urutan ini, kita bisa memeriksa kemungkinan sumber masalah secara lebih sistematis sebelum mengubah konfigurasi. Ceklis ini memang tidak otomatis memperbaiki error, tetapi dapat menjadi pengingat langkah pemeriksaan agar proses troubleshooting lebih terarah. Menurutmu, apakah panduan seperti ini akan membantu saat melakukan troubleshooting?”\n\nStatus pitch: Naskah ini merupakan rancangan komunikasi. Saya belum memiliki bukti bahwa pitch tersebut telah disampaikan secara utuh kepada teman.\n\n\nMatriks Feature Detox\n\n\n\n\n\n\n\n\nFitur\nKeputusan\nAlasan\n\n\n\n\nCeklis troubleshooting port, VLAN, dan routing satu halaman\nPertahankan\nLangsung berkaitan dengan kebutuhan pemeriksaan jaringan dan tidak memerlukan alat tambahan.\n\n\nSkrip otomatisasi konfigurasi berbasis Python atau CLI massal\nPangkas\nMembutuhkan pemahaman tambahan dan berpotensi menambah kompleksitas bagi pengguna yang masih mempelajari konfigurasi.\n\n\nIntegrasi live server fisik atau diagram otomatis berbayar\nPangkas\nTidak diperlukan untuk kebutuhan dasar troubleshooting pada simulasi Cisco Packet Tracer.\n\n\n\nFeature Detox dilakukan untuk menjaga agar solusi tetap fokus pada mekanisme yang sederhana, relevan, dan dapat dipahami pengguna.",
+    "crumbs": [
+      "Beranda",
+      "Problem–Solution Interest Pitch"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#response-state-assessment-hidden-concern-dan-adaptation",
+    "href": "portfolio/week-07.html#response-state-assessment-hidden-concern-dan-adaptation",
+    "title": "Problem–Solution Interest Pitch",
+    "section": "4. Response, state assessment, hidden concern, dan adaptation",
+    "text": "4. Response, state assessment, hidden concern, dan adaptation\n\nRespons aktual\nKetika saya menanyakan apakah teman dapat mengatasi permasalahan yang dialaminya, teman menjawab bahwa ia bisa. Teman kemudian menjelaskan cara membuat topologi Cisco Packet Tracer dan langkah-langkah yang perlu dilakukan, termasuk troubleshooting.\nRespons tersebut menunjukkan bahwa teman memiliki pengalaman yang dapat dibagikan. Namun, respons tersebut bukan tanggapan terhadap ceklis yang saya rancang karena dokumen tersebut belum pernah saya tunjukkan kepadanya.\n\n\nState assessment\n\n\n\n\n\n\n\nDimensi\nHasil pengamatan\n\n\n\n\nInitial state\nTeman pernah menyampaikan keluhan mengenai kesulitan troubleshooting.\n\n\nPengetahuan\nTeman memiliki pengalaman dalam membuat topologi dan melakukan troubleshooting.\n\n\nRespons aktual\nTeman menjawab bahwa ia dapat mengatasi masalah dan menjelaskan langkah-langkah yang perlu dilakukan.\n\n\nInterest terhadap ceklis\nBelum diketahui karena ceklis belum pernah ditunjukkan.\n\n\nDesired state\nTeman memahami manfaat ceklis dan bersedia mempertimbangkan penggunaannya.\n\n\n\nSaya tidak dapat menyimpulkan bahwa teman telah berpindah dari Aware menuju Interest terhadap solusi karena belum ada respons langsung terhadap artefak atau pitch.\n\n\nHidden concern\nBeberapa kemungkinan kekhawatiran yang perlu diuji pada interaksi berikutnya adalah:\n\nApakah panduan tambahan benar-benar diperlukan jika pengguna sudah memiliki cara troubleshooting sendiri?\nApakah isi ceklis cukup ringkas untuk digunakan ketika menghadapi error?\nApakah langkah pemeriksaan yang ditawarkan sesuai dengan kebutuhan konfigurasi yang sedang dikerjakan?\n\nHal-hal tersebut merupakan hipotesis, bukan kekhawatiran yang sudah disampaikan secara langsung oleh teman.\n\n\nAdaptation\nBerdasarkan kondisi tersebut, pendekatan komunikasi berikutnya perlu menekankan bahwa ceklis bukan pengganti pengetahuan atau pengalaman pengguna. Ceklis berfungsi sebagai pengingat urutan pemeriksaan yang dapat digunakan ketika pengguna ingin memastikan bahwa langkah dasar troubleshooting sudah diperiksa.\nSaya juga perlu meminta tanggapan teman terhadap isi ceklis sebelum menyimpulkan bahwa solusi tersebut relevan dan menarik baginya.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -7403,29 +7425,7 @@
     "href": "portfolio/week-07.html#konteks-kejadian-nyata",
     "title": "Problem–Solution Interest Pitch",
     "section": "Konteks kejadian nyata",
-    "text": "Konteks kejadian nyata\nPada saat melakukan integrasi file Cisco Packet Tracer kelompok untuk modul jaringan multi-gedung, terjadi kesalahan routing yang menyebabkan paket data gagal diteruskan antar-VLAN.\nKronologi penyusunan: 1. Menyadari waktu habis untuk menebak-nebak letak kesalahan konfigurasi di berbagai switch secara acak. 2. Menyaring ide pembuatan diagram otomatis atau skrip CLI yang terlalu kompleks (Feature Detox) dan memilih format ceklis troubleshooting manual yang sangat praktis. 3. Menyusun draf pitch 60 detik untuk meyakinkan rekan kelompok agar mau menggunakan standar pemeriksaan bersama.",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-07.html#kontribusi-pribadi",
-    "href": "portfolio/week-07.html#kontribusi-pribadi",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Kontribusi pribadi",
-    "text": "Kontribusi pribadi\nSaya merumuskan matriks detoks fitur berdasarkan hambatan nyata konfigurasi jaringan, merancang format ceklis pemeriksaan ringkas, serta menyusun naskah pitch minat personal untuk rekan satu tim.",
-    "crumbs": [
-      "Beranda",
-      "Problem–Solution Interest Pitch"
-    ]
-  },
-  {
-    "objectID": "portfolio/week-07.html#hasil-dan-pembelajaran",
-    "href": "portfolio/week-07.html#hasil-dan-pembelajaran",
-    "title": "Problem–Solution Interest Pitch",
-    "section": "Hasil dan pembelajaran",
-    "text": "Hasil dan pembelajaran\nProses detoks fitur membuktikan bahwa saat menghadapi tenggat teknis yang mendesak, tim lebih membutuhkan panduan langkah demi langkah yang sangat ringkas (actionable) alih-alih alat bantu otomatisasi yang rumit dan asing.\nCatatan validitas evidence\nEvidence ini disusun berdasarkan pengalaman nyata saat mengelola konfigurasi jaringan komputer kelompok menggunakan Cisco Packet Tracer.",
+    "text": "Konteks kejadian nyata\n\nKronologi pengalaman\n\nSaya mengetahui bahwa teman pernah mengeluhkan kesulitan troubleshooting Cisco Packet Tracer.\nSaya menanyakan apakah teman dapat mengatasi permasalahan tersebut.\nTeman menjawab bahwa ia bisa, kemudian menjelaskan cara membuat topologi dan langkah troubleshooting.\nDari pembahasan tersebut, saya memahami pentingnya urutan pemeriksaan ketika menghadapi masalah konfigurasi jaringan.\nSaya merancang ceklis troubleshooting satu halaman yang terdiri atas pemeriksaan port dan koneksi, VLAN dan IP, serta routing.\nSaya menyusun rancangan pitch untuk menghubungkan manfaat ceklis dengan kebutuhan pengguna.\n\n\n\nKontribusi pribadi\n\nMengidentifikasi permasalahan berdasarkan keluhan yang pernah disampaikan teman.\nMenggali informasi melalui pertanyaan langsung.\nMempelajari penjelasan teman mengenai pembuatan topologi dan troubleshooting.\nMerancang solusi berupa ceklis pemeriksaan jaringan.\nMenyusun naskah pitch berdasarkan problem–solution link.\nMelakukan evaluasi terhadap kesesuaian fitur dengan kebutuhan pengguna.\n\n\n\nBatasan evidence\nPercakapan dengan teman merupakan pengalaman nyata, tetapi tidak tersedia dokumentasi percakapan atau transkrip verbatim. Ceklis asli juga sudah hilang sehingga artefak yang ditampilkan dalam portofolio merupakan rekonstruksi berdasarkan ingatan.\nSaya belum menunjukkan ceklis tersebut kepada teman, belum melakukan demonstrasi, dan belum memperoleh feedback mengenai manfaat atau kemudahan penggunaannya.\nDengan demikian, bukti yang tersedia mendukung proses identifikasi masalah dan perancangan solusi, tetapi belum membuktikan keberhasilan Interest pitch atau validasi problem–solution fit dari sisi pengguna.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -7436,7 +7436,7 @@
     "href": "portfolio/week-07.html#analisis-komunikasi",
     "title": "Problem–Solution Interest Pitch",
     "section": "Analisis Komunikasi",
-    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan Analisis\n\n\n\n\nPerson & Character\nSasaran utama pitch adalah rekan satu kelompok sebagai Operator/User yang aktif melakukan konfigurasi topologi jaringan di Packet Tracer.\n\n\nObjective & State\nMembawa rekan tim dari tahap frustrasi menghadapi error acak (Aware) menuju minat menggunakan ceklis panduan terstruktur (Interest).\n\n\nRepertoire & Language\nMenggunakan formula 5 langkah Pitch Minat, tanpa jargon rumit, durasi padat di bawah 60 detik (104 kata).\n\n\nResponse & Adaptation\nMengantisipasi hidden concern keengganan membaca panduan panjang dengan menegaskan format dokumen yang berupa ceklis 3 poin kilat.\n\n\nAgreement & Action\nMenutup pembicaraan dengan pertanyaan konfirmasi untuk langsung menguji ceklis tersebut pada sesi pengerjaan malam itu.\n\n\nRelationship Outcome\nMenjaga kerja sama tim yang suportif dan objektif dalam memecahkan masalah teknis tanpa saling menyalahkan.",
+    "text": "Analisis Komunikasi\n\n\n\n\n\n\n\nElemen\nEvidence dan Analisis\n\n\n\n\nPerson & Character\nTarget audiens adalah teman yang memiliki pengalaman menggunakan Cisco Packet Tracer dan pernah menyampaikan kesulitan troubleshooting.\n\n\nObjective & State\nSaya ingin memahami masalah yang dialami teman dan merancang solusi yang relevan. Teman menunjukkan pengetahuan praktis melalui penjelasannya tentang topologi dan troubleshooting.\n\n\nRepertoire & Language\nSaya menggunakan pertanyaan langsung untuk menggali kemampuan teman dalam mengatasi masalah. Rancangan pitch menggunakan bahasa sederhana dan menghindari penjelasan teknis yang tidak diperlukan.\n\n\nResponse & Adaptation\nTeman menjawab bahwa ia bisa mengatasi masalah dan memberikan penjelasan teknis. Saya menggunakan informasi tersebut sebagai dasar untuk menyusun solusi yang lebih terstruktur.\n\n\nAgreement & Action\nBelum ada kesepakatan untuk menggunakan ceklis karena artefak belum ditunjukkan kepada teman.\n\n\nRelationship Outcome\nInteraksi menghasilkan pertukaran pengetahuan mengenai konfigurasi jaringan. Hubungan komunikasi tetap bersifat kolaboratif dan saling membantu.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -7447,7 +7447,7 @@
     "href": "portfolio/week-07.html#penggunaan-ai",
     "title": "Problem–Solution Interest Pitch",
     "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nAI digunakan sebagai mitra diskusi untuk menyusun struktur Matriks Detoks Fitur, memastikan naskah pitch mematuhi batasan jumlah kata, serta memeriksa keselarasan antara masalah konfigurasi jaringan dan solusi praktis yang ditawarkan.\nSaya melakukan human review penuh untuk memastikan konteks Cisco Packet Tracer, kendala VLAN/routing, dan respons rekan tim mencerminkan pengalaman nyata.",
+    "text": "Penggunaan AI\nAI digunakan sebagai alat bantu untuk menyusun struktur problem–solution link, merancang alternatif pitch, dan mengorganisasi tiga bagian utama ceklis troubleshooting.\nAI juga membantu mengevaluasi apakah solusi yang dirancang memiliki hubungan yang jelas dengan masalah, mekanisme, dan manfaat yang ditawarkan.\nSaya tetap melakukan human review terhadap hasil AI dengan memastikan bahwa konteks percakapan, pengalaman teman, dan kondisi artefak sesuai dengan kejadian sebenarnya.\nAccuracy: Klaim mengenai respons teman dibatasi pada hal yang benar-benar saya ingat. Respons terhadap ceklis tidak dibuat-buat. Privacy: Identitas teman tidak dicantumkan dalam portofolio. Authority: AI digunakan sebagai alat bantu penyusunan dan evaluasi, bukan sebagai sumber kebenaran mengenai pengalaman atau respons teman.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -7457,8 +7457,8 @@
     "objectID": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
     "title": "Problem–Solution Interest Pitch",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Belum terdapat umpan balik formal karena simulasi lisan dilakukan secara langsung di sela-sela diskusi kelompok lab jaringan.\nAdaptation/replay: Naskah pitch disesuaikan agar menekankan aspek penghematan waktu penelusuran error dan menyederhanakan bentuk panduan menjadi format ceklis cepat.\nNext practice: Mencatat efektivitas penggunaan ceklis saat rekan tim menguji coba pelacakan error pada topologi berikutnya.",
+    "section": "Feedback dan Tindak Lanjut",
+    "text": "Feedback dan Tindak Lanjut\nFeedback aktual: Teman menjelaskan cara membuat topologi dan langkah troubleshooting setelah saya menanyakan apakah ia dapat mengatasi masalah yang dialaminya. Batasan feedback: Belum ada feedback terhadap ceklis karena artefak tersebut belum ditunjukkan kepada teman. Oleh karena itu, belum dapat disimpulkan bahwa teman tertarik atau bersedia menggunakan solusi tersebut. Adaptation/replay: Pada interaksi berikutnya, saya akan menjelaskan bahwa ceklis berfungsi sebagai panduan pemeriksaan ringkas, bukan sebagai pengganti pemahaman teknis pengguna.\nNext practice: - Memperbaiki rekonstruksi ceklis menjadi dokumen yang dapat digunakan. - Menunjukkan ceklis kepada teman yang menjadi target audiens. - Meminta teman menilai relevansi dan kemudahan penggunaan setiap langkah. - Mengamati respons verbal dan tindakan yang benar-benar terjadi. - Memperbaiki isi pitch dan ceklis berdasarkan feedback aktual.",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
@@ -7469,7 +7469,7 @@
     "href": "portfolio/week-07.html#self-assessment",
     "title": "Problem–Solution Interest Pitch",
     "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nKetepatan Sasaran (Fit)\n4\nSolusi ceklis ringkas menempel langsung pada masalah troubleshooting jaringan tanpa membebani perangkat dengan alat kompleks.\n\n\nKejelasan Mekanisme\n3\nMekanisme pemeriksaan 3 langkah dijelaskan ringkas dalam 104 kata dan mudah dipahami rekan setim.\n\n\nPenerjemahan Nilai\n4\nMampu menerjemahkan fitur menjadi nilai kecepatan pelacakan error bagi rekan dan konsistensi topologi kelompok.\n\n\nKejujuran & Batas\n3\nMengakui bahwa ceklis manual tidak otomatis memperbaiki sistem, tetapi mempercepat deteksi letak kesalahan konfigurasi.\n\n\n\nTotal: 14 / 16 — Kompeten\n\nAssessment dosen\nSkor: — / 16 Evidence yang mendukung: — Prioritas perbaikan: — Keputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "text": "Self-assessment\n\n\n\n\n\n\n\n\nDimensi\nSkor 1-4\nEvidence singkat\n\n\n\n\nKetepatan Sasaran (Fit)\n3\nCeklis dirancang berdasarkan keluhan teman mengenai kesulitan troubleshooting Cisco Packet Tracer. Namun, kesesuaian solusi belum divalidasi langsung kepada target.\n\n\nKejelasan Mekanisme\n3\nMampu menyusun mekanisme pemeriksaan dalam tiga bagian, yaitu port dan koneksi, VLAN dan IP, serta routing. Artefak masih berupa rekonstruksi berdasarkan ingatan.\n\n\nPenerjemahan Nilai\n3\nMampu menghubungkan fitur ceklis dengan manfaat pemeriksaan jaringan yang lebih sistematis. Manfaatnya belum dibuktikan melalui penggunaan langsung.\n\n\nKejujuran & Batas\n4\nMembedakan respons aktual teman dengan respons terhadap pitch, serta mengakui bahwa artefak belum ditunjukkan dan belum memperoleh validasi pengguna.\n\n\n\nTotal: 13 / 16 — Kompeten dalam tahap perancangan, validasi masih diperlukan.\n\nAssessment dosen\nSkor: — / 16 Evidence yang mendukung: — Prioritas perbaikan: — Keputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
       "Problem–Solution Interest Pitch"
