@@ -2,71 +2,63 @@
 title: "Action & Agreement Challenge"
 week: 10
 status: "Siap dinilai"
-self_score: "—"
+self_score: "17/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
 ---
 
----
-title: "Action & Agreement Challenge"
-week: 10
-status: "Dalam pengerjaan"
-self_score: "3"
-assessor_score: "—"
-description: "Analisis desire–action gap, barrier, authority, negotiation, agreement, dan action evidence melalui studi kasus pengembangan aplikasi UMKM SmartTrack."
-categories: [TAIDA, Action]
----
-
 ## Kompetensi target
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit, disertai bukti tindakan dan evaluasi yang dapat dipertanggungjawabkan.
 
 ## 1. Konteks dan Desired Outcome
 
-Studi kasus yang digunakan adalah pengembangan **UMKM SmartTrack**, sebuah gagasan aplikasi sederhana untuk membantu pelaku UMKM mengelola pencatatan stok barang dan transaksi keuangan secara digital.
+Studi kasus yang digunakan adalah pengembangan **UMKM SmartTrack**, sebuah gagasan aplikasi sederhana untuk membantu pelaku UMKM mengelola pencatatan stok barang dan pendapatan secara digital.
 
-Selama ini, pencatatan masih dilakukan secara manual menggunakan buku atau spreadsheet sederhana. Cara tersebut berpotensi menimbulkan kesalahan pencatatan, keterlambatan pembaruan stok, serta kesulitan dalam memantau kondisi usaha.
+Pencatatan stok dan transaksi yang masih dilakukan secara manual berpotensi menimbulkan kesalahan pencatatan, keterlambatan pembaruan stok, serta kesulitan dalam memantau perubahan kondisi usaha.
 
 **Desired outcome:**
 
 - Pemilik UMKM dapat memantau stok barang secara lebih terstruktur.
-- Transaksi masuk dan keluar dapat dicatat secara digital.
-- Informasi stok dan transaksi dapat diakses dengan lebih mudah.
-- Karyawan dapat menggunakan aplikasi tanpa proses adaptasi yang terlalu rumit.
+- Stok masuk dan stok keluar dapat dicatat secara digital.
+- Pendapatan dapat dicatat dan dipantau dengan lebih mudah.
+- Pengguna dapat memahami alur aplikasi tanpa harus selalu bergantung pada bantuan pengembang.
 
-Meskipun solusi tersebut memiliki manfaat yang jelas, keinginan untuk menggunakannya belum otomatis menghasilkan tindakan. Terdapat beberapa hambatan yang perlu diselesaikan sebelum aplikasi dapat diterapkan.
+Meskipun solusi tersebut memiliki manfaat yang jelas, keinginan untuk menggunakannya belum otomatis menghasilkan tindakan. Terdapat beberapa hambatan yang perlu dipertimbangkan sebelum aplikasi diterapkan dalam operasional UMKM.
 
 ## 2. Barrier Map
 
-| Dimensi | Barrier yang ditemukan | Dampak terhadap action |
+Berikut merupakan analisis hambatan yang berpotensi muncul dalam proses pengembangan dan penerapan SmartTrack.
+
+| Dimensi | Barrier | Dampak terhadap action |
 |---|---|---|
 | Money | Anggaran pengembangan terbatas | Fitur perlu diprioritaskan |
 | Time | Pemilik UMKM memiliki waktu operasional yang terbatas | Diskusi dan pengujian berpotensi tertunda |
-| Effort | Karyawan sudah terbiasa dengan pencatatan manual | Dibutuhkan proses adaptasi |
-| Capability | Pengguna belum terbiasa menggunakan aplikasi digital | Antarmuka harus sederhana |
+| Effort | Pengguna sudah terbiasa dengan pencatatan manual | Dibutuhkan proses adaptasi |
+| Capability | Pengguna belum tentu terbiasa menggunakan aplikasi digital | Antarmuka harus sederhana |
 | Risk | Kekhawatiran kehilangan atau kesalahan data | Sistem perlu diuji sebelum digunakan |
 | Change | Perubahan proses pencatatan dapat mengganggu operasional | Implementasi perlu dilakukan bertahap |
 
 **Analisis desire–action gap:**
 
-Hambatan utama bukan terletak pada kurangnya keinginan untuk melakukan digitalisasi, melainkan pada kesiapan untuk menjalankannya. Pemilik UMKM menginginkan pencatatan yang lebih efisien, tetapi masih mempertimbangkan waktu adaptasi, kemampuan karyawan, biaya, dan risiko kesalahan data.
+Hambatan utama dalam studi kasus ini bukan hanya keinginan untuk melakukan digitalisasi, tetapi juga kesiapan untuk menjalankannya. Pemilik UMKM membutuhkan sistem yang lebih efisien, tetapi penerapan aplikasi tetap perlu mempertimbangkan waktu adaptasi, kemampuan pengguna, biaya, dan risiko kesalahan data.
 
-Karena itu, langkah yang lebih realistis adalah melakukan pengujian terbatas sebelum menerapkan sistem secara menyeluruh.
+Karena itu, pengujian terbatas menjadi alternatif yang lebih realistis sebelum mempertimbangkan implementasi secara menyeluruh.
 
 ## 3. Authority Map
 
 | Pihak | Authority | Batas kewenangan |
 |---|---|---|
-| Pemilik UMKM | Menyetujui penggunaan aplikasi, memberikan data, dan menentukan kebijakan operasional | Tidak menentukan detail teknis pengembangan |
-| Tim pengembang mahasiswa | Menentukan desain teknis, mengembangkan prototipe, dan melakukan pengujian | Tidak dapat menyetujui anggaran atau perubahan operasional UMKM |
-| Karyawan UMKM | Menguji aplikasi dan memberikan masukan berdasarkan pengalaman penggunaan | Tidak memiliki kewenangan menyetujui anggaran atau implementasi penuh |
+| Pemilik UMKM | Memutuskan penggunaan aplikasi dan menentukan kebijakan operasional | Tidak menentukan seluruh detail teknis pengembangan |
+| Tim pengembang mahasiswa | Menentukan desain teknis, mengembangkan prototype, dan melakukan pengujian | Tidak dapat menyetujui anggaran atau perubahan operasional UMKM |
+| Karyawan UMKM | Mencoba aplikasi dan memberikan masukan berdasarkan pengalaman penggunaan | Tidak memiliki kewenangan menyetujui anggaran atau implementasi penuh |
 
 **Analisis authority:**
 
-Pemilik UMKM menjadi decision maker untuk keputusan penggunaan aplikasi. Tim pengembang bertanggung jawab pada aspek teknis, sedangkan karyawan berperan sebagai pengguna yang memberikan evaluasi.
+Pemilik UMKM merupakan pihak yang memiliki kewenangan dalam menentukan penggunaan aplikasi. Tim pengembang bertanggung jawab terhadap aspek teknis, sedangkan karyawan dapat berperan sebagai pengguna yang memberikan evaluasi.
 
-Dengan pembagian tersebut, keputusan implementasi perlu memperoleh persetujuan pemilik UMKM dan mempertimbangkan masukan dari calon pengguna.
+Pembagian ini memperjelas bahwa keberhasilan pengembangan tidak hanya bergantung pada kesiapan teknis, tetapi juga pada persetujuan dan kesiapan pihak yang akan menggunakan aplikasi.
 
 ## 4. Options dan Trade-off
 
@@ -80,61 +72,120 @@ Beberapa alternatif tindakan yang dapat dipertimbangkan adalah:
 
 **Opsi yang dipilih: Pilot Project.**
 
-Pilot project dipilih karena paling sesuai dengan keterbatasan sumber daya dan kesiapan pengguna. Pengujian dapat dimulai dari fitur pencatatan stok sebelum dilanjutkan ke fitur transaksi keuangan.
+Pilot project dipilih sebagai alternatif yang paling realistis dalam rancangan implementasi karena memungkinkan pengujian dilakukan secara terbatas sebelum aplikasi digunakan secara lebih luas.
+
+Pengujian dapat dimulai dari fitur pencatatan stok sebelum dilanjutkan ke fitur transaksi dan pendapatan.
 
 Trade-off yang diterima adalah proses implementasi membutuhkan waktu lebih lama, tetapi risiko perubahan operasional dapat dikurangi.
 
 ## 5. Agreement dan Action Plan
 
-Berdasarkan pertimbangan tersebut, dirancang kesepakatan tindakan sebagai berikut.
+Berdasarkan analisis hambatan, kewenangan, dan alternatif tindakan, dirancang action plan sebagai berikut.
 
-| No. | Owner | Action | Deadline (Simulasi) | Definition of Done |
+| No. | Owner | Action | Deadline (Rencana) | Definition of Done |
 |---|---|---|---|---|
-| 1 | Pemilik UMKM | Menyerahkan contoh data stok dan transaksi | 9 Desember 2026 | Data tersedia dalam spreadsheet dan dapat digunakan tim pengembang |
-| 2 | Tim pengembang | Membuat prototipe fitur pencatatan stok | 13 Desember 2026 | Prototipe dapat menampilkan dan memperbarui jumlah stok |
-| 3 | Karyawan UMKM | Menguji prototipe dan memberikan feedback | 15 Desember 2026 | Tersedia catatan pengujian serta masukan pengguna |
+| 1 | Pemilik UMKM | Menyerahkan contoh data stok dan transaksi | Tahap 1 | Data tersedia dalam spreadsheet dan dapat digunakan tim pengembang |
+| 2 | Tim pengembang | Membuat prototype fitur pencatatan stok | Tahap 2 | Prototype dapat menunjukkan alur pencatatan dan perubahan stok |
+| 3 | Pengguna UMKM | Mencoba prototype dan memberikan feedback | Tahap 3 | Tersedia catatan pengujian serta masukan pengguna |
 
 **Prasyarat dan sumber daya:**
 
-- Data stok dan transaksi dari pemilik UMKM.
+- Contoh data stok dan transaksi.
 - Laptop dan perangkat pengembangan.
-- Akses ke prototipe aplikasi.
-- Waktu pengujian yang disepakati bersama.
+- Akses ke prototype aplikasi.
+- Waktu pengujian yang disepakati.
 
 **Mekanisme tindak lanjut:**
 
-Setiap pihak melaporkan perkembangan melalui grup komunikasi proyek. Checkpoint direncanakan pada 11 Desember 2026 untuk memeriksa ketersediaan data dan perkembangan prototipe.
+Setiap pihak direncanakan melaporkan perkembangan melalui grup komunikasi proyek. Checkpoint dilakukan untuk memeriksa ketersediaan data dan perkembangan prototype.
 
-Apabila terdapat kendala, pihak terkait perlu menyampaikan hambatan dan alternatif penyelesaiannya sebelum tenggat waktu.
+Apabila terdapat kendala, pihak terkait perlu menyampaikan hambatan dan alternatif penyelesaiannya sebelum tahapan berikutnya dilaksanakan.
+
+**Batasan agreement:** Action plan di atas merupakan rancangan kesepakatan untuk skenario implementasi SmartTrack. Rencana tersebut tidak boleh dianggap sebagai komitmen aktual pemilik UMKM untuk menyerahkan data atau menjalankan pilot project.
 
 ## 6. Commitment Loop dan Action Evidence
 
-| Fase | Rencana pelaksanaan | Evidence yang dibutuhkan |
+### A. Commitment Loop
+
+Commitment Loop digunakan untuk memastikan bahwa kesepakatan tidak berhenti pada pernyataan persetujuan, tetapi memiliki tahapan tindak lanjut yang dapat diperiksa.
+
+| Fase | Rencana pelaksanaan | Status |
 |---|---|---|
-| Promise | Pemilik UMKM menyetujui penyerahan data | Catatan kesepakatan |
-| Checkpoint | Memeriksa kelengkapan data dan perkembangan prototipe | Catatan progres |
-| Evidence & Review | Memeriksa fungsi prototipe dan hasil pengujian | Screenshot, tautan prototipe, dan hasil pengujian |
-| Acceptance | Pemilik UMKM mengevaluasi hasil pilot project | Feedback dan persetujuan hasil evaluasi |
+| Promise | Pemilik UMKM menyetujui rencana penyerahan data | Belum terverifikasi |
+| Checkpoint | Memeriksa kelengkapan data dan perkembangan prototype | Belum terverifikasi |
+| Evidence & Review | Memeriksa fungsi prototype dan hasil pengujian | Terdapat evidence pengujian prototype Figma |
+| Acceptance | Pemilik UMKM mengevaluasi hasil pilot project | Belum dilakukan |
 
-**Rencana evidence:**
+### B. Actual Action Evidence — Prototype Testing
 
-1. File spreadsheet yang berisi contoh data stok dan transaksi.
-2. Screenshot prototipe aplikasi.
-3. Dokumentasi pengujian fitur pencatatan stok.
-4. Catatan feedback dari karyawan UMKM.
-5. Dokumentasi checkpoint dan keputusan tindak lanjut.
+Selain menyusun rancangan implementasi, terdapat aktivitas pengujian prototype SmartTrack yang dilakukan sekitar Juli 2026 pada masa liburan.
 
-Evidence tersebut masih berupa kebutuhan dokumentasi yang direncanakan. Keberhasilan tindakan baru dapat dinyatakan setelah bukti aktual tersedia dan diperiksa oleh pihak terkait.
+**Konteks pengujian:**
+
+- Media pengujian: prototype interaktif Figma.
+- Penguji: seorang pemilik UMKM.
+- Metode: pengguna mencoba sendiri fitur-fitur yang tersedia pada prototype.
+- Fitur yang dicoba:
+  1. Pencatatan stok masuk.
+  2. Pencatatan stok keluar.
+  3. Pencatatan pendapatan.
+
+Selama pengujian, pengguna dapat mencoba fitur-fitur tersebut secara mandiri. Pengguna mengajukan satu pertanyaan mengenai fungsi tombol pada aplikasi.
+
+### C. User Feedback
+
+Setelah melihat dan mencoba aplikasi, pengguna memberikan tanggapan berikut:
+
+> "Keseluruhan aplikasinya sudah baik, saya dapat melihat alur stok masuk dan stok keluarnya, dan aplikasinya sangat memudahkan saya untuk menganalisis perubahan stok yang terjadi, alurnya juga sudah lumayan jelas, tapi ada beberapa fitur yang masih belum saya pahami jadinya saya tanya ke kamu, tapi overall aman sih."
+
+### D. Feedback Analysis
+
+| Aspek | Evidence dan interpretasi |
+|---|---|
+| Kemudahan penggunaan | Pengguna dapat mencoba fitur-fitur prototype secara mandiri. |
+| Alur pencatatan | Pengguna dapat melihat alur stok masuk dan stok keluar. |
+| Perceived benefit | Prototype dinilai membantu pengguna menganalisis perubahan stok. |
+| Usability concern | Pengguna masih membutuhkan penjelasan mengenai fungsi tombol tertentu. |
+| Improvement opportunity | Fungsi tombol dan petunjuk penggunaan perlu diperjelas. |
+
+Feedback tersebut menunjukkan bahwa alur utama prototype sudah cukup mudah dipahami oleh pengguna. Namun, masih terdapat bagian antarmuka yang membutuhkan perbaikan agar pengguna dapat memahami fungsi setiap fitur dengan lebih mandiri.
+
+### E. Follow-up Action
+
+Berdasarkan hasil pengujian dan feedback pengguna, tindak lanjut yang dapat dilakukan adalah:
+
+1. Mengidentifikasi tombol atau fitur yang masih membingungkan pengguna.
+2. Memperjelas label dan deskripsi fungsi tombol.
+3. Menambahkan petunjuk penggunaan pada fitur yang membutuhkan penjelasan.
+4. Melakukan pengujian ulang setelah perbaikan prototype.
+
+### F. Evidence Availability and Limitation
+
+Pengujian prototype dilakukan sekitar Juli 2026 menggunakan Figma. Namun, saat portfolio ini disusun, tautan prototype sudah tidak tersedia sehingga evaluator belum dapat mengakses kembali prototype yang digunakan.
+
+Bukti yang dapat didokumentasikan dalam portfolio ini berupa rekonstruksi tertulis berdasarkan pengalaman pengujian, fitur yang dicoba, dan feedback pengguna.
+
+Dengan demikian, aktivitas pengujian dan evaluasi pengguna dapat dijelaskan, tetapi artefak visual prototype tidak tersedia untuk pemeriksaan ulang.
+
+Pengujian ini juga terbatas pada interaksi dengan prototype Figma. Hasilnya tidak membuktikan bahwa backend, penyimpanan data, atau transaksi aplikasi telah berjalan pada lingkungan produksi.
+
+**Pemisahan status evidence:**
+
+- Pengujian prototype Figma: telah dilakukan.
+- Feedback pengguna: telah diperoleh.
+- Perbaikan prototype berdasarkan feedback: belum terverifikasi.
+- Pilot project dalam operasional UMKM: belum dilakukan.
+- Implementasi aplikasi secara menyeluruh: belum dilakukan.
 
 ## 7. Relationship Review
 
-Dalam skenario ini, potensi perbedaan pendapat dapat muncul antara pemilik UMKM yang menginginkan aplikasi segera digunakan dan tim pengembang yang membutuhkan waktu untuk memastikan kualitas sistem.
+Dalam pengembangan solusi seperti SmartTrack, perbedaan pemahaman dapat muncul antara pengembang dan pengguna. Pengembang mungkin memahami fungsi teknis suatu fitur, tetapi pengguna belum tentu langsung memahami cara menggunakannya.
 
-Perbedaan tersebut perlu diselesaikan melalui komunikasi terbuka dengan menjelaskan risiko dan keterbatasan masing-masing pihak.
+Hal tersebut terlihat dari feedback pengguna yang masih membutuhkan penjelasan mengenai fungsi tombol tertentu.
 
-Pendekatan yang digunakan adalah person-centered closing, yaitu memahami alasan di balik keraguan pengguna, menawarkan alternatif yang realistis, dan tidak memaksakan persetujuan.
+Pendekatan yang digunakan adalah person-centered closing, yaitu memahami pengalaman dan kebutuhan pengguna, memberikan penjelasan ketika dibutuhkan, serta menggunakan feedback sebagai dasar perbaikan.
 
-Pemilik UMKM tetap memiliki hak untuk menunda implementasi apabila belum siap. Tim pengembang juga perlu menyampaikan batas kemampuan teknis dan waktu secara transparan.
+Pengguna tidak seharusnya dipaksa menerima suatu solusi hanya karena pengembang menganggapnya sudah mudah digunakan. Sebaliknya, pengembang perlu memastikan bahwa alur aplikasi benar-benar dapat dipahami oleh pengguna.
 
 ## 8. Refleksi
 
@@ -142,7 +193,29 @@ Melalui tantangan ini, saya memahami bahwa desire tidak selalu berujung pada act
 
 Barrier map membantu mengidentifikasi hambatan yang perlu diselesaikan, sedangkan authority map memperjelas siapa yang memiliki hak untuk mengambil keputusan.
 
-Selain itu, negosiasi tidak seharusnya berfokus pada memaksa pihak lain menerima solusi, tetapi pada menemukan alternatif yang dapat dijalankan bersama. Agreement yang baik harus memiliki penanggung jawab, tindakan spesifik, tenggat waktu, serta definisi selesai yang dapat diverifikasi.
+Saya juga memahami bahwa agreement perlu dibedakan dari actual action. Rencana yang memiliki owner, deadline, dan definition of done belum otomatis membuktikan bahwa tindakan telah dilaksanakan.
 
-**Kesimpulan:** Keberhasilan TAIDA IV tidak hanya diukur dari tercapainya kesepakatan, tetapi dari kemampuan mengubah kesepakatan menjadi tindakan nyata yang dapat diperiksa dan dipertanggungjawabkan.
+Pengujian prototype SmartTrack memberikan pengalaman bahwa feedback langsung dari pengguna dapat mengungkap bagian aplikasi yang masih perlu diperbaiki. Meskipun pengguna dapat memahami alur stok masuk dan keluar, masih terdapat fungsi tombol yang membutuhkan penjelasan.
+
+**Kesimpulan:** Keberhasilan TAIDA IV tidak hanya diukur dari kemampuan merancang kesepakatan, tetapi juga dari kemampuan menghubungkan kesepakatan dengan tindakan, mengumpulkan evidence, dan menggunakan feedback untuk melakukan perbaikan. Dalam kasus SmartTrack, pengujian prototype dan feedback pengguna telah menjadi bukti aktivitas aktual, sementara pilot project dan implementasi operasional masih menjadi tahap berikutnya.
+
+## 9. Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Peran dan kewenangan pemilik UMKM, pengembang, dan pengguna dibedakan. |
+| Objective & State | 3 | Desire–action gap dijelaskan melalui hambatan penerapan digitalisasi UMKM. |
+| Repertoire, Language & AI | 3 | Alternatif implementasi dan trade-off dijelaskan secara proporsional. |
+| Response & Adaptation | 4 | Feedback pengguna mengenai fungsi tombol digunakan untuk mengidentifikasi kebutuhan perbaikan prototype. |
+| Agreement, Action & Relationship | 4 | Action plan memiliki owner, tahapan, dan Definition of Done, serta dilengkapi evidence pengujian prototype dan feedback pengguna. |
+
+**Total: 17/20**
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 16
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
 
