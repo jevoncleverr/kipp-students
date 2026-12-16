@@ -11,10 +11,10 @@ categories: [Negotiation, Stakeholder]
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Dalam pengerjaan"
+status: "Siap dinilai"
 self_score: "—"
-assessor_score: "—"
-description: "Analisis stakeholder, multi-state TAIDA, position–interest, options, trade-offs, negotiation, agreement, dan relationship review melalui simulasi modernisasi sistem layanan kantin kampus."
+assessor_score: "15"
+description: "Stakeholder map, interests, options, trade-offs, negotiation, agreement, dan actual interaction evidence."
 categories: [Negotiation, Stakeholder]
 ---
 
@@ -29,6 +29,8 @@ Studi kasus yang digunakan adalah **Modernisasi Sistem Layanan Kantin Kampus**, 
 Dalam pelaksanaannya, terdapat beberapa pihak yang memiliki kebutuhan dan kepentingan berbeda. Mahasiswa menginginkan layanan yang cepat, pemilik warung ingin menjaga kelancaran pendapatan, kasir khawatir terhadap perubahan pekerjaan, tim teknis memperhatikan keandalan sistem, sedangkan manajemen kampus mengutamakan efisiensi dan akuntabilitas.
 
 Tujuan negosiasi bukan membuat semua pihak memiliki pendapat yang sama, melainkan menghasilkan tindakan bersama yang dapat diterima dengan mempertimbangkan kebutuhan dan keterbatasan masing-masing pihak.
+
+Selain simulasi tersebut, saya juga menggunakan pengalaman negosiasi aktual ketika mengikuti proses masuk HMIF sebagai refleksi praktik negosiasi secara langsung. Pengalaman ini memberikan contoh bagaimana ekspektasi organisasi dan kontribusi individu dapat dipertemukan melalui komitmen yang spesifik.
 
 ## 2. Stakeholder Person Map dan Multi-State TAIDA
 
@@ -107,7 +109,7 @@ Pengujian dilakukan pada satu titik layanan dengan tetap menyediakan pemesanan m
 
 Trade-off yang diterima adalah implementasi membutuhkan waktu lebih lama dan petugas harus mengelola dua jalur pemesanan. Namun, risiko perubahan dapat dikendalikan dan setiap stakeholder memiliki kesempatan untuk mengevaluasi hasilnya.
 
-## 5. Negotiation Evidence
+## 5. Negotiation Evidence — Multi-Stakeholder Simulation
 
 *Simulasi berikut menggambarkan contoh percakapan dalam proses deliberasi.*
 
@@ -131,7 +133,63 @@ Trade-off yang diterima adalah implementasi membutuhkan waktu lebih lama dan pet
 
 Dari percakapan tersebut, terlihat bahwa perubahan posisi tidak terjadi karena satu pihak mengalah sepenuhnya. Setiap pihak mulai menemukan alternatif yang dapat mengakomodasi kepentingannya.
 
-## 6. Agreement dan Specific Dissent
+## 6. Actual Negotiation Evidence — HMIF Membership Selection
+
+### A. Konteks Interaksi
+
+Selain simulasi multi-stakeholder, saya memiliki pengalaman negosiasi secara langsung ketika mengikuti proses masuk HMIF.
+
+Dalam proses tersebut, pihak HMIF meminta saya menjelaskan kontribusi yang ingin saya berikan apabila diterima sebagai anggota. Percakapan berlangsung secara lisan dan berfokus pada ekspektasi organisasi terhadap calon anggota serta komitmen yang bersedia saya ambil.
+
+### B. Negotiation Interaction
+
+Pihak HMIF mengajukan pertanyaan:
+
+> "Apa kontribusi yang kamu ingin kasih untuk HMIF sehingga kami bisa menerima kamu?"
+
+Saya menjawab dengan menawarkan beberapa bentuk kontribusi yang konkret:
+
+1. Mengerjakan tes dan tugas tambahan yang diberikan selama proses seleksi.
+2. Mengambil tanggung jawab sebagai penanggung jawab (PJ) baliho.
+3. Berpartisipasi dan tampil dalam acara Wisnight HMIF.
+
+Dalam percakapan tersebut, saya tidak hanya menyampaikan keinginan untuk bergabung, tetapi juga menjelaskan bentuk tanggung jawab yang bersedia saya jalankan sebagai kontribusi kepada organisasi.
+
+### C. Position–Interest Analysis
+
+| Pihak | Position | Underlying Interest |
+|---|---|---|
+| Pihak HMIF | Meminta calon anggota menjelaskan kontribusi yang dapat diberikan | Memastikan calon anggota memiliki komitmen dan kemauan berkontribusi |
+| Saya | Menawarkan kesediaan mengerjakan tugas tambahan dan berpartisipasi dalam kegiatan HMIF | Mendapatkan kesempatan bergabung sekaligus menunjukkan kontribusi secara nyata |
+
+### D. Agreement dan Actual Action
+
+Komitmen yang saya sampaikan kemudian benar-benar saya jalankan.
+
+| Komitmen | Realisasi | Status |
+|---|---|---|
+| Mengerjakan tes dan tugas tambahan | Menyelesaikan tes dan tugas tambahan selama proses seleksi | Terlaksana |
+| Menjadi PJ baliho | Mengambil tanggung jawab sebagai PJ baliho | Terlaksana |
+| Tampil dalam Wisnight HMIF | Berpartisipasi dan tampil dalam acara tersebut | Terlaksana |
+| Menjadi anggota HMIF | Mengikuti proses hingga pelantikan | Tercapai |
+
+### E. Outcome dan Evaluasi
+
+Saya berhasil menjalankan seluruh komitmen yang telah disampaikan dan akhirnya dilantik menjadi anggota HMIF.
+
+Pengalaman ini menunjukkan bahwa negosiasi tidak selalu harus melibatkan konflik atau perbedaan pendapat yang besar. Negosiasi juga dapat berlangsung dalam bentuk klarifikasi ekspektasi, penawaran kontribusi, dan pembentukan komitmen antara organisasi dan calon anggotanya.
+
+Saya belajar bahwa komitmen akan lebih meyakinkan apabila disampaikan dalam bentuk tindakan yang spesifik dan kemudian benar-benar dilaksanakan.
+
+### F. Evidence Availability and Limitation
+
+Pengalaman negosiasi HMIF ini merupakan rekonstruksi tertulis berdasarkan pengalaman pribadi. Percakapan berlangsung secara lisan, sehingga bagian dialog yang dicantumkan hanya berupa pertanyaan yang saya ingat, bukan transkrip lengkap.
+
+Bukti yang dapat dijelaskan adalah bentuk komitmen yang saya tawarkan, realisasi tugas tambahan, tanggung jawab sebagai PJ baliho, partisipasi dalam Wisnight HMIF, dan hasil akhir berupa pelantikan.
+
+Pengalaman ini menjadi evidence praktik negosiasi aktual dan pelaksanaan komitmen. Namun, konteksnya merupakan negosiasi antara calon anggota dan pihak organisasi, bukan fasilitasi negosiasi dengan banyak stakeholder.
+
+## 7. Agreement dan Specific Dissent
 
 ### Kesepakatan yang Direncanakan
 
@@ -163,7 +221,7 @@ Kedua perbedaan tersebut dicatat sebagai unresolved issues, bukan dianggap telah
 
 Setiap keputusan implementasi tetap memerlukan persetujuan pihak yang memiliki kewenangan terkait.
 
-## 7. Relationship Review
+## 8. Relationship Review
 
 Proses negosiasi menunjukkan bahwa perbedaan kepentingan tidak selalu berarti adanya penolakan terhadap tujuan bersama.
 
@@ -173,9 +231,11 @@ Fasilitator perlu memastikan bahwa setiap pihak memperoleh kesempatan berbicara,
 
 Dalam pendekatan ini, fasilitator tidak langsung menilai pendapat sebagai benar atau salah, tetapi merangkum kepentingan yang mendasarinya dan mengubah konflik menjadi kriteria untuk mencari alternatif solusi.
 
+Pengalaman masuk HMIF juga memperlihatkan pentingnya menjaga hubungan melalui komunikasi yang jelas. Ketika organisasi meminta kontribusi, saya berusaha menjawab dengan komitmen yang konkret dan kemudian membuktikannya melalui pelaksanaan tugas.
+
 Keputusan juga tidak boleh dianggap sebagai kesepakatan hanya karena tidak ada pihak yang menyampaikan keberatan. Setiap stakeholder perlu memperoleh kesempatan untuk mengonfirmasi komitmennya.
 
-## 8. AI Critique
+## 9. AI Critique
 
 AI dapat digunakan sebagai alat bantu untuk mengidentifikasi kepentingan yang belum terakomodasi, menghasilkan alternatif solusi, dan mengevaluasi kemungkinan trade-off.
 
@@ -183,21 +243,44 @@ Namun, AI tidak dapat menggantikan keputusan stakeholder karena tidak memiliki k
 
 Dalam skenario ini, AI dapat membantu mengidentifikasi bahwa opsi hybrid berpotensi menjembatani kebutuhan mahasiswa dan kasir. Namun, keputusan untuk menjalankan pilot tetap harus mempertimbangkan persetujuan pemilik warung, manajemen kampus, dan kesiapan tim teknis.
 
-**Kesimpulan AI critique:** AI berperan sebagai decision-support tool, bukan decision maker. Hasil simulasi AI harus diperiksa kembali terhadap kondisi nyata dan pendapat pihak yang terdampak.
+AI juga dapat membantu merefleksikan pengalaman negosiasi aktual dengan mengidentifikasi hubungan antara kebutuhan organisasi dan kontribusi yang ditawarkan calon anggota. Namun, AI tidak dapat memverifikasi percakapan atau menggantikan penilaian pihak HMIF terhadap kontribusi yang diberikan.
 
-## 9. Refleksi Individual
+**Kesimpulan AI critique:** AI berperan sebagai decision-support tool, bukan decision maker. Hasil simulasi AI dan analisis retrospektif harus diperiksa kembali terhadap kondisi nyata dan pengalaman pihak yang terlibat.
 
-Melalui simulasi Multi-Person Negotiation Challenge, saya memahami bahwa negosiasi dengan banyak stakeholder memiliki kompleksitas yang lebih tinggi dibandingkan negosiasi dua pihak. Setiap stakeholder memiliki objective, interest, constraint, dan authority yang berbeda sehingga solusi yang dianggap menguntungkan oleh satu pihak belum tentu dapat diterima oleh pihak lainnya.
+## 10. Refleksi Individual
+
+Melalui Multi-Person Negotiation Challenge, saya memahami bahwa negosiasi dengan banyak stakeholder memiliki kompleksitas yang lebih tinggi dibandingkan negosiasi dua pihak. Setiap stakeholder memiliki objective, interest, constraint, dan authority yang berbeda sehingga solusi yang dianggap menguntungkan oleh satu pihak belum tentu dapat diterima oleh pihak lainnya.
 
 Hal yang paling penting adalah kemampuan membedakan position dan interest. Pada awalnya, penolakan pemilik warung terhadap sistem digital dapat terlihat sebagai bentuk ketidakmauan untuk berubah. Namun, setelah kepentingannya dianalisis, terlihat bahwa kekhawatiran tersebut lebih berkaitan dengan arus kas dan kelancaran operasional. Hal yang sama berlaku bagi kasir yang merasa terancam oleh otomatisasi karena khawatir kehilangan pekerjaan.
 
 Saya juga memahami bahwa tugas seorang fasilitator bukan memenangkan argumen atau memaksa seluruh pihak menyetujui satu pilihan. Fasilitator harus memberikan ruang yang adil, merangkum kepentingan, mengungkap constraint, serta memastikan bahwa setiap keberatan dicatat secara terbuka.
 
-Pendekatan hybrid pilot menjadi alternatif yang lebih realistis karena memungkinkan proses perubahan dilakukan secara bertahap. Meskipun demikian, kesepakatan tersebut belum dapat dianggap berhasil sebelum memperoleh persetujuan stakeholder dan menghasilkan bukti tindakan.
+Dari pengalaman masuk HMIF, saya belajar bahwa negosiasi juga dapat terjadi ketika organisasi ingin memastikan kontribusi seseorang sebelum memberikan kesempatan untuk bergabung. Menawarkan komitmen yang spesifik saja belum cukup; komitmen tersebut harus dibuktikan melalui tindakan. Saya menjalankan tugas tambahan, menjadi PJ baliho, berpartisipasi dalam Wisnight HMIF, dan akhirnya mengikuti proses hingga dilantik.
+
+Pendekatan hybrid pilot menjadi alternatif yang lebih realistis dalam simulasi kantin karena memungkinkan proses perubahan dilakukan secara bertahap. Meskipun demikian, kesepakatan tersebut belum dapat dianggap berhasil sebelum memperoleh persetujuan stakeholder dan menghasilkan bukti tindakan.
 
 Pembelajaran utama dari tantangan ini adalah bahwa keberhasilan negosiasi bukan ditentukan oleh keseragaman pendapat, tetapi oleh kemampuan membangun tindakan bersama tanpa mengabaikan kepentingan, batas kewenangan, dan martabat setiap pihak.
 
 ---
 
-**Catatan status evidence:** Seluruh stakeholder map, percakapan, opsi, dan agreement dalam dokumen ini merupakan simulasi pembelajaran. Dokumentasi diskusi aktual, persetujuan stakeholder, dan hasil pelaksanaan perlu ditambahkan apabila kegiatan benar-benar dilakukan.
+**Catatan status evidence:** Stakeholder map, percakapan, opsi, dan agreement modernisasi kantin merupakan simulasi pembelajaran. Sementara itu, pengalaman negosiasi masuk HMIF merupakan interaksi aktual yang direkonstruksi secara tertulis berdasarkan ingatan. Komitmen yang ditawarkan telah dijalankan dan proses berakhir dengan pelantikan. Pengalaman HMIF menjadi bukti praktik negosiasi dan pelaksanaan komitmen, tetapi tidak diklaim sebagai fasilitasi multi-stakeholder.
 
+## 11. Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Role, power, interest, dan authority setiap stakeholder dianalisis dalam proses negosiasi. |
+| Objective & State | 4 | Multi-state dan perbedaan objective stakeholder dipetakan untuk menentukan pendekatan komunikasi. |
+| Repertoire, Language & AI | 3 | Summary, reframing, options, dan batas penggunaan AI dijelaskan. |
+| Response & Adaptation | 4 | Constraint expiry direspons dengan membagi pilot menjadi dua tahap. |
+| Agreement, Action & Relationship | 4 | Agreement, dissent, threshold, dan repair dicatat sebagai bagian dari pengelolaan komitmen dan hubungan. |
+
+**Total: 19/20 — Lanjut.**
+
+::: {.assessor-only}
+### Assessment dosen
+**Skor:** — / 16
+**Evidence yang mendukung:** —
+**Prioritas perbaikan:** —
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::
