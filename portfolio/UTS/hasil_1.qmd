@@ -18,15 +18,18 @@ execute:
 | Nama mahasiswa | Jevon Cleverivello Aritonang |
 | NIM | 18225051 |
 | Kelas | Reguler / K1 |
-| Tanggal pelaksanaan | 14 Oktober 2026 |
+| Tanggal pelaksanaan UTS | 14 Oktober 2026 |
 | Nomor/judul kasus | Sesi 1: Memimpin diri dan terus belajar (Kasus 1) |
 | Target | Diri mahasiswa; tokoh pembanding Budi (ID: K1-02) |
 | Versi bank/paket | Bank 2.0; Paket 2.0; Kasus 1 |
 | Sumber penugasan | `kasus_1_18225051.zip` dan `PENUGASAN.md` |
 | Modalitas | Teks |
 | Konteks nyata/fiktif | Konteks pengelolaan waktu merupakan pengalaman pribadi; percakapan dengan Budi merupakan simulasi cermin pembanding |
-| Kelengkapan transkrip | Lengkap untuk rangkaian U001–U005 yang tersedia |
-| Nama laporan menurut paket | `hasil_1.qmd` |
+| Kelengkapan transkrip asli | Transkrip yang tersedia mencakup rangkaian U001–U005; kelengkapan seluruh tahapan penugasan tidak dapat dipastikan |
+| Sesi pelengkap | Dialog refleksi diri pada 18 Desember 2026 |
+| Nama berkas laporan | `hasil_1_18225051.qmd` |
+
+**Catatan kronologi:** Laporan ini memuat dokumentasi percakapan UTS yang tersedia serta sesi refleksi pelengkap yang dilakukan pada 18 Desember 2026. Kedua bagian dibedakan agar tidak menimbulkan kesan bahwa seluruh dialog berlangsung pada tanggal pelaksanaan UTS.
 
 # B) Kasus dan Tujuan
 
@@ -75,6 +78,8 @@ Budi merupakan tokoh pembanding dalam simulasi, bukan pihak yang dapat dianggap 
 
 # C) Skrip Percakapan
 
+## 1. Transkrip UTS yang tersedia
+
 **Batas bukti:** Percakapan berikut merupakan simulasi cermin pembanding. Respons Budi tidak dapat digunakan sebagai bukti bahwa orang lain benar-benar telah mengadopsi metode atau bahwa kebiasaan saya telah berubah.
 
 ### U001 - Jevon (Mahasiswa) - [Simulasi Cermin Pembanding]
@@ -106,13 +111,79 @@ Budi merupakan tokoh pembanding dalam simulasi, bukan pihak yang dapat dianggap 
 1. Tetap tidak membuka HP selama sesi fokus, kecuali terdapat keperluan penting.
 2. Indikator keberhasilan: menyelesaikan setidaknya minimum viable output sesuai waktu yang ditentukan.
 
-### AI004 - Fasilitator - [Evaluasi & Refleksi]
+### AI004 - Fasilitator - [Evaluasi dan Refleksi]
 
-"Meminta refleksi pertumbuhan ASK, evaluasi repertoar komunikasi, dan pelajaran relasional."
+Catatan yang tersedia menyebutkan permintaan fasilitator untuk melakukan refleksi pertumbuhan ASK, evaluasi repertoar komunikasi, dan mengidentifikasi pelajaran relasional. Catatan ini merupakan ringkasan fungsi arahan, bukan kutipan verbatim percakapan fasilitator.
 
 ### U005 - Jevon (Mahasiswa) - [Konfirmasi Akhir]
 
 "Setuju / Konfirmasi data ringkasan laporan."
+
+## 2. Sesi pelengkap: dialog refleksi diri (18 Desember 2026)
+
+**Keterangan:** Bagian ini merupakan dialog refleksi tambahan yang dilakukan pada 18 Desember 2026 setelah penyusunan laporan awal. Bagian ini bukan transkrip asli pelaksanaan UTS pada 14 Oktober 2026.
+
+### P001 - Jevon (Pesan kepada Diri Sendiri)
+
+"Jevon coba kamu mulai dari sekarang konsisten, kamu pasti akan merasakan kedepannya bakal bagiamana, bisa mengerjakan tugas dengan tepat waktu, mendapatkan nilai yang maksimal."
+
+### AI-P001 - Fasilitator
+
+Meminta mahasiswa menjelaskan perasaan setelah membaca pesan kepada dirinya sendiri.
+
+### P002 - Jevon (Respons Emosional)
+
+"Ada rasa penyesalan dan termotivasi agar tidak mengulangi kesalahan."
+
+### AI-P002 - Fasilitator
+
+Meminta mahasiswa mengidentifikasi penyebab kebiasaan menunda tugas.
+
+### P003 - Jevon (Identifikasi Hambatan)
+
+"Merasa masih banyak waktu."
+
+### AI-P003 - Fasilitator
+
+Meminta mahasiswa memperbaiki pesan kepada dirinya sendiri agar lebih konkret dan realistis.
+
+### P004 - Jevon (Revisi Pesan kepada Diri Sendiri)
+
+"Jevon, konsisten ya setiap ada tugas kerjakan secepatnya. Trus kalau bisa mulai manage waktu kamu karena waktu tidak bisa diulang, dan yang paling penting mengerjakan tugas jangan dekat deadline."
+
+### AI-P004 - Fasilitator
+
+Meminta mahasiswa menjelaskan tindakan konkret untuk menghindari kebiasaan menunda.
+
+### P005 - Jevon (Prinsip Pengelolaan Waktu)
+
+"Setiap waktu itu berharga."
+
+### AI-P005 - Fasilitator
+
+Memberikan skenario tugas dengan tenggat tujuh hari dan meminta mahasiswa menentukan strategi untuk memulai lebih awal.
+
+### P006 - Jevon (Strategi Uji Ulang)
+
+"Mengerjakan secepatnya sekitar 3 hari, terus membuat target perhari dan evaluasi."
+
+### AI-P006 - Fasilitator
+
+Meminta mahasiswa menjelaskan perubahan pola pikir yang ingin dipertahankan.
+
+### P007 - Jevon (Lesson Learned)
+
+"Konsisten."
+
+### AI-P007 - Fasilitator
+
+Meminta konfirmasi mengenai perkembangan pengelolaan waktu setelah menerapkan Time Blocking.
+
+### P008 - Jevon (Konfirmasi Perkembangan)
+
+"Sudah."
+
+**Batas dokumentasi sesi pelengkap:** Respons mahasiswa pada P001–P008 menggunakan jawaban yang diberikan dalam sesi refleksi tanggal 18 Desember 2026. Deskripsi pertanyaan fasilitator di atas merupakan ringkasan tahapan dialog, bukan transkrip verbatim setiap pesan fasilitator.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -120,12 +191,32 @@ Budi merupakan tokoh pembanding dalam simulasi, bukan pihak yang dapat dianggap 
 
 | Unsur | Kondisi awal | Hasil yang dapat disimpulkan | Bukti/ID | Batas bukti |
 |---|---|---|---|---|
-| Persepsi | Menyadari kebiasaan menunda tugas, mengandalkan ingatan, dan pernah lupa mengumpulkan tugas hingga terkena pengurangan poin. | Memahami bahwa pengelolaan waktu membutuhkan perencanaan yang jelas dan tidak cukup hanya mengandalkan ingatan. | Pengalaman pribadi dan refleksi laporan | Perubahan pengalaman dilaporkan oleh mahasiswa, bukan hasil pengukuran eksternal. |
-| Attitude | Ingin lebih teratur dan mengurangi stres akibat pengerjaan mendekati tenggat. | Menunjukkan komitmen menjaga fokus, lebih menghargai waktu, dan mempertahankan rutinitas pengelolaan waktu. | U003–U004 dan pengalaman penerapan selama sekitar lima bulan | Komitmen U004 tetap dibedakan dari bukti pelaksanaan retest formal. |
-| Knowledge | Mengenal manajemen waktu, tetapi sebelumnya belum konsisten menerapkannya. | Dapat menjelaskan Eisenhower Matrix, Time Blocking, dan milestone harian serta memahami fungsi masing-masing. | U002–U003 | Bukti pemahaman konseptual. |
+| Persepsi | Menyadari kebiasaan menunda tugas, mengandalkan ingatan, dan pernah lupa mengumpulkan tugas hingga terkena pengurangan poin. | Memahami bahwa pengelolaan waktu membutuhkan perencanaan yang jelas dan tidak cukup hanya mengandalkan ingatan. | Pengalaman pribadi dan refleksi laporan; P003 | Perubahan pengalaman dilaporkan oleh mahasiswa, bukan hasil pengukuran eksternal. |
+| Attitude | Ingin lebih teratur dan mengurangi stres akibat pengerjaan mendekati tenggat. | Menunjukkan komitmen menjaga fokus, lebih menghargai waktu, dan mempertahankan rutinitas pengelolaan waktu. | U003–U004; P001–P007; pengalaman penerapan selama sekitar lima bulan | Komitmen dan refleksi dibedakan dari bukti pelaksanaan retest formal. |
+| Knowledge | Mengenal manajemen waktu, tetapi sebelumnya belum konsisten menerapkannya. | Dapat menjelaskan Eisenhower Matrix, Time Blocking, dan milestone harian serta memahami fungsi masing-masing. | U002–U003; P004–P006 | Bukti pemahaman konseptual dan strategi yang dirumuskan. |
 | Skill | Belum memiliki mekanisme evaluasi yang konsisten. | Telah menerapkan Time Blocking dalam kegiatan rutin, menyusun jadwal mingguan, memanfaatkan waktu kosong untuk kegiatan tambahan, dan memulai tugas lebih awal dibandingkan kebiasaan sebelumnya. | Pengalaman pribadi selama sekitar lima bulan; contoh Tubes OOP | Berdasarkan laporan pengalaman pribadi, belum didukung catatan pelaksanaan harian yang terlampir. |
 
-### Bukti Perencanaan dan Penerapan Time Blocking
+### Hasil tambahan dari sesi refleksi diri
+
+Dialog refleksi diri pada 18 Desember 2026 memberikan tambahan pemahaman mengenai penyebab prokrastinasi dan strategi yang ingin saya pertahankan.
+
+| Tahapan | Hasil refleksi | Bukti |
+|---|---|---|
+| Identifikasi masalah | Saya dahulu sering menunda karena merasa masih memiliki banyak waktu. | P003 |
+| Respons emosional | Saya merasakan penyesalan sekaligus motivasi agar tidak mengulangi kesalahan. | P002 |
+| Pesan kepada diri sendiri | Saya mengingatkan diri untuk konsisten, segera mengerjakan tugas, dan mengelola waktu. | P001, P004 |
+| Strategi perubahan | Memulai tugas lebih awal, membuat target harian, dan melakukan evaluasi. | P006 |
+| Prinsip utama | Setiap waktu berharga dan perlu digunakan secara bertanggung jawab. | P005 |
+| Lesson learned | Konsistensi merupakan perubahan pola pikir yang ingin dipertahankan. | P007 |
+| Perkembangan diri | Saya merasa kemampuan mengelola waktu sudah lebih baik setelah menerapkan Time Blocking. | P008 |
+
+Sesi ini memperjelas bahwa salah satu akar kebiasaan menunda bukan semata-mata kurangnya kemampuan mengatur jadwal, melainkan pola pikir bahwa tenggat masih jauh sehingga pekerjaan belum terasa mendesak.
+
+Saya juga menyadari bahwa pesan motivasi perlu disertai tindakan konkret. Oleh karena itu, saya ingin mempertahankan kebiasaan memulai tugas lebih awal, membagi pekerjaan menjadi target harian, dan mengevaluasi pencapaiannya.
+
+Hasil refleksi ini memperkaya pemahaman mengenai diri sendiri, tetapi tidak digunakan untuk mengklaim bahwa seluruh tahapan dialog diri telah dilakukan dalam sesi UTS asli.
+
+## Bukti Perencanaan dan Penerapan Time Blocking
 
 Saya telah menerapkan Time Blocking sejak semester 3 selama kurang lebih lima bulan. Setiap Minggu malam, saya menyusun jadwal mingguan menggunakan Excel untuk merencanakan kegiatan pada minggu berikutnya. Penerapannya tidak terbatas pada jadwal yang tercantum di bawah, karena jadwal tersebut hanya beberapa contoh dari berbagai kegiatan akademik maupun pribadi yang saya alokasikan waktunya secara rutin.
 
@@ -184,12 +275,14 @@ Berdasarkan pengalaman tersebut, saya melihat bahwa Time Blocking membantu saya 
 
 ## 2. Evaluasi stimulus dan respons
 
-| Episode | Stimulus mahasiswa | Respons dalam simulasi | Hal yang berhasil | Kekurangan dan adaptasi yang diperlukan |
+| Episode | Stimulus mahasiswa | Respons dalam simulasi/refleksi | Hal yang berhasil | Kekurangan dan adaptasi yang diperlukan |
 |---|---|---|---|---|
 | U001–AI001 | Membandingkan pengerjaan H-1 dan H-3. | Budi mengakui manfaat, tetapi bertanya cara memulai. | Alasan perubahan disampaikan melalui manfaat yang relevan. | Saya perlu memberikan contoh pembagian tugas yang lebih spesifik. |
 | U002–AI002 | Menjelaskan milestone dan validasi harian. | Budi memahami urutan dan menyatakan bersedia mencoba. | Penjelasan menjadi lebih operasional. | Belum ada pembagian tugas dengan tanggal, durasi, dan ukuran hasil yang benar-benar diuji dalam simulasi. |
 | U003–AI003 | Menjelaskan prioritas dan blok waktu tanpa HP. | Budi memberikan respons positif. | Saya dapat menghubungkan pengelolaan prioritas dengan pengendalian distraksi. | Respons positif Budi merupakan hasil simulasi, bukan bukti keberhasilan metode dalam kehidupan nyata. |
 | U004 | Menegaskan larangan membuka HP dan target minimum viable output. | Tidak terdapat respons lanjutan yang menguji kegagalan strategi. | Saya sudah menyebutkan batasan dan indikator penyelesaian minimum. | Belum mengevaluasi secara khusus satu kejadian retest formal ketika saya gagal menjaga fokus, kemudian mencoba strategi baru dan mengevaluasi hasilnya. |
+| P001–P004 | Menulis pesan kepada diri sendiri, menjelaskan respons emosional, dan mengidentifikasi hambatan. | Saya menyampaikan penyesalan, motivasi, dan penyebab berupa perasaan bahwa deadline masih lama. | Akar kebiasaan menunda mulai diidentifikasi secara lebih spesifik. | Refleksi dilakukan sebagai sesi pelengkap, bukan sebagai bukti tahapan pada UTS asli. |
+| P005–P008 | Menentukan prinsip, strategi perubahan, dan pola pikir yang ingin dipertahankan. | Saya menyebut pentingnya waktu, target harian, evaluasi, dan konsistensi. | Pesan motivasi mulai diterjemahkan menjadi tindakan yang lebih konkret. | Strategi tersebut masih perlu dibuktikan melalui pencatatan pelaksanaan dan evaluasi aktual. |
 
 Di luar percakapan simulasi, pengalaman penerapan Time Blocking selama kurang lebih lima bulan memberikan konteks tambahan mengenai bagaimana strategi pengelolaan waktu dijalankan dalam kehidupan sehari-hari. Saya menyusun jadwal mingguan, memanfaatkan slot kosong ketika terdapat kegiatan tambahan, dan memulai pengerjaan tugas lebih awal. Namun, pengalaman tersebut tetap merupakan refleksi diri dan tidak menggantikan kebutuhan dokumentasi retest formal yang diminta dalam rangkaian U004.
 
@@ -200,8 +293,12 @@ Di luar percakapan simulasi, pengalaman penerapan Time Blocking selama kurang le
 | U001 | Menjelaskan manfaat pengerjaan bertahap. | Budi dalam simulasi mengakui manfaatnya. | Pesan berbasis manfaat membantu membuka pembicaraan. | Tidak membuktikan perubahan sikap orang nyata. |
 | U002 | Memberikan prosedur milestone harian. | Budi dalam simulasi memahami urutan langkah. | Penjelasan konkret membuat usulan lebih mudah dipahami. | Belum ada pengamatan penerapan. |
 | U003 | Menjelaskan Time Blocking dan pembatasan HP. | Budi dalam simulasi mengapresiasi sistem. | Saya berusaha menyampaikan metode tanpa memaksakan. | Belum ada bukti bahwa pendekatan tersebut efektif dalam hubungan nyata. |
+| P001–P004 | Menyampaikan pesan kepada diri sendiri dan mengidentifikasi hambatan. | Saya melaporkan penyesalan dan motivasi untuk tidak mengulangi kesalahan. | Pesan personal membantu saya menghubungkan pengalaman masa lalu dengan perubahan yang ingin dilakukan. | Respons emosional merupakan laporan diri dalam sesi pelengkap. |
+| P005–P008 | Merumuskan strategi dan prinsip konsistensi. | Saya menyebut target harian, evaluasi, dan konsistensi. | Refleksi mulai diarahkan pada tindakan yang dapat dilakukan. | Belum menjadi bukti pelaksanaan strategi baru. |
 
 ## 4. Uji ulang dan pembelajaran
+
+### Evaluasi U004
 
 U004 merupakan respons terhadap permintaan uji ulang diri, tetapi isinya masih berupa komitmen dan indikator keberhasilan. U004 belum menunjukkan satu kejadian aktual ketika saya gagal menjaga fokus, kemudian mencoba strategi baru dan mengevaluasi hasilnya.
 
@@ -217,15 +314,25 @@ Hal tersebut perlu dibedakan dari penerapan Time Blocking yang sudah saya lakuka
 | Revisi strategi | Membuat target lebih kecil, menentukan waktu istirahat, mengaktifkan mode fokus, dan memanfaatkan slot kosong untuk menyesuaikan jadwal. |
 | Bukti yang diperlukan | Catatan target harian, realisasi waktu pengerjaan, tugas yang selesai, dan evaluasi ketika target tidak tercapai. |
 
-### Rencana uji ulang yang lebih terukur
+### Hasil refleksi tambahan mengenai hambatan diri
+
+Dalam sesi pelengkap pada 18 Desember 2026, saya mengidentifikasi bahwa salah satu penyebab kebiasaan menunda adalah perasaan bahwa waktu yang tersedia masih banyak. Pola pikir tersebut membuat saya merasa belum perlu memulai tugas, meskipun sebenarnya pekerjaan dapat dicicil lebih awal.
+
+Ketika membaca pesan kepada diri sendiri, saya merasakan penyesalan terhadap kebiasaan lama sekaligus motivasi untuk tidak mengulangi kesalahan yang sama. Saya kemudian memperbaiki pesan tersebut dengan menekankan pentingnya konsistensi, segera mengerjakan tugas setelah diberikan, dan mengelola waktu dengan baik.
+
+Saya juga merumuskan prinsip bahwa setiap waktu itu berharga. Bagi saya, prinsip tersebut menjadi pengingat bahwa waktu yang tersedia perlu dimanfaatkan secara bertanggung jawab dan tidak sebaiknya dihabiskan dengan menunda pekerjaan.
+
+### Strategi uji ulang yang lebih terukur
 
 Untuk mengubah komitmen menjadi tindakan yang dapat dievaluasi, saya akan menggunakan mekanisme berikut:
 
-1. Sebelum memulai, menentukan satu tugas utama dan membaginya menjadi tiga sub-tugas yang dapat diselesaikan.
-2. Menentukan blok waktu pengerjaan dan menempatkan HP di luar jangkauan.
-3. Mencatat apakah target setiap blok waktu tercapai.
-4. Jika target gagal, mencatat penyebabnya, seperti distraksi, kelelahan, atau estimasi durasi yang keliru.
-5. Menentukan penyesuaian untuk blok waktu berikutnya dan memeriksa apakah strategi tersebut berhasil.
+1. Ketika mendapatkan tugas, saya berusaha mulai mengerjakannya sesegera mungkin dan menargetkan penyelesaian awal sekitar tiga hari apabila beban tugas memungkinkan.
+2. Sebelum memulai, menentukan satu tugas utama dan membaginya menjadi beberapa sub-tugas yang dapat diselesaikan.
+3. Menentukan target harian dan blok waktu pengerjaan.
+4. Menempatkan HP di luar jangkauan atau mengaktifkan mode fokus selama sesi pengerjaan.
+5. Mencatat apakah target setiap blok waktu tercapai.
+6. Jika target gagal, mencatat penyebabnya, seperti distraksi, kelelahan, atau estimasi durasi yang keliru.
+7. Menentukan penyesuaian untuk blok waktu berikutnya dan memeriksa apakah strategi tersebut berhasil.
 
 Rencana ini merupakan tindak lanjut yang diusulkan, bukan klaim bahwa seluruh langkah sudah dilaksanakan. Pengalaman menyusun jadwal mingguan dan menyediakan slot kosong selama penerapan Time Blocking dapat menjadi dasar awal untuk mengembangkan strategi adaptasi yang lebih terukur.
 
@@ -234,15 +341,17 @@ Rencana ini merupakan tindak lanjut yang diusulkan, bukan klaim bahwa seluruh la
 | Dimensi | Hasil evaluasi | Evidence dan alasan |
 |---|---|---|
 | Tujuan dan konteks | Kuat | Tujuan mengurangi prokrastinasi dan mengatur waktu dijelaskan secara jelas serta didukung pengalaman pribadi, termasuk pengalaman lupa mengumpulkan tugas matematika. |
-| Persepsi dan validasi profil/status | Cukup | Hambatan awal dikenali dan perubahan kebiasaan dapat dijelaskan melalui pengalaman selama lima bulan. Namun, analisis respons batin dan pengukuran perubahan belum terdokumentasi secara formal. |
+| Persepsi dan validasi profil/status | Cukup | Hambatan awal dikenali dan perubahan kebiasaan dapat dijelaskan melalui pengalaman selama lima bulan. Sesi pelengkap juga mengidentifikasi pola pikir bahwa deadline masih lama. Namun, pengukuran perubahan belum terdokumentasi secara formal. |
 | Pemilihan dan urutan repertoar | Kuat | Urutan manfaat, prosedur, dan teknik konsistensi terlihat pada U001–U003. |
 | Eksekusi jelas, peduli, dan konsisten | Kuat | Pesan disampaikan dengan jelas dan tidak memaksa. Selain itu, penerapan Time Blocking selama kurang lebih lima bulan, penyusunan jadwal mingguan, dan pemanfaatan slot kosong memberikan bukti pengalaman nyata berdasarkan laporan diri. |
-| Evaluasi dan adaptasi | Cukup | Saya telah menyediakan ruang fleksibilitas dan mengakomodasi kegiatan tambahan melalui slot kosong. Namun, dokumentasi evaluasi ketika target gagal dan retest formal masih perlu diperkuat. |
-| Refleksi dan lesson learned | Kuat | Refleksi dihubungkan dengan perubahan kebiasaan, pengalaman lupa mengumpulkan tugas, penerapan Time Blocking selama lima bulan, dan contoh Tubes OOP. Dokumentasi sistematis mengenai hambatan dan perbaikan strategi tetap perlu dikembangkan. |
+| Evaluasi dan adaptasi | Cukup | Saya telah menyediakan ruang fleksibilitas dan mengakomodasi kegiatan tambahan melalui slot kosong. Sesi pelengkap juga menghasilkan strategi target harian dan evaluasi. Namun, dokumentasi evaluasi ketika target gagal dan retest formal masih perlu diperkuat. |
+| Refleksi dan lesson learned | Kuat | Refleksi dihubungkan dengan perubahan kebiasaan, pengalaman lupa mengumpulkan tugas, penerapan Time Blocking selama lima bulan, contoh Tubes OOP, dan dialog refleksi tambahan. Dokumentasi sistematis mengenai hambatan dan perbaikan strategi tetap perlu dikembangkan. |
 
 **Hasil evaluasi UTS-1: 62,50/100 — Dapat dinilai.**
 
-Nilai tersebut merupakan hasil evaluasi yang tersedia. Revisi laporan ini tidak mengubah nilai resmi secara otomatis.
+Nilai tersebut merupakan hasil evaluasi yang tersedia. Revisi laporan dan sesi refleksi pelengkap ini tidak mengubah nilai resmi secara otomatis.
+
+**Catatan tambahan:** Sesi pelengkap pada 18 Desember 2026 memperjelas identifikasi hambatan, respons emosional, revisi pesan kepada diri sendiri, dan strategi perubahan. Temuan tersebut menjadi bahan refleksi tambahan, bukan bukti yang tersedia pada saat pelaksanaan UTS tanggal 14 Oktober 2026. Nilai evaluasi yang tercantum tetap mengacu pada hasil evaluasi sebelumnya.
 
 ## 6. Refleksi dan lesson learned mahasiswa
 
@@ -266,6 +375,16 @@ Saya juga perlu memperhatikan respons batin ketika target tidak tercapai. Rasa f
 
 Pengalaman menyusun jadwal mingguan juga mengajarkan saya bahwa perencanaan harus mempertimbangkan kondisi nyata. Saya tidak perlu mengisi seluruh waktu dengan pekerjaan. Waktu kosong dan istirahat tetap memiliki fungsi karena dapat digunakan untuk mengakomodasi kegiatan yang tidak direncanakan sebelumnya. Dengan demikian, saya dapat menjaga komitmen terhadap kegiatan utama tanpa mengabaikan kebutuhan untuk beristirahat.
 
+### Refleksi pesan kepada diri sendiri
+
+Dalam sesi refleksi tambahan, saya menulis pesan kepada diri sendiri agar mulai konsisten, mengerjakan tugas tepat waktu, dan berusaha mendapatkan hasil yang maksimal. Ketika membaca pesan tersebut, saya merasakan penyesalan terhadap kebiasaan menunda pada masa lalu sekaligus motivasi agar tidak mengulangi kesalahan yang sama.
+
+Saya kemudian mengidentifikasi bahwa salah satu penyebab saya dahulu menunda adalah perasaan bahwa waktu yang tersedia masih banyak. Karena itu, saya memperbaiki pesan kepada diri sendiri dengan menekankan agar setiap tugas segera dikerjakan, waktu dikelola dengan baik, dan pekerjaan tidak dilakukan terlalu dekat dengan deadline.
+
+Saya menyadari bahwa pesan motivasi saja tidak cukup. Pesan tersebut perlu diwujudkan melalui tindakan, seperti memulai tugas lebih awal, membuat target harian, dan melakukan evaluasi. Prinsip yang ingin saya pertahankan adalah bahwa setiap waktu itu berharga.
+
+Dari refleksi tersebut, saya ingin mempertahankan konsistensi sebagai bagian penting dalam pengelolaan diri. Konsistensi bukan hanya memulai pekerjaan ketika sedang termotivasi, tetapi juga menjaga kebiasaan baik ketika terdapat kesibukan atau hambatan.
+
 ### Stimulus yang efektif dan tidak efektif
 
 Stimulus yang cukup efektif dalam simulasi adalah menjelaskan manfaat yang dekat dengan kebutuhan target, kemudian memberikan prosedur yang konkret. Sebaliknya, hanya menyampaikan bahwa seseorang harus lebih disiplin belum tentu membantu karena tidak menjelaskan cara melakukannya.
@@ -274,7 +393,7 @@ Hal tersebut juga saya rasakan dalam pengelolaan waktu pribadi. Memiliki tujuan 
 
 ### Pertumbuhan ASK diri
 
-- **Awareness:** Saya semakin memahami bahwa prokrastinasi bukan hanya masalah waktu, tetapi juga berkaitan dengan distraksi, estimasi pekerjaan, dan respons terhadap kesulitan. Saya juga semakin menyadari pentingnya fleksibilitas ketika terdapat kegiatan tambahan.
+- **Awareness:** Saya semakin memahami bahwa prokrastinasi bukan hanya masalah waktu, tetapi juga berkaitan dengan distraksi, estimasi pekerjaan, dan respons terhadap kesulitan. Saya juga menyadari bahwa perasaan masih memiliki banyak waktu dapat menjadi pemicu kebiasaan menunda.
 - **Knowledge:** Saya dapat menjelaskan penggunaan Eisenhower Matrix, Time Blocking, dan milestone harian. Saya memahami bahwa penentuan prioritas dan alokasi waktu perlu dilakukan secara bersamaan agar pengerjaan lebih terarah.
 - **Skill:** Saya telah menerapkan Time Blocking dalam rutinitas selama kurang lebih lima bulan, menyusun jadwal mingguan menggunakan Excel, memanfaatkan slot kosong untuk kegiatan tambahan, dan memulai tugas lebih awal. Contoh Tubes OOP yang selesai pada H-2 menunjukkan salah satu penerapan nyata. Namun, saya masih perlu memperkuat dokumentasi evaluasi dan kemampuan menyesuaikan strategi berdasarkan hasil yang terukur.
 
@@ -298,6 +417,8 @@ Hal lain yang saya pelajari adalah pentingnya menghargai waktu istirahat. Perenc
 | Menyediakan slot kosong dan waktu istirahat | Jevon | Saat menyusun jadwal mingguan | Kalender atau catatan Excel | Tersedia waktu fleksibel untuk kegiatan tambahan dan istirahat | Berjalan |
 | Mengevaluasi target yang tidak tercapai | Jevon | Setelah sesi fokus | Jurnal evaluasi singkat | Penyebab kegagalan dan strategi perbaikan tercatat | Perlu diperkuat |
 | Memeriksa konsistensi penerapan | Jevon | Setiap akhir minggu | Rekap tugas dan waktu pengerjaan | Perbandingan target dengan realisasi tersedia | Perlu diperkuat |
+| Membuat target harian untuk tugas baru | Jevon | Setiap menerima tugas | Daftar tugas dan jadwal mingguan | Terdapat pembagian pekerjaan dan target penyelesaian harian | Akan diterapkan |
+| Melakukan evaluasi terhadap pesan dan strategi diri | Jevon | Setiap akhir minggu | Catatan refleksi | Terdapat catatan mengenai hambatan, respons, dan perbaikan | Akan diperkuat |
 
 ## 8. Batas bukti dan kesimpulan
 
@@ -309,10 +430,16 @@ Di sisi lain, saya memiliki pengalaman penerapan Time Blocking sejak semester 3 
 
 Saya juga merasakan perubahan dalam kebiasaan mengerjakan tugas: dari biasanya mulai pada H-1 menjadi lebih terbiasa memulai sekitar H-4. Salah satu contohnya adalah Tubes OOP yang berhasil diselesaikan pada H-2 sehingga masih tersedia waktu untuk memeriksa dan memperbaiki pekerjaan.
 
-Pengalaman tersebut merupakan bukti refleksi diri mengenai penerapan kebiasaan pengelolaan waktu, tetapi belum didukung dokumentasi harian yang terlampir. Oleh karena itu, klaim mengenai konsistensi dan perubahan kebiasaan tetap disampaikan sebagai laporan pengalaman pribadi, bukan sebagai hasil pengukuran formal.
+Sebagai pelengkap, pada 18 Desember 2026 saya melakukan dialog refleksi diri untuk menggali lebih dalam penyebab kebiasaan menunda. Saya mengidentifikasi pola pikir bahwa tenggat masih jauh sebagai salah satu penyebab utama. Saya juga merasakan penyesalan terhadap kebiasaan tersebut sekaligus motivasi untuk tidak mengulanginya.
+
+Melalui refleksi tersebut, saya merumuskan pesan kepada diri sendiri untuk segera mengerjakan tugas, mengelola waktu, membuat target harian, dan melakukan evaluasi. Saya ingin mempertahankan konsistensi sebagai prinsip utama dalam pengelolaan waktu.
+
+Dialog pelengkap ini memperkaya refleksi laporan, tetapi tidak menggantikan transkrip asli atau membuktikan bahwa seluruh tahapan penugasan telah dilakukan pada tanggal pelaksanaan awal.
+
+Pengalaman penerapan Time Blocking merupakan bukti refleksi diri mengenai penerapan kebiasaan pengelolaan waktu, tetapi belum didukung dokumentasi harian yang terlampir. Oleh karena itu, klaim mengenai konsistensi dan perubahan kebiasaan tetap disampaikan sebagai laporan pengalaman pribadi, bukan sebagai hasil pengukuran formal.
 
 Kesimpulannya, saya telah memiliki pemahaman dan pengalaman penerapan pengelolaan waktu yang lebih terstruktur. Time Blocking membantu saya membangun rutinitas, memulai tugas lebih awal, dan menyediakan waktu untuk memperbaiki hasil pekerjaan. Saya juga belajar bahwa jadwal perlu memiliki ruang kosong dan waktu istirahat agar dapat disesuaikan ketika terdapat kegiatan tambahan.
 
 Keberhasilan memimpin diri tidak cukup dibuktikan dengan mengetahui metode atau menetapkan aturan. Saya perlu menunjukkan penerapan yang konsisten, mengamati hambatan, dan memperbaiki pendekatan berdasarkan hasil nyata. Bagi saya, disiplin bukan berarti memenuhi seluruh waktu dengan pekerjaan, melainkan mampu menghargai waktu, menjaga tanggung jawab, dan tetap fleksibel dalam menghadapi perubahan.
 
-**Konfirmasi:** Identitas, transkrip, dan ringkasan laporan mengacu pada data yang telah dikonfirmasi mahasiswa pada giliran U005.
+**Konfirmasi dan batas persetujuan:** U005 mencatat konfirmasi terhadap ringkasan laporan yang tersedia pada rangkaian percakapan awal. Sesi pelengkap tanggal 18 Desember 2026 merupakan tambahan refleksi yang dilakukan setelahnya dan tidak termasuk dalam konfirmasi awal tersebut.
