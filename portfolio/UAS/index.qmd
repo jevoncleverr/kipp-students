@@ -1,6 +1,6 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Selesai"
 ---
 
 
