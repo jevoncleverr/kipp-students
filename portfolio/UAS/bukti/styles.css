@@ -1,0 +1,80 @@
+/* Ukuran dasar slide */
+.reveal {
+  font-size: 19px !important;
+}
+
+/* Judul halaman pembuka */
+.reveal .title {
+  font-size: 1.5em !important;
+}
+
+/* Judul slide */
+.reveal h1 {
+  font-size: 1.2em !important;
+}
+
+.reveal h2 {
+  font-size: 0.95em !important;
+  margin-bottom: 0.35em !important;
+}
+
+.reveal h3 {
+  font-size: 0.8em !important;
+}
+
+/* Paragraf dan bullet */
+.reveal p,
+.reveal li {
+  font-size: 0.78em !important;
+  line-height: 1.2 !important;
+}
+
+/* Tabel */
+.reveal table {
+  font-size: 0.58em !important;
+  width: 100%;
+}
+
+.reveal th,
+.reveal td {
+  padding: 5px 8px !important;
+  line-height: 1.15 !important;
+}
+
+/* Diagram Mermaid */
+.reveal .mermaid {
+  font-size: 13px !important;
+}
+
+/* Kurangi jarak antar elemen */
+.reveal section {
+  padding-top: 10px !important;
+}
+
+.reveal li {
+  margin-bottom: 4px !important;
+}
+
+/* Khusus slide 1, 4, dan 7 */
+/* Slide pertama setelah title slide = section ke-2 */
+
+.reveal .slides > section:nth-of-type(2),
+.reveal .slides > section:nth-of-type(5),
+.reveal .slides > section:nth-of-type(8) {
+  font-size: 17px !important;
+}
+
+.reveal .slides > section:nth-of-type(2) h2,
+.reveal .slides > section:nth-of-type(5) h2,
+.reveal .slides > section:nth-of-type(8) h2 {
+  font-size: 1.5em !important;
+}
+
+.reveal .slides > section:nth-of-type(2) p,
+.reveal .slides > section:nth-of-type(2) li,
+.reveal .slides > section:nth-of-type(5) p,
+.reveal .slides > section:nth-of-type(5) li,
+.reveal .slides > section:nth-of-type(8) p,
+.reveal .slides > section:nth-of-type(8) li {
+  font-size: 0.85em !important;
+}
