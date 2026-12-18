@@ -1,28 +1,50 @@
+---
+title: "MENINGKATKAN KESADARAN DAN KEPEDULIAN MAHASISWA TERHADAP PERMASALAHAN AKADEMIK MELALUI PENDEKATAN TAIDA"
+author: "Jevon Cleverivello Aritonang"
+lang: id
+---
+
 # MENINGKATKAN KESADARAN DAN KEPEDULIAN MAHASISWA TERHADAP PERMASALAHAN AKADEMIK MELALUI PENDEKATAN TAIDA
 
 ## 1. Pendahuluan
 
 Kehidupan akademik di perguruan tinggi merupakan salah satu fase penting dalam pengembangan kemampuan intelektual, keterampilan, dan karakter mahasiswa. Sebagai mahasiswa Informatika di Institut Teknologi Bandung (ITB), mahasiswa dihadapkan pada berbagai tantangan akademik, mulai dari memahami konsep matematika dan komputasi yang kompleks, menyelesaikan tugas pemrograman, menghadapi ujian, hingga mengelola waktu di tengah berbagai aktivitas perkuliahan dan organisasi.
 
-Salah satu permasalahan yang kerap dihadapi mahasiswa adalah kurang optimalnya pengelolaan beban akademik. Banyaknya tugas dengan tenggat waktu berdekatan, materi perkuliahan yang membutuhkan pemahaman mendalam, serta tuntutan untuk mempertahankan performa akademik dapat menimbulkan tekanan tersendiri. Apabila tidak dikelola dengan baik, kondisi tersebut dapat mendorong kebiasaan menunda pekerjaan, menurunkan motivasi belajar, dan mengurangi kualitas proses pembelajaran.
+Salah satu permasalahan yang kerap dihadapi mahasiswa adalah kurang optimalnya pengelolaan beban akademik. Banyaknya tugas dengan tenggat waktu berdekatan, materi perkuliahan yang membutuhkan pemahaman mendalam, serta tuntutan untuk mempertahankan performa akademik dapat menimbulkan tekanan tersendiri. Permasalahan tersebut semakin terasa ketika mahasiswa juga memiliki tanggung jawab di luar perkuliahan, seperti mengikuti organisasi, kepanitiaan, unit kegiatan mahasiswa, pekerjaan, maupun kompetisi. Apabila berbagai tanggung jawab tersebut tidak dikelola dengan baik, mahasiswa dapat mengalami kesulitan menentukan prioritas, menunda pekerjaan, dan kehilangan waktu belajar, terutama ketika ujian semakin dekat.
 
-Permasalahan akademik tidak selalu disebabkan oleh kurangnya kemampuan mahasiswa. Faktor seperti strategi belajar yang kurang sesuai, lemahnya pengaturan waktu, rendahnya konsistensi, serta kurangnya evaluasi terhadap proses belajar juga dapat memengaruhi hasil yang dicapai. Dunlosky et al. (2013) menunjukkan bahwa strategi seperti latihan mengingat kembali informasi (*practice testing*) dan pembelajaran dengan pengulangan berjarak (*distributed practice*) memiliki manfaat yang kuat dalam mendukung proses belajar.
+Permasalahan ini juga berkaitan dengan pengalaman pribadi penulis. Dalam menjalani perkuliahan, penulis perlu membagi waktu antara kegiatan akademik, tanggung jawab di ITBJazz, kegiatan himpunan, magang di Telkomsel, serta kompetisi. Pada awalnya, pembagian waktu tersebut tidak selalu berjalan dengan baik. Beberapa tugas terkadang tertunda karena penulis kesulitan menentukan prioritas antara berbagai aktivitas yang sama-sama membutuhkan perhatian. Akibatnya, waktu untuk belajar dan mempersiapkan ujian juga dapat berkurang.
 
-Oleh karena itu, diperlukan upaya yang tidak hanya memberikan informasi mengenai metode belajar, tetapi juga membangun kesadaran dan mendorong perubahan perilaku mahasiswa. Paper ini menggunakan pendekatan TAIDA (Target, Attention, Interest, Desire, Action) sebagai kerangka komunikasi untuk meningkatkan kesadaran mahasiswa Informatika ITB terhadap pentingnya pengelolaan permasalahan akademik.
+Untuk mengatasi kondisi tersebut, penulis mulai menerapkan manajemen waktu melalui metode Time Blocking dan penyusunan jadwal mingguan menggunakan Excel. Setiap Minggu malam, penulis menyusun rencana kegiatan untuk satu minggu berikutnya berdasarkan tanggung jawab yang harus diselesaikan. Jadwal tersebut kemudian diterapkan dalam aktivitas sehari-hari dan disesuaikan apabila terdapat perubahan atau kegiatan yang tidak terlaksana sesuai rencana.
 
-Strategi ini dirancang untuk mengarahkan mahasiswa melalui lima tahapan, mulai dari menentukan audiens, menarik perhatian terhadap permasalahan, mengenalkan solusi yang relevan, menumbuhkan motivasi untuk berubah, hingga mendorong penerapan kebiasaan belajar yang lebih terstruktur. Dengan demikian, keberhasilan strategi tidak hanya dilihat dari seberapa banyak mahasiswa mengetahui metode belajar, tetapi juga dari sejauh mana mereka terdorong untuk menerapkannya.
+Penerapan kebiasaan tersebut tidak selalu berjalan sempurna. Pada awalnya, masih terdapat jadwal yang terlewat dan kesulitan dalam mempertahankan konsistensi. Namun, melalui penerapan secara bertahap, evaluasi mingguan, dan penjadwalan ulang (*rescheduling*), penulis mulai merasakan perubahan. Tugas dapat mulai dikerjakan lebih awal, persiapan ujian menjadi lebih terencana, dan beban pikiran akibat pekerjaan yang menumpuk berkurang. Salah satu contohnya adalah pengerjaan Tugas Besar Object-Oriented Programming (OOP) yang dimulai tujuh hari sebelum tenggat waktu dan diselesaikan dua hari sebelum tenggat, sehingga masih tersedia waktu untuk melakukan pengecekan.
+
+Pengalaman tersebut menunjukkan bahwa permasalahan akademik tidak selalu disebabkan oleh kurangnya kemampuan mahasiswa. Faktor seperti strategi belajar yang kurang sesuai, lemahnya pengaturan waktu, rendahnya konsistensi, serta kurangnya evaluasi terhadap proses belajar juga dapat memengaruhi hasil yang dicapai. Dunlosky et al. (2013) menunjukkan bahwa strategi seperti latihan mengingat kembali informasi (*practice testing*) dan pembelajaran dengan pengulangan berjarak (*distributed practice*) memiliki manfaat yang kuat dalam mendukung proses belajar. Selain itu, Steel (2007) menjelaskan bahwa prokrastinasi berkaitan dengan kegagalan dalam pengaturan diri, sehingga pengelolaan perilaku dan waktu menjadi bagian penting dalam mengurangi kebiasaan menunda pekerjaan.
+
+Oleh karena itu, diperlukan upaya yang tidak hanya memberikan informasi mengenai metode belajar, tetapi juga membangun kesadaran dan mendorong perubahan perilaku mahasiswa. Paper ini menggunakan pendekatan TAIDA (*Target, Attention, Interest, Desire, Action*) sebagai kerangka komunikasi untuk meningkatkan kesadaran mahasiswa Informatika ITB terhadap pentingnya pengelolaan permasalahan akademik, khususnya dalam mengatur waktu dan mengurangi kebiasaan menunda pekerjaan.
+
+Strategi ini dirancang untuk mengarahkan mahasiswa melalui lima tahapan, mulai dari menentukan audiens, menarik perhatian terhadap permasalahan, mengenalkan solusi yang relevan, menumbuhkan motivasi untuk berubah, hingga mendorong penerapan kebiasaan yang lebih terstruktur. Dengan demikian, keberhasilan strategi tidak hanya dilihat dari seberapa banyak mahasiswa mengetahui metode belajar, tetapi juga dari sejauh mana mereka terdorong untuk menerapkannya secara konsisten.
 
 ## 2. Identifikasi dan Analisis Permasalahan
 
 Permasalahan utama yang diangkat dalam paper ini adalah kurang optimalnya pengelolaan beban akademik oleh mahasiswa Informatika ITB. Permasalahan tersebut dapat diidentifikasi melalui lima bentuk perilaku berikut.
 
-1. **Prokrastinasi akademik:** Kebiasaan menunda pengerjaan tugas hingga mendekati tenggat waktu. Akibatnya, mahasiswa memiliki waktu pengerjaan yang lebih terbatas dan berpotensi menyelesaikan tugas tanpa proses pemahaman yang memadai.
+1. **Prokrastinasi akademik:** Kebiasaan menunda pengerjaan tugas hingga mendekati tenggat waktu. Akibatnya, mahasiswa memiliki waktu pengerjaan yang lebih terbatas dan berpotensi menyelesaikan tugas tanpa proses pemahaman dan pengecekan yang memadai.
+
 2. **Kesulitan memahami materi:** Materi seperti algoritma, matematika diskrit, struktur data, dan pemrograman membutuhkan pemahaman konseptual serta latihan berulang. Apabila mahasiswa hanya mengandalkan pembelajaran menjelang ujian, pemahaman yang terbentuk dapat menjadi kurang mendalam.
-3. **Manajemen waktu yang kurang efektif:** Mahasiswa perlu membagi waktu antara perkuliahan, praktikum, tugas, organisasi, dan kehidupan pribadi. Tanpa perencanaan yang jelas, aktivitas tersebut dapat saling bertabrakan.
-4. **Kurangnya konsistensi belajar:** Intensitas belajar sering meningkat ketika ujian mendekat, sementara proses pengulangan dan pemahaman materi belum dilakukan secara rutin.
+
+3. **Manajemen waktu yang kurang efektif:** Mahasiswa perlu membagi waktu antara perkuliahan, praktikum, tugas, organisasi, kepanitiaan, pekerjaan, dan kehidupan pribadi. Tanpa perencanaan yang jelas, aktivitas tersebut dapat saling bertabrakan dan membuat mahasiswa kesulitan menentukan prioritas.
+
+4. **Kurangnya konsistensi belajar:** Intensitas belajar sering meningkat ketika ujian mendekat, sementara proses pengulangan dan pemahaman materi belum dilakukan secara rutin. Jadwal yang sudah dibuat juga belum tentu dapat dijalankan secara konsisten.
+
 5. **Ketergantungan pada pembelajaran instan:** Pemanfaatan teknologi, termasuk kecerdasan buatan (AI), tanpa disertai proses berpikir mandiri dapat membuat mahasiswa memperoleh jawaban tanpa benar-benar memahami konsep dan proses penyelesaiannya.
 
-Kelima permasalahan tersebut saling berkaitan. Sebagai contoh, kesulitan memahami materi dapat menyebabkan mahasiswa menunda pengerjaan tugas. Penundaan kemudian membuat waktu pengerjaan semakin terbatas sehingga mahasiswa lebih mudah mengandalkan jawaban instan. Jika pola tersebut berlangsung berulang, mahasiswa dapat mengalami kesulitan dalam membangun pemahaman yang berkelanjutan.
+Kelima permasalahan tersebut saling berkaitan. Sebagai contoh, kesulitan memahami materi dapat menyebabkan mahasiswa menunda pengerjaan tugas. Penundaan kemudian membuat waktu pengerjaan semakin terbatas sehingga mahasiswa lebih mudah mengandalkan jawaban instan. Di sisi lain, tanggung jawab organisasi atau kegiatan nonakademik yang tidak direncanakan dengan baik dapat mengurangi waktu yang seharusnya digunakan untuk belajar. Jika pola tersebut berlangsung berulang, mahasiswa dapat mengalami kesulitan dalam membangun pemahaman yang berkelanjutan.
+
+Berdasarkan pengalaman pribadi penulis, permasalahan pengelolaan waktu tidak hanya muncul ketika jumlah tugas akademik meningkat, tetapi juga ketika beberapa tanggung jawab berlangsung secara bersamaan. Kegiatan seperti menyusun *Terms of Reference* (TOR) dan mengisi band untuk acara ITBJazz, menyelesaikan tanggung jawab terkait himpunan, menjalani magang di Telkomsel, mengikuti kompetisi, serta memenuhi kewajiban perkuliahan membutuhkan pembagian waktu yang terencana.
+
+Sebelum menerapkan pengelolaan waktu secara lebih terstruktur, penulis cenderung menunggu tenggat waktu sebelum mulai mengerjakan tugas. Kondisi tersebut dapat menyebabkan pekerjaan menumpuk dan mengurangi kesempatan untuk melakukan pengecekan. Penulis juga terkadang kesulitan menentukan aktivitas yang harus diprioritaskan ketika beberapa tanggung jawab membutuhkan perhatian dalam waktu berdekatan.
+
+Pengalaman tersebut menjadi dasar untuk mengangkat pengelolaan waktu sebagai fokus utama strategi yang ditawarkan. Mahasiswa tidak hanya perlu mengetahui daftar tanggung jawab yang harus diselesaikan, tetapi juga perlu menentukan prioritas, mengalokasikan waktu, dan mengevaluasi pelaksanaan jadwal.
 
 Dengan demikian, pendekatan yang digunakan perlu menyasar bukan hanya satu perilaku, melainkan hubungan antara kesadaran, strategi belajar, pengelolaan waktu, dan konsistensi. Fokus utamanya adalah membantu mahasiswa mengenali kebiasaan yang perlu diperbaiki dan memberikan langkah praktis yang dapat diterapkan secara bertahap.
 
@@ -38,60 +60,82 @@ Karakteristik target meliputi:
 
 - Memiliki jadwal perkuliahan dan praktikum yang cukup padat.
 - Menghadapi materi teknis dan konseptual yang kompleks.
-- Memiliki aktivitas organisasi dan nonakademik.
+- Memiliki aktivitas organisasi, kepanitiaan, unit kegiatan mahasiswa, maupun kegiatan nonakademik lainnya.
 - Menggunakan platform digital sebagai salah satu sumber pembelajaran.
-- Membutuhkan strategi belajar yang efektif dan dapat dipertahankan dalam jangka panjang.
+- Membutuhkan strategi pengelolaan waktu yang efektif dan dapat dipertahankan dalam jangka panjang.
+- Berpotensi mengalami kesulitan menentukan prioritas dan mempertahankan konsistensi.
 
-Dari karakteristik tersebut, strategi komunikasi perlu menggunakan bahasa yang dekat dengan kehidupan mahasiswa, media digital yang mudah diakses, serta contoh permasalahan yang benar-benar relevan dengan aktivitas perkuliahan.
+Dari karakteristik tersebut, strategi komunikasi perlu menggunakan bahasa yang dekat dengan kehidupan mahasiswa, media digital yang mudah diakses, serta contoh permasalahan yang relevan dengan aktivitas perkuliahan.
 
-Agar sasaran komunikasi lebih terarah, pesan utama difokuskan pada mahasiswa yang merasa kesulitan membagi waktu, sering menunda tugas, atau belum memiliki metode belajar yang konsisten. Dengan demikian, materi kampanye tidak hanya menyampaikan informasi secara umum, tetapi juga mengajak audiens mengenali permasalahan yang mungkin mereka alami.
+Agar sasaran komunikasi lebih terarah, pesan utama difokuskan pada mahasiswa yang merasa kesulitan membagi waktu, sering menunda tugas, atau belum memiliki metode belajar yang konsisten. Strategi ini juga relevan bagi mahasiswa yang aktif dalam organisasi, kepanitiaan, pekerjaan, dan kompetisi karena mereka perlu mengelola beberapa tanggung jawab secara bersamaan.
+
+Tujuan yang ingin dicapai adalah membantu mahasiswa membangun kebiasaan untuk tidak menunda pekerjaan, mengelola jadwal perkuliahan dengan lebih baik, menerapkan Time Blocking, dan mempertahankan konsistensi secara bertahap.
 
 ### 3.2 Attention — Membangun Kesadaran terhadap Permasalahan
 
 Tahap Attention bertujuan menarik perhatian mahasiswa terhadap permasalahan akademik yang sering dianggap sebagai bagian biasa dari kehidupan perkuliahan.
 
-Strategi yang digunakan adalah mengangkat situasi yang dekat dengan pengalaman sehari-hari mahasiswa. Pesan komunikasi dibuat singkat, relevan, dan mampu mendorong refleksi terhadap kebiasaan belajar.
+Strategi yang digunakan adalah mengangkat situasi yang dekat dengan pengalaman sehari-hari mahasiswa. Pesan komunikasi dibuat singkat, relevan, dan mampu mendorong refleksi terhadap kebiasaan belajar serta pengelolaan waktu.
 
 Contoh pesan kampanye:
 
-**"Tugas belum selesai, praktikum menumpuk, ujian semakin dekat. Apakah kamu benar-benar belajar, atau hanya berusaha bertahan sampai semester berakhir?"**
+**"Tugas belum selesai, praktikum menumpuk, rapat organisasi menunggu, dan ujian semakin dekat. Apakah kamu sudah mengatur waktumu, atau hanya berusaha menyelesaikan semuanya ketika tenggat semakin dekat?"**
 
-Pesan tersebut tidak dimaksudkan untuk menyalahkan mahasiswa, melainkan mengajak mereka menyadari perbedaan antara sekadar menyelesaikan kewajiban akademik dan benar-benar memahami materi yang dipelajari.
+Pesan tersebut tidak dimaksudkan untuk menyalahkan mahasiswa, melainkan mengajak mereka menyadari bahwa banyaknya tanggung jawab tidak harus selalu berakhir dengan pekerjaan yang menumpuk. Pengaturan waktu dapat membantu mahasiswa melihat kegiatan yang harus dilakukan dan menentukan waktu yang sesuai untuk menyelesaikannya.
+
+Pesan lain yang dapat digunakan adalah:
+
+**"Jadwal yang terarah mungkin terasa sulit pada awalnya, tetapi dapat membuat berbagai tanggung jawab lebih mudah dikelola."**
+
+Pesan ini menekankan bahwa perubahan kebiasaan tidak harus langsung sempurna. Mahasiswa dapat memulai dari menyusun jadwal sederhana, menentukan prioritas, dan membangun konsistensi sedikit demi sedikit.
 
 Media penyampaian yang dapat digunakan meliputi:
 
-- **Poster digital:** Menampilkan permasalahan akademik dan pesan reflektif secara singkat.
-- **Konten Instagram:** Menyajikan ilustrasi kebiasaan menunda tugas, kesulitan memahami materi, dan pengelolaan waktu.
-- **Infografis:** Memperlihatkan hubungan antara kebiasaan belajar dan dampaknya terhadap proses pembelajaran.
-- **Diskusi antarmahasiswa:** Mengajak mahasiswa berbagi pengalaman dan mengenali tantangan akademik yang mereka hadapi.
+- **Poster digital:** Menampilkan permasalahan pengelolaan waktu dan pesan reflektif secara singkat.
+- **Konten Instagram:** Menyajikan ilustrasi kebiasaan menunda tugas, kesulitan membagi waktu, dan manfaat perencanaan aktivitas.
+- **Infografis:** Memperlihatkan hubungan antara kebiasaan menunda pekerjaan, jadwal yang tidak teratur, dan dampaknya terhadap proses pembelajaran.
+- **Diskusi antarmahasiswa:** Mengajak mahasiswa berbagi pengalaman dan mengenali tantangan akademik maupun nonakademik yang mereka hadapi.
 
 Agar perhatian yang terbentuk dapat dievaluasi, keberhasilan tahap ini dapat diukur melalui jumlah mahasiswa yang melihat atau berinteraksi dengan konten serta respons terhadap pertanyaan reflektif yang disampaikan.
 
-Dengan demikian, Attention tidak hanya berfokus pada penyebaran informasi, tetapi juga pada kemampuan pesan untuk membuat audiens menyadari bahwa permasalahan tersebut relevan dengan kehidupan mereka.
+Dengan demikian, Attention tidak hanya berfokus pada penyebaran informasi, tetapi juga pada kemampuan pesan untuk membuat audiens menyadari bahwa permasalahan pengelolaan waktu relevan dengan kehidupan mereka.
 
 ### 3.3 Interest — Membangun Ketertarikan terhadap Solusi
 
-Setelah perhatian terbentuk, tahap Interest bertujuan meningkatkan ketertarikan mahasiswa terhadap alternatif solusi yang dapat membantu memperbaiki kebiasaan akademik.
+Setelah perhatian terbentuk, tahap Interest bertujuan meningkatkan ketertarikan mahasiswa terhadap alternatif solusi yang dapat membantu memperbaiki kebiasaan akademik dan pengelolaan waktu.
 
-Mahasiswa perlu memahami bahwa kesulitan belajar tidak selalu harus diatasi dengan menambah durasi belajar. Pemilihan metode yang sesuai, perencanaan waktu, dan evaluasi pemahaman dapat membantu proses belajar menjadi lebih efektif.
+Mahasiswa perlu memahami bahwa kesulitan mengelola aktivitas tidak selalu harus diatasi dengan menambah durasi bekerja atau belajar. Pemilihan metode yang sesuai, penentuan prioritas, perencanaan waktu, dan evaluasi pelaksanaan jadwal dapat membantu aktivitas menjadi lebih terarah.
 
 Beberapa metode yang diperkenalkan adalah sebagai berikut.
 
-**1. Active Recall**
+**1. Eisenhower Matrix**
+
+Eisenhower Matrix merupakan metode untuk mengelompokkan aktivitas berdasarkan tingkat kepentingan dan urgensinya. Metode ini membantu mahasiswa menentukan aktivitas yang perlu segera dikerjakan, dijadwalkan, didelegasikan jika memungkinkan, atau dikurangi.
+
+Empat kategori dalam Eisenhower Matrix adalah:
+
+- **Penting dan mendesak:** Tugas yang memiliki tenggat dekat dan perlu segera diselesaikan.
+- **Penting tetapi tidak mendesak:** Kegiatan yang perlu dijadwalkan, seperti belajar untuk ujian, mengerjakan tugas lebih awal, dan mempersiapkan kompetisi.
+- **Tidak penting tetapi mendesak:** Aktivitas yang membutuhkan respons segera tetapi tidak terlalu berkontribusi terhadap tujuan utama.
+- **Tidak penting dan tidak mendesak:** Aktivitas yang dapat dikurangi agar tidak menghabiskan waktu secara berlebihan.
+
+Dengan metode ini, mahasiswa dapat melihat aktivitas berdasarkan prioritas, bukan hanya berdasarkan kegiatan yang paling mudah atau paling menarik untuk dilakukan.
+
+**2. Time Blocking**
+
+Time Blocking dilakukan dengan mengalokasikan waktu tertentu untuk kegiatan yang berbeda. Mahasiswa dapat menentukan waktu khusus untuk mengikuti perkuliahan, mengerjakan tugas, memahami materi, mengikuti organisasi, dan beristirahat.
+
+Penyusunan jadwal sebaiknya mempertimbangkan tanggung jawab yang sudah pasti terlebih dahulu. Setelah itu, mahasiswa dapat mengalokasikan waktu untuk aktivitas lainnya berdasarkan prioritas. Jadwal juga perlu dibuat secara realistis dan menyediakan ruang untuk perubahan.
+
+Sebagai contoh, mahasiswa yang memiliki kegiatan magang setiap hari Senin dapat mengalokasikan hari tersebut dengan mempertimbangkan tanggung jawab magang, kemudian menyesuaikan jadwal akademik dan organisasi pada hari lainnya.
+
+**3. Active Recall**
 
 Active Recall merupakan metode menguji pemahaman dengan mencoba mengingat kembali materi tanpa melihat catatan. Contohnya, setelah mempelajari suatu konsep algoritma, mahasiswa mencoba menjelaskan kembali cara kerja algoritma tersebut atau mengerjakan soal tanpa langsung melihat contoh penyelesaian.
 
-**2. Spaced Repetition**
+**4. Spaced Repetition**
 
 Spaced Repetition merupakan metode mengulang materi dalam interval waktu tertentu. Sebagai contoh, materi yang dipelajari hari ini dapat ditinjau kembali pada hari berikutnya, beberapa hari kemudian, dan satu minggu setelahnya. Strategi ini membantu mahasiswa menghindari kebiasaan mempelajari seluruh materi hanya menjelang ujian.
-
-**3. Time Blocking**
-
-Time Blocking dilakukan dengan mengalokasikan waktu tertentu untuk kegiatan yang berbeda. Mahasiswa dapat menentukan waktu khusus untuk mengerjakan tugas, memahami materi, mengikuti organisasi, dan beristirahat. Jadwal tersebut perlu disusun secara realistis agar dapat dipertahankan.
-
-**4. Peer Learning**
-
-Peer Learning merupakan kegiatan belajar bersama melalui diskusi, pertukaran pemahaman, dan penyelesaian masalah. Mahasiswa dapat menjelaskan materi kepada teman atau membandingkan pendekatan penyelesaian soal untuk menemukan bagian yang belum dipahami.
 
 **5. Pemanfaatan AI secara Bijak**
 
@@ -99,53 +143,67 @@ AI dapat digunakan sebagai pendamping belajar untuk menjelaskan konsep, menghasi
 
 Dunlosky et al. (2013) mendukung penggunaan latihan mengingat kembali dan pengulangan berjarak sebagai strategi belajar yang efektif. Sementara itu, konsep pembelajaran mandiri dari Zimmerman (2002) menekankan pentingnya perencanaan, pemantauan, dan evaluasi dalam proses belajar.
 
-Untuk membangun ketertarikan, setiap metode dapat diperkenalkan melalui contoh penerapan yang sederhana. Misalnya, mahasiswa tidak hanya diberi tahu tentang Active Recall, tetapi juga diajak mencoba menjawab tiga pertanyaan dari materi perkuliahan tanpa membuka catatan.
+Untuk membangun ketertarikan, setiap metode dapat diperkenalkan melalui contoh penerapan yang sederhana. Misalnya, mahasiswa tidak hanya diberi tahu tentang Time Blocking, tetapi juga diperlihatkan cara menyusun jadwal harian berdasarkan perkuliahan, tugas, dan kegiatan organisasi.
 
-Dengan pendekatan tersebut, mahasiswa dapat melihat bahwa solusi yang ditawarkan bersifat praktis dan dapat langsung diterapkan dalam kegiatan akademik.
+Dengan pendekatan tersebut, mahasiswa dapat melihat bahwa solusi yang ditawarkan bersifat praktis dan dapat langsung diterapkan dalam kegiatan akademik maupun nonakademik.
 
 ### 3.4 Desire — Menumbuhkan Keinginan untuk Berubah
 
 Tahap Desire bertujuan mengubah ketertarikan mahasiswa menjadi keinginan untuk memperbaiki kebiasaan akademik. Pada tahap ini, mahasiswa perlu memahami hubungan antara tindakan yang dilakukan dan manfaat konkret yang dapat diperoleh.
 
-Perubahan yang ditawarkan bukan sekadar meningkatkan produktivitas atau mengejar nilai yang lebih tinggi. Tujuannya adalah membangun proses belajar yang membuat mahasiswa lebih memahami materi, mampu mengelola tanggung jawab, dan memiliki kendali terhadap kegiatan akademiknya.
+Perubahan yang ditawarkan bukan sekadar meningkatkan produktivitas atau mengejar nilai yang lebih tinggi. Tujuannya adalah membangun kebiasaan yang membuat mahasiswa lebih mampu memahami materi, mengelola tanggung jawab, dan memiliki kendali terhadap kegiatan akademiknya.
 
 Manfaat perubahan dapat dijelaskan melalui beberapa situasi berikut.
 
 1. **Mengurangi pekerjaan yang menumpuk:** Dengan membagi tugas menjadi bagian-bagian kecil dan menentukan waktu pengerjaan, mahasiswa memiliki kesempatan untuk menyelesaikan pekerjaan secara bertahap sebelum tenggat waktu.
+
 2. **Meningkatkan pemahaman materi:** Dengan melakukan Active Recall dan Spaced Repetition, mahasiswa tidak hanya membaca ulang catatan, tetapi juga menguji kemampuan mengingat dan memahami konsep.
+
 3. **Meningkatkan kesiapan menghadapi ujian dan praktikum:** Pengulangan materi secara terjadwal memberikan kesempatan untuk mengenali bagian yang belum dikuasai sebelum evaluasi akademik berlangsung.
-4. **Menjaga keseimbangan aktivitas:** Dengan Time Blocking, mahasiswa dapat mengalokasikan waktu untuk kegiatan akademik, organisasi, dan istirahat secara lebih terencana.
-5. **Membangun kemandirian belajar:** Dengan menggunakan AI sebagai pendamping dan melakukan evaluasi mandiri, mahasiswa dapat mengembangkan kemampuan menyelesaikan persoalan tanpa hanya bergantung pada jawaban instan.
 
-Sebagai ilustrasi, mahasiswa yang biasanya mulai mengerjakan tugas pemrograman satu hari sebelum tenggat waktu dapat mencoba membagi pekerjaan menjadi tiga tahap: memahami persoalan, menyusun solusi, dan menguji program. Setiap tahap diberikan waktu pengerjaan tersendiri. Dengan cara tersebut, mahasiswa memiliki kesempatan untuk menemukan kesalahan lebih awal dan memperbaiki pemahamannya sebelum tugas dikumpulkan.
+4. **Menjaga keseimbangan aktivitas:** Dengan Time Blocking, mahasiswa dapat mengalokasikan waktu untuk kegiatan akademik, organisasi, pekerjaan, dan istirahat secara lebih terencana.
 
-Perubahan ini juga perlu dilihat secara realistis. Tidak semua permasalahan akademik dapat diselesaikan hanya melalui pengaturan waktu atau metode belajar. Mahasiswa tetap dapat membutuhkan bantuan dosen, asisten, teman, maupun layanan pendampingan akademik ketika menghadapi kesulitan yang lebih mendasar.
+5. **Mengurangi beban pikiran:** Jadwal yang jelas membantu mahasiswa mengetahui aktivitas yang perlu diselesaikan dan kapan aktivitas tersebut akan dikerjakan. Hal ini dapat mengurangi ketidakpastian akibat pekerjaan yang terus tertunda.
+
+6. **Membangun kemandirian belajar:** Dengan menggunakan AI sebagai pendamping dan melakukan evaluasi mandiri, mahasiswa dapat mengembangkan kemampuan menyelesaikan persoalan tanpa hanya bergantung pada jawaban instan.
+
+Pengalaman pribadi penulis dapat digunakan sebagai contoh bahwa perubahan kebiasaan pengelolaan waktu dapat memberikan manfaat dalam kegiatan sehari-hari. Sebelum menerapkan Time Blocking secara lebih terstruktur, penulis cenderung menunggu tenggat waktu sebelum mulai mengerjakan tugas. Namun, setelah mulai menyusun jadwal mingguan dan membagi waktu berdasarkan tanggung jawab, penulis memiliki kesempatan untuk memulai pekerjaan lebih awal.
+
+Salah satu contoh penerapannya adalah pengerjaan Tugas Besar Object-Oriented Programming (OOP). Penulis mulai mengerjakan tugas tersebut tujuh hari sebelum tenggat waktu dan menyelesaikannya dua hari sebelum tenggat. Dengan demikian, masih tersedia waktu untuk memeriksa hasil pengerjaan dan melakukan perbaikan apabila diperlukan.
+
+Pengalaman tersebut memperlihatkan bahwa mengerjakan tugas lebih awal bukan hanya membantu menyelesaikan pekerjaan tepat waktu, tetapi juga memberikan ruang untuk mengevaluasi kualitas hasil pekerjaan. Penulis juga merasakan bahwa persiapan ujian menjadi lebih terencana dan beban pikiran akibat tugas yang menumpuk berkurang.
+
+Perubahan ini perlu dilihat secara realistis. Tidak semua permasalahan akademik dapat diselesaikan hanya melalui pengaturan waktu atau metode belajar. Mahasiswa tetap dapat membutuhkan bantuan dosen, asisten, teman, maupun layanan pendampingan akademik ketika menghadapi kesulitan yang lebih mendasar.
 
 Pesan utama yang ingin ditanamkan adalah:
 
-**"Kuliah bukan tentang seberapa sering kamu berhasil melewati deadline, tetapi seberapa banyak hal yang benar-benar kamu pahami selama prosesnya."**
+**"Jangan menunggu deadline untuk mulai bergerak. Mulailah mengatur waktu dari hal kecil, karena konsistensi lebih penting daripada jadwal yang sempurna."**
 
 Dengan memperlihatkan hubungan yang jelas antara kebiasaan dan manfaatnya, mahasiswa diharapkan memiliki alasan yang lebih kuat untuk memulai perubahan, bukan sekadar mengetahui bahwa perubahan tersebut penting.
 
 ### 3.5 Action — Mendorong Tindakan Nyata dan Terukur
 
-Tahap Action bertujuan mengubah keinginan untuk berubah menjadi perilaku yang dapat dilaksanakan dan dievaluasi. Agar tidak berhenti sebagai motivasi sesaat, strategi ini dirancang dalam bentuk tantangan penerapan kebiasaan belajar selama tujuh hari.
+Tahap Action bertujuan mengubah keinginan untuk berubah menjadi perilaku yang dapat dilaksanakan dan dievaluasi. Agar tidak berhenti sebagai motivasi sesaat, strategi ini dirancang dalam bentuk tantangan penerapan kebiasaan pengelolaan waktu selama tujuh hari.
 
-Tantangan tersebut merupakan bentuk implementasi yang diusulkan, bukan klaim bahwa program telah dilaksanakan atau menghasilkan peningkatan tertentu.
+Tantangan tersebut merupakan rancangan implementasi yang diusulkan dalam paper ini, bukan klaim bahwa program telah dilaksanakan atau menghasilkan peningkatan tertentu.
 
 **Rancangan tantangan tujuh hari:**
 
 | Waktu | Aktivitas | Output yang Dihasilkan |
 |---|---|---|
-| Hari 1 | Mengidentifikasi tiga kendala akademik yang paling sering dialami dan menyusun jadwal mingguan | Daftar kendala dan jadwal belajar |
-| Hari 2 | Mencoba Active Recall pada satu materi perkuliahan | Catatan pertanyaan dan hasil evaluasi pemahaman |
-| Hari 3 | Mengulang materi sebelumnya dengan Spaced Repetition | Catatan materi yang sudah dan belum dipahami |
-| Hari 4 | Menerapkan Time Blocking untuk tugas dan kegiatan akademik | Jadwal aktivitas yang telah dijalankan |
-| Hari 5 | Melakukan Peer Learning bersama teman | Catatan hasil diskusi dan kesulitan yang ditemukan |
-| Hari 6 | Menggunakan AI untuk membantu menjelaskan konsep, kemudian memeriksa jawabannya secara mandiri | Catatan konsep dan verifikasi jawaban |
-| Hari 7 | Mengevaluasi pelaksanaan seluruh aktivitas | Refleksi dan rencana perbaikan berikutnya |
+| Hari 1–3 | Mengidentifikasi tanggung jawab akademik dan nonakademik, menentukan prioritas menggunakan Eisenhower Matrix, serta menyusun jadwal mingguan dan harian. | Daftar tanggung jawab, urutan prioritas, dan jadwal yang realistis. |
+| Hari 4 | Mulai menerapkan Time Blocking berdasarkan jadwal yang telah disusun. | Jadwal aktivitas yang mulai dijalankan. |
+| Hari 5 | Melanjutkan Time Blocking dan mencatat aktivitas yang berhasil maupun belum terlaksana. | Catatan realisasi jadwal harian. |
+| Hari 6 | Mengevaluasi aktivitas yang tertunda dan melakukan rescheduling berdasarkan waktu kosong yang tersedia. | Jadwal yang telah disesuaikan dengan kondisi aktual. |
+| Hari 7 | Mengevaluasi keseluruhan pelaksanaan dan menyusun rencana perbaikan untuk minggu berikutnya. | Hasil evaluasi dan rencana pengelolaan waktu selanjutnya. |
 
-Dalam pelaksanaannya, mahasiswa dapat mengalokasikan satu sesi belajar mandiri setiap hari, misalnya selama 30–60 menit, dengan durasi yang disesuaikan terhadap jadwal dan kebutuhan masing-masing. Fokus utamanya bukan memaksakan durasi yang sama bagi seluruh mahasiswa, melainkan membangun konsistensi dan keteraturan.
+Pada hari pertama hingga ketiga, mahasiswa tidak perlu langsung menjalankan jadwal secara sempurna. Fokus utamanya adalah mengenali seluruh tanggung jawab, menentukan prioritas, dan membuat jadwal yang sesuai dengan kondisi masing-masing.
+
+Pada hari keempat hingga keenam, mahasiswa mulai menerapkan Time Blocking. Apabila terdapat aktivitas yang tidak terlaksana sesuai rencana, mahasiswa tidak harus memaksakan seluruh pekerjaan diselesaikan pada waktu yang sama. Mereka dapat memeriksa kembali jadwal dan memindahkan aktivitas tersebut ke waktu kosong yang masih tersedia.
+
+Pada hari ketujuh, mahasiswa mengevaluasi jadwal yang sudah dijalankan. Evaluasi dilakukan untuk mengetahui aktivitas yang berhasil diselesaikan, aktivitas yang tertunda, serta bagian jadwal yang perlu diperbaiki.
+
+Dalam pelaksanaannya, mahasiswa dapat menggunakan Excel, kalender digital, atau aplikasi pengelolaan tugas lainnya. Media yang digunakan tidak harus sama bagi seluruh mahasiswa. Hal terpenting adalah adanya jadwal yang mudah diperbarui dan dapat digunakan untuk memantau aktivitas.
 
 **Indikator keberhasilan program:**
 
@@ -153,47 +211,76 @@ Keberhasilan strategi perlu dievaluasi berdasarkan perubahan yang dapat diamati,
 
 | Aspek Evaluasi | Indikator | Cara Pengukuran |
 |---|---|---|
-| Kesadaran | Mahasiswa mampu mengidentifikasi kendala akademik yang dialami | Refleksi awal dan akhir |
-| Ketertarikan | Mahasiswa mencoba minimal satu metode belajar yang diperkenalkan | Catatan aktivitas |
-| Konsistensi | Mahasiswa menjalankan sesi belajar sesuai jadwal yang dibuat | Checklist harian |
-| Pemahaman | Mahasiswa mampu menjelaskan kembali materi tanpa bergantung pada catatan | Latihan atau kuis singkat |
-| Tindak lanjut | Mahasiswa memiliki rencana perbaikan setelah tujuh hari | Refleksi akhir |
+| Perencanaan | Mahasiswa mampu mengidentifikasi tanggung jawab dan menentukan prioritas. | Pemeriksaan daftar aktivitas dan Eisenhower Matrix. |
+| Keterlaksanaan jadwal | Persentase aktivitas yang berhasil dilaksanakan sesuai rencana. | Perbandingan aktivitas terlaksana dengan aktivitas yang direncanakan. |
+| Konsistensi | Jumlah hari mahasiswa berhasil menerapkan Time Blocking. | Checklist harian selama tujuh hari. |
+| Adaptasi | Mahasiswa mampu mengatur ulang aktivitas yang tidak terlaksana. | Catatan rescheduling. |
+| Pengurangan penundaan | Mahasiswa mulai mengerjakan tugas sebelum mendekati tenggat waktu. | Catatan waktu mulai pengerjaan tugas. |
+| Evaluasi diri | Mahasiswa mampu mengidentifikasi kendala dan menyusun perbaikan. | Refleksi akhir program. |
 
-Sebagai target awal yang diusulkan untuk program percontohan, mahasiswa diharapkan menyelesaikan setidaknya lima dari tujuh sesi belajar dan mampu mengidentifikasi minimal satu metode yang paling sesuai dengan kebutuhannya. Target ini merupakan sasaran evaluasi program, bukan hasil aktual yang sudah terbukti.
+Persentase keterlaksanaan jadwal dapat dihitung menggunakan rumus berikut:
 
-Evaluasi dapat dilakukan dengan membandingkan kondisi awal dan akhir melalui pertanyaan reflektif sederhana, seperti seberapa sering mahasiswa menunda tugas, seberapa teratur mereka mengulang materi, dan seberapa percaya diri mereka dalam menjelaskan konsep yang dipelajari. Hasil evaluasi digunakan untuk menentukan bagian strategi yang perlu dipertahankan atau diperbaiki.
+\[
+\text{Persentase Keterlaksanaan}
+=
+\frac{\text{Jumlah aktivitas yang terlaksana}}
+{\text{Jumlah aktivitas yang direncanakan}}
+\times 100\%
+\]
 
-Dengan demikian, Action tidak hanya berupa ajakan untuk berubah, tetapi dilengkapi aktivitas, durasi, output, indikator, dan mekanisme evaluasi yang jelas.
+Sebagai target awal yang diusulkan untuk program percontohan, mahasiswa diharapkan mampu menerapkan Time Blocking setidaknya lima dari tujuh hari. Selain itu, mahasiswa diharapkan dapat mencatat aktivitas yang berhasil dilakukan dan melakukan penyesuaian ketika jadwal tidak berjalan sesuai rencana.
+
+Target tersebut tidak dimaksudkan untuk membuat mahasiswa mengejar kesempurnaan. Apabila terdapat jadwal yang tidak terlaksana, mahasiswa tetap dapat memperoleh pembelajaran dari proses evaluasi dan mencoba memperbaikinya pada hari berikutnya.
+
+Prinsip yang ditekankan adalah memulai dari perubahan kecil dan mempertahankannya secara konsisten. Jadwal yang realistis dan dapat disesuaikan lebih bermanfaat daripada jadwal yang terlihat sempurna tetapi sulit dijalankan.
+
+Dengan demikian, Action tidak hanya berupa ajakan untuk berubah, tetapi dilengkapi aktivitas, output, indikator, dan mekanisme evaluasi yang jelas.
 
 ## 4. Evaluasi Keterpaduan Strategi TAIDA
 
-Kelima tahap TAIDA perlu dipandang sebagai satu rangkaian komunikasi yang saling mendukung. Attention membangun kesadaran, Interest memperkenalkan solusi, Desire memperjelas alasan untuk berubah, dan Action menyediakan langkah untuk mewujudkan perubahan tersebut.
+Kelima tahap TAIDA perlu dipandang sebagai satu rangkaian komunikasi yang saling mendukung. Target menentukan audiens yang sesuai, Attention membangun kesadaran, Interest memperkenalkan solusi, Desire memperjelas alasan untuk berubah, dan Action menyediakan langkah untuk mewujudkan perubahan tersebut.
 
 Keterpaduan strategi dapat dijelaskan sebagai berikut.
 
 | Tahap | Fokus Strategi | Bentuk Implementasi | Hasil yang Diharapkan |
 |---|---|---|---|
-| Target | Menentukan audiens | Menyasar mahasiswa Informatika ITB tahun pertama dan kedua | Sasaran komunikasi terarah |
-| Attention | Menarik perhatian | Poster, konten digital, dan pesan reflektif | Mahasiswa mengenali permasalahan |
-| Interest | Membangun ketertarikan | Pengenalan lima metode belajar melalui contoh | Mahasiswa mengetahui alternatif solusi |
-| Desire | Menumbuhkan motivasi | Menjelaskan manfaat melalui situasi konkret | Mahasiswa memiliki alasan untuk berubah |
-| Action | Mendorong penerapan | Tantangan tujuh hari dan evaluasi progres | Mahasiswa mulai menerapkan kebiasaan baru |
+| Target | Menentukan audiens | Menyasar mahasiswa Informatika ITB tahun pertama dan kedua, khususnya yang kesulitan mengelola berbagai tanggung jawab. | Sasaran komunikasi terarah. |
+| Attention | Menarik perhatian | Poster, konten digital, dan pesan reflektif mengenai kebiasaan menunda pekerjaan. | Mahasiswa mengenali permasalahan pengelolaan waktu. |
+| Interest | Membangun ketertarikan | Pengenalan Eisenhower Matrix, Time Blocking, dan metode belajar pendukung melalui contoh. | Mahasiswa mengetahui alternatif solusi. |
+| Desire | Menumbuhkan motivasi | Menjelaskan manfaat perubahan melalui situasi konkret dan pengalaman pribadi. | Mahasiswa memiliki alasan untuk memperbaiki kebiasaan. |
+| Action | Mendorong penerapan | Tantangan tujuh hari, pencatatan aktivitas, rescheduling, dan evaluasi progres. | Mahasiswa mulai menerapkan kebiasaan baru. |
 
-Berdasarkan keterpaduan tersebut, keberhasilan strategi tidak seharusnya hanya diukur dari jumlah mahasiswa yang melihat kampanye atau mengetahui istilah metode belajar. Indikator yang lebih bermakna adalah adanya upaya penerapan dan evaluasi kebiasaan baru.
+Salah satu kekuatan strategi ini adalah penggunaan pengalaman pribadi sebagai dasar untuk menjelaskan relevansi permasalahan dan solusi yang ditawarkan. Pengalaman penulis dalam membagi waktu antara perkuliahan, ITBJazz, himpunan, magang, dan kompetisi memperlihatkan bahwa pengelolaan waktu perlu dilakukan secara terencana.
 
-Selain itu, strategi ini memiliki beberapa keterbatasan. Tantangan tujuh hari merupakan periode awal untuk membangun kesadaran dan mencoba metode belajar, sehingga belum cukup untuk membuktikan perubahan kebiasaan dalam jangka panjang. Keberhasilan juga dipengaruhi oleh kondisi masing-masing mahasiswa, beban perkuliahan, dukungan lingkungan, dan kesesuaian metode yang digunakan.
+Selama kurang lebih lima bulan, penulis mulai membangun kebiasaan menyusun jadwal mingguan melalui Excel setiap Minggu malam. Jadwal tersebut disusun berdasarkan tanggung jawab yang dimiliki. Sebagai contoh, hari Senin dialokasikan untuk kegiatan magang di Telkomsel, sedangkan waktu pada hari lainnya disesuaikan dengan kegiatan perkuliahan, himpunan, ITBJazz, dan kompetisi.
 
-Oleh karena itu, apabila program dikembangkan lebih lanjut, evaluasi dapat dilanjutkan dalam periode yang lebih panjang dengan pengukuran berkala. Hasilnya dapat digunakan untuk mengetahui apakah kebiasaan yang diperkenalkan benar-benar dipertahankan dan memberikan manfaat bagi proses pembelajaran mahasiswa.
+Pada awal penerapan, jadwal belum selalu berjalan sesuai rencana. Terdapat beberapa aktivitas yang tidak terlaksana atau bergeser dari waktu yang telah ditentukan. Namun, penulis mengatasi kondisi tersebut dengan memeriksa kembali jadwal yang tersedia dan melakukan rescheduling. Evaluasi juga dilakukan untuk mengetahui aktivitas yang berhasil dilaksanakan dan bagian jadwal yang perlu diperbaiki.
+
+Dalam evaluasi mingguan, penulis menemukan bahwa biasanya terdapat sekitar satu hingga dua aktivitas yang tidak berjalan persis sesuai jadwal. Namun, perbedaannya tidak terlalu jauh dari rencana awal sehingga keseluruhan aktivitas masih dapat dikelola. Pengalaman ini memperlihatkan bahwa keberhasilan pengelolaan waktu tidak harus diukur dari kesesuaian jadwal sebesar seratus persen, melainkan juga dari kemampuan untuk menyesuaikan diri ketika terjadi perubahan.
+
+Penerapan tersebut memberikan beberapa perubahan yang dirasakan penulis, yaitu tugas dapat mulai dikerjakan lebih awal, persiapan ujian menjadi lebih terencana, dan beban pikiran akibat pekerjaan yang menumpuk berkurang. Pengalaman pengerjaan Tugas Besar OOP yang dimulai H-7 dan selesai H-2 menjadi salah satu contoh konkret bahwa perencanaan waktu dapat memberikan ruang untuk melakukan pengecekan sebelum tenggat waktu.
+
+Meskipun demikian, pengalaman pribadi tersebut merupakan refleksi dari penerapan pengelolaan waktu oleh penulis dan bukan hasil eksperimen terkontrol yang membuktikan efektivitas metode bagi seluruh mahasiswa. Oleh karena itu, pengalaman tersebut digunakan sebagai dasar penyusunan strategi, bukan sebagai klaim bahwa setiap mahasiswa akan memperoleh hasil yang sama.
+
+Selain itu, strategi ini memiliki beberapa keterbatasan. Tantangan tujuh hari merupakan periode awal untuk membangun kesadaran dan mencoba metode pengelolaan waktu, sehingga belum cukup untuk membuktikan perubahan kebiasaan dalam jangka panjang. Keberhasilan juga dipengaruhi oleh kondisi masing-masing mahasiswa, beban perkuliahan, tanggung jawab nonakademik, dan kesesuaian metode yang digunakan.
+
+Penggunaan Time Blocking juga tidak berarti seluruh aktivitas harus dijalankan secara kaku. Jadwal perlu memiliki ruang untuk perubahan, terutama ketika muncul kegiatan mendadak atau aktivitas yang membutuhkan waktu lebih lama dari perkiraan. Karena itu, kemampuan melakukan rescheduling menjadi bagian penting dari strategi.
+
+Apabila program dikembangkan lebih lanjut, evaluasi dapat dilanjutkan dalam periode yang lebih panjang dengan pengukuran berkala. Hasilnya dapat digunakan untuk mengetahui apakah kebiasaan yang diperkenalkan benar-benar dipertahankan dan memberikan manfaat bagi pengelolaan aktivitas mahasiswa.
 
 ## 5. Kesimpulan
 
-Permasalahan akademik merupakan tantangan yang tidak dapat dipisahkan dari kehidupan mahasiswa, khususnya mahasiswa Informatika ITB yang menghadapi tuntutan pembelajaran teknis dan konseptual yang kompleks. Kesulitan mengelola waktu, memahami materi, mempertahankan konsistensi, dan memanfaatkan teknologi secara tepat dapat memengaruhi kualitas proses pembelajaran.
+Permasalahan akademik merupakan tantangan yang tidak dapat dipisahkan dari kehidupan mahasiswa, khususnya mahasiswa Informatika ITB yang menghadapi tuntutan pembelajaran teknis dan konseptual yang kompleks. Kesulitan mengelola waktu, menentukan prioritas, memahami materi, mempertahankan konsistensi, dan memanfaatkan teknologi secara tepat dapat memengaruhi kualitas proses pembelajaran.
 
-Melalui pendekatan TAIDA, upaya meningkatkan kesadaran mahasiswa dapat dirancang secara sistematis. Tahap Target memastikan strategi ditujukan kepada audiens yang relevan. Attention membangun kesadaran melalui permasalahan yang dekat dengan kehidupan mahasiswa. Interest memperkenalkan metode belajar yang dapat diterapkan. Desire menunjukkan manfaat perubahan melalui situasi konkret. Sementara itu, Action menerjemahkan motivasi menjadi aktivitas yang memiliki jadwal, output, dan indikator evaluasi.
+Melalui pendekatan TAIDA, upaya meningkatkan kesadaran mahasiswa dapat dirancang secara sistematis. Tahap Target memastikan strategi ditujukan kepada audiens yang relevan. Attention membangun kesadaran melalui permasalahan yang dekat dengan kehidupan mahasiswa. Interest memperkenalkan metode pengelolaan waktu dan belajar yang dapat diterapkan. Desire menunjukkan manfaat perubahan melalui situasi konkret dan pengalaman pribadi. Sementara itu, Action menerjemahkan motivasi menjadi aktivitas yang memiliki jadwal, output, dan indikator evaluasi.
+
+Pengalaman pribadi penulis dalam mengelola perkuliahan, kegiatan ITBJazz, himpunan, magang, dan kompetisi memperlihatkan pentingnya perencanaan waktu yang realistis. Penerapan Time Blocking melalui jadwal mingguan, evaluasi, dan rescheduling membantu penulis mengerjakan tugas lebih awal, mempersiapkan ujian dengan lebih terencana, serta mengurangi beban pikiran akibat pekerjaan yang menumpuk.
 
 Strategi ini menekankan bahwa perubahan kebiasaan akademik tidak cukup dilakukan melalui penyampaian informasi atau ajakan untuk lebih produktif. Mahasiswa perlu memahami alasan di balik perubahan, mencoba metode yang sesuai, dan mengevaluasi hasil penerapannya secara berkala.
 
-Pada akhirnya, perubahan tidak harus dimulai melalui langkah besar. Konsistensi dalam memperbaiki kebiasaan kecil dapat menjadi fondasi bagi kehidupan akademik yang lebih produktif, mandiri, seimbang, dan bermakna.
+Pada akhirnya, perubahan tidak harus dimulai melalui langkah besar. Mahasiswa dapat memulai dengan menyusun jadwal harian, menentukan prioritas, dan mengerjakan tugas sebelum mendekati tenggat waktu. Konsistensi dalam memperbaiki kebiasaan kecil dapat menjadi fondasi bagi kehidupan akademik yang lebih produktif, mandiri, seimbang, dan bermakna.
+
+**Jangan menunggu deadline untuk mulai bergerak. Mulailah mengatur waktu dari hal kecil, karena konsistensi lebih penting daripada jadwal yang sempurna.**
 
 ## 6. Referensi
 
