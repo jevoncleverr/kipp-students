@@ -122,7 +122,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R01 — Jevon (Mahasiswa)**  
 > "Karena takut sistemnya salah?"
 
-**Evaluasi:** Mahasiswa mulai mengidentifikasi bahwa kekhawatiran target bukan hanya tentang perubahan layanan, tetapi juga kemungkinan kesalahan sistem. Hal ini menjadi dasar untuk menawarkan pengujian sebelum penerapan.
+**Evaluasi:** Mahasiswa mulai mengidentifikasi bahwa kekhawatiran target bukan hanya tentang perubahan layanan, tetapi juga kemungkinan kesalahan sistem. Namun, jawaban masih berupa pertanyaan klarifikasi dan belum langsung menawarkan langkah penanganan. Hal ini menjadi dasar untuk mengembangkan respons yang lebih konkret, seperti pengujian sebelum penerapan dan penyediaan prosedur ketika sistem bermasalah.
 
 ### Pengujian sistem sebelum digunakan
 
@@ -132,7 +132,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R02 — Jevon (Mahasiswa)**  
 > "Uji coba beberapa kali sistemnya agar bisa digunakan."
 
-**Evaluasi:** Mahasiswa mengusulkan pengujian berulang sebelum sistem digunakan. Pendekatan ini menunjukkan bahwa sistem tidak seharusnya langsung diterapkan tanpa memastikan kesiapan dan kemudahan penggunaannya.
+**Evaluasi:** Mahasiswa mengusulkan pengujian berulang sebelum sistem digunakan. Ini merupakan langkah awal yang tepat, tetapi belum menjelaskan aspek apa yang diuji dan bagaimana menentukan bahwa sistem sudah siap. Pengujian sebaiknya mencakup kemudahan penggunaan, kestabilan sistem, ketepatan hasil, dan kemampuan staf menjalankan fitur yang dibutuhkan.
 
 ### Penanganan ketika sistem mengalami kesalahan
 
@@ -142,7 +142,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R03 — Jevon (Mahasiswa)**  
 > "Segera langsung memperbaikinya agar pelayanan tetap berjalan dengan baik."
 
-**Evaluasi:** Mahasiswa menunjukkan respons terhadap gangguan sistem dengan mengutamakan perbaikan. Namun, respons ini masih dapat diperkuat dengan menyediakan prosedur pelayanan alternatif agar pelanggan tidak harus menunggu selama sistem diperbaiki.
+**Evaluasi:** Mahasiswa menunjukkan respons terhadap gangguan sistem dengan mengutamakan perbaikan. Namun, memperbaiki sistem saja belum menjamin pelayanan tetap berjalan selama proses perbaikan. Respons ini perlu dilengkapi dengan prosedur pelayanan alternatif, misalnya pencatatan manual sementara dan pengalihan masalah kepada petugas manusia.
 
 ### Mempertahankan peran manusia
 
@@ -152,7 +152,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R04 — Jevon (Mahasiswa)**  
 > "Iya dong, jangan bergantung pada asisten doang."
 
-**Evaluasi:** Mahasiswa menegaskan bahwa staf tidak boleh sepenuhnya bergantung pada sistem. Pelayanan manual perlu dipertahankan sebagai alternatif ketika terjadi gangguan. Hal ini memperkuat prinsip human-in-the-loop dan keberlanjutan layanan.
+**Evaluasi:** Mahasiswa menegaskan bahwa staf tidak boleh sepenuhnya bergantung pada sistem. Pelayanan manual perlu dipertahankan sebagai alternatif ketika terjadi gangguan. Prinsip ini memperkuat pendekatan human-in-the-loop, tetapi masih perlu diterjemahkan menjadi prosedur yang jelas mengenai kapan staf mengambil alih, bagaimana data dicatat sementara, dan bagaimana data tersebut disinkronkan kembali setelah sistem pulih.
 
 ### Mengidentifikasi kesulitan staf
 
@@ -162,7 +162,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R05 — Jevon (Mahasiswa)**  
 > "Diuji coba dulu apakah ada kendala saat menggunakannya, apakah ada sistem yang rumit sehingga mereka menanyakan hal yang sama terus menerus."
 
-**Evaluasi:** Mahasiswa mulai memperhatikan pengalaman staf ketika menggunakan sistem. Kesulitan yang berulang dapat menjadi indikator bahwa fitur atau panduan penggunaan belum cukup jelas.
+**Evaluasi:** Mahasiswa mulai memperhatikan pengalaman staf ketika menggunakan sistem. Kesulitan yang berulang dapat menjadi indikator bahwa fitur atau panduan penggunaan belum cukup jelas. Jawaban ini sudah menunjukkan perhatian terhadap kebutuhan pengguna, tetapi dapat diperkuat dengan mekanisme pengumpulan umpan balik, pencatatan kendala, dan tindak lanjut terhadap masalah yang paling sering muncul.
 
 ### Pelatihan melalui praktik langsung
 
@@ -172,7 +172,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R06 — Jevon (Mahasiswa)**  
 > "Aku langsung praktik dengan cara yang termudah dong."
 
-**Evaluasi:** Mahasiswa memilih pendekatan praktik langsung atau hands-on training. Pendekatan ini dapat membantu staf memahami fitur melalui pengalaman penggunaan, bukan hanya penjelasan teori.
+**Evaluasi:** Mahasiswa memilih pendekatan praktik langsung atau *hands-on training*. Pendekatan ini dapat membantu staf memahami fitur melalui pengalaman penggunaan, bukan hanya penjelasan teori. Agar lebih efektif, praktik sebaiknya menggunakan contoh pekerjaan sehari-hari, dilanjutkan dengan kesempatan bagi staf untuk mencoba sendiri dan bertanya ketika menemui kendala.
 
 ### Evaluasi keberhasilan sistem
 
@@ -182,7 +182,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R07 — Jevon (Mahasiswa)**  
 > "Melihat kinerja mereka apakah ada peningkatan dibandingkan tanpa sistem dan apakah ada percepatan waktu untuk melayani pelanggan."
 
-**Evaluasi:** Mahasiswa mengusulkan perbandingan kinerja sebelum dan sesudah penggunaan sistem, khususnya dari sisi waktu pelayanan dan peningkatan kinerja staf. Evaluasi ini dapat diperkuat dengan indikator jumlah kesalahan dan kelengkapan pelayanan.
+**Evaluasi:** Mahasiswa mengusulkan perbandingan kinerja sebelum dan sesudah penggunaan sistem, khususnya dari sisi waktu pelayanan dan peningkatan kinerja staf. Ini merupakan dasar evaluasi yang relevan. Namun, kecepatan tidak boleh menjadi satu-satunya ukuran. Evaluasi juga perlu memperhatikan jumlah kesalahan, kelengkapan pelayanan, kemampuan staf, dan kepuasan pelanggan agar sistem yang lebih cepat tidak justru menurunkan kualitas layanan.
 
 ### Memperhatikan kenyamanan staf
 
@@ -192,7 +192,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R08 — Jevon (Mahasiswa)**  
 > "Tidak lah, karena mengutamakan kemudahan pelanggan dalam melakukan sistem, paling aku akan menanyakan sistemnya sulit dimana dan mencoba cari jalan keluar."
 
-**Evaluasi:** Mahasiswa menyadari bahwa kecepatan sistem saja tidak cukup untuk menentukan keberhasilan. Mahasiswa memilih mencari sumber kesulitan dan memperbaikinya. Jawaban ini menunjukkan perhatian terhadap pengalaman staf dan pelanggan.
+**Evaluasi:** Mahasiswa menyadari bahwa kecepatan sistem saja tidak cukup untuk menentukan keberhasilan. Mahasiswa memilih mencari sumber kesulitan dan memperbaikinya. Hal yang masih perlu diperhatikan adalah keseimbangan antara kemudahan pelanggan dan beban kerja staf. Solusi perlu diuji dari kedua sisi, bukan hanya berdasarkan pengalaman salah satu kelompok pengguna.
 
 ### Menghadapi keraguan target
 
@@ -202,7 +202,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R09 — Jevon (Mahasiswa)**  
 > "Uji coba lagi, memperbaiki dulu sehingga sistemnya sangat mudah digunakan baru deh menawarkan lagi ke Elsa."
 
-**Evaluasi:** Mahasiswa tidak memaksakan penerapan sistem. Mahasiswa memilih memperbaiki kekurangan dan melakukan pengujian kembali sebelum menawarkan sistem kepada target. Hal ini menunjukkan pendekatan yang berorientasi pada kebutuhan pengguna.
+**Evaluasi:** Mahasiswa tidak memaksakan penerapan sistem. Mahasiswa memilih memperbaiki kekurangan dan melakukan pengujian kembali sebelum menawarkan sistem kepada target. Hal ini menunjukkan pendekatan yang berorientasi pada kebutuhan pengguna. Agar keputusan lebih objektif, pengujian ulang sebaiknya didasarkan pada kendala yang ditemukan dan kriteria kelayakan yang telah disepakati.
 
 ### Refleksi akhir
 
@@ -212,7 +212,7 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 > **U-R10 — Jevon (Mahasiswa)**  
 > "Menawarkan teknologi itu harus melihat kebutuhan penggunanya tidak bisa memaksakan walaupun terlihat lebih cepat tetapi tidak memprioritaskan kemudahan staf atau pelanggan dalam menggunakan sistem. Jadi harus memberikan yang terbaik, dengan tujuan bisa mempermudah dan mempercepat kinerja mereka."
 
-**Evaluasi:** Mahasiswa memahami bahwa keberhasilan teknologi tidak hanya ditentukan oleh kecepatan, tetapi juga kesesuaian dengan kebutuhan pengguna. Kemudahan staf dan pelanggan perlu menjadi pertimbangan utama sebelum sistem diterapkan.
+**Evaluasi:** Mahasiswa memahami bahwa keberhasilan teknologi tidak hanya ditentukan oleh kecepatan, tetapi juga kesesuaian dengan kebutuhan pengguna. Kemudahan staf dan pelanggan perlu menjadi pertimbangan utama sebelum sistem diterapkan. Refleksi ini merangkum pembelajaran utama dari simulasi, yaitu teknologi seharusnya mendukung pekerjaan manusia, bukan menambah hambatan baru.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -222,8 +222,8 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 |---|---|---|---|---|
 | Persepsi/kesimpulan SWOT | Target khawatir layanan kehilangan sentuhan personal dan menyulitkan staf. | Mahasiswa semakin memahami bahwa keberhasilan sistem bergantung pada kebutuhan dan kenyamanan pengguna. | AI000, U-R08, U-R10 | Bukti simulasi dan refleksi |
 | Attitude | Empatik, suportif, dan fokus pada keberlanjutan layanan. | Lebih memperhatikan beban staf, kebutuhan pelanggan, dan kesiapan pengguna. | U001-U003, U-R08-U-R10 | Teramati dalam simulasi |
-| Knowledge | Memahami pentingnya jalur eskalasi dan pendampingan. | Memahami pentingnya pengujian berulang, prosedur alternatif, pelatihan langsung, dan evaluasi kinerja. | U-R02-U-R07 | Ditunjukkan dalam jawaban simulasi ulang |
-| Skill/kesiapan | Mampu menyampaikan empati dan menjelaskan dukungan transisi. | Mulai mengidentifikasi masalah, menawarkan pengujian, dan menyesuaikan solusi berdasarkan kesulitan pengguna. | U-R01-U-R09 | Teramati dalam simulasi |
+| Knowledge | Memahami pentingnya jalur eskalasi dan pendampingan. | Menunjukkan pemahaman awal mengenai pengujian berulang, prosedur alternatif, pelatihan langsung, dan evaluasi kinerja. | U-R02-U-R07 | Ditunjukkan dalam jawaban simulasi ulang; kedalaman penerapannya masih perlu dikembangkan |
+| Skill/kesiapan | Mampu menyampaikan empati dan menjelaskan dukungan transisi. | Mulai mengidentifikasi masalah, menawarkan pengujian, dan menyesuaikan solusi berdasarkan kesulitan pengguna. | U-R01-U-R09 | Teramati dalam simulasi; beberapa jawaban masih singkat dan belum menjelaskan langkah operasional secara lengkap |
 
 ## 2. Evaluasi stimulus-respons dan diagnosis profil
 
@@ -232,18 +232,18 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 | AI000-U001 | Elsa khawatir perubahan sistem menyulitkan orang lain. | Memberikan empati dan menawarkan pendampingan serta layanan manusia. | Menunjukkan pemahaman awal terhadap kecemasan target. | Respons sesuai untuk membangun rasa aman, tetapi belum menjawab kebutuhan operasional secara terperinci. |
 | AI001-U002 | Elsa bertanya tentang penanganan pelanggan mendesak dan pengalihan masalah rumit. | Menjelaskan jalur eskalasi dan panduan bagi staf. | Pengetahuan terhadap kebutuhan operasional target meningkat. | Mahasiswa menyesuaikan respons dengan memberikan solusi yang lebih konkret. |
 | AI002-U003 | Elsa merasa lebih tenang dan bersedia mencoba uji coba. | Menyepakati pelatihan bertahap, pendampingan, dan evaluasi rutin. | Kesiapan target dalam skenario meningkat. | Tujuan komunikasi tercapai dalam simulasi. |
-| AI-R01-U-R02 | Kekhawatiran terhadap kemungkinan kesalahan sistem. | Mengusulkan pengujian sistem beberapa kali. | Mulai mengutamakan kesiapan sistem sebelum digunakan. | Respons berkembang dari janji pendampingan menjadi langkah pencegahan. |
+| AI-R01-U-R02 | Kekhawatiran terhadap kemungkinan kesalahan sistem. | Mengidentifikasi kemungkinan kesalahan dan mengusulkan pengujian sistem beberapa kali. | Mulai mengutamakan kesiapan sistem sebelum digunakan. | Arah respons sudah sesuai, tetapi kriteria pengujian belum dijelaskan. |
 | AI-R03-U-R04 | Kemungkinan sistem mengalami gangguan ketika pelayanan berlangsung. | Mengusulkan perbaikan dan menegaskan bahwa staf tidak boleh bergantung sepenuhnya pada asisten. | Memperkuat pemahaman mengenai kesinambungan pelayanan. | Perlu ditambahkan prosedur manual yang jelas ketika sistem belum dapat digunakan. |
-| AI-R05-U-R06 | Staf mengalami kesulitan menggunakan fitur tertentu. | Mengidentifikasi kendala penggunaan dan memilih praktik langsung. | Menunjukkan perhatian terhadap pengalaman pengguna. | Adaptasi dilakukan melalui pelatihan praktis dan identifikasi fitur yang rumit. |
-| AI-R07-U-R08 | Sistem lebih cepat tetapi staf merasa terbebani. | Membandingkan kinerja sebelum dan sesudah sistem serta mencari sumber kesulitan staf. | Memahami bahwa kecepatan bukan satu-satunya indikator keberhasilan. | Respons lebih berorientasi pada kenyamanan pengguna. |
-| AI-R09-U-R10 | Elsa masih ragu meskipun telah dilakukan pengujian. | Memperbaiki sistem dan mengujinya kembali sebelum menawarkan ulang. | Menunjukkan sikap tidak memaksakan teknologi. | Keputusan penerapan didasarkan pada kebutuhan dan kesiapan pengguna. |
+| AI-R05-U-R06 | Staf mengalami kesulitan menggunakan fitur tertentu. | Mengidentifikasi kendala penggunaan dan memilih praktik langsung. | Menunjukkan perhatian terhadap pengalaman pengguna. | Adaptasi dilakukan melalui pelatihan praktis; perlu mekanisme untuk mencatat dan menindaklanjuti kendala staf. |
+| AI-R07-U-R08 | Sistem lebih cepat tetapi staf merasa terbebani. | Membandingkan kinerja sebelum dan sesudah sistem serta mencari sumber kesulitan staf. | Memahami bahwa kecepatan bukan satu-satunya indikator keberhasilan. | Respons lebih berorientasi pada kenyamanan pengguna, tetapi perlu mempertimbangkan pengalaman staf dan pelanggan secara bersamaan. |
+| AI-R09-U-R10 | Elsa masih ragu meskipun telah dilakukan pengujian. | Memperbaiki sistem dan mengujinya kembali sebelum menawarkan ulang. | Menunjukkan sikap tidak memaksakan teknologi. | Keputusan penerapan perlu didasarkan pada hasil pengujian dan kriteria kelayakan yang jelas. |
 
 ## 3. Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons atau kondisi yang diamati | Dampak terhadap rasa aman dan kepercayaan | Batas inferensi |
 |---|---|---|---|---|
 | U001-U003 | Menawarkan pendampingan, jalur eskalasi manusia, dan pelatihan bertahap. | Elsa dalam simulasi merespons positif dan menyetujui uji coba. | Menunjukkan bahwa kepedulian dan kejelasan dukungan dapat meningkatkan keterbukaan target. | Respons merupakan hasil simulasi, bukan persetujuan mitra usaha nyata. |
-| U-R01-U-R04 | Menawarkan pengujian sistem dan mempertahankan peran staf. | Mahasiswa menunjukkan perhatian pada risiko kesalahan dan kesinambungan pelayanan. | Memperkuat pendekatan yang tidak sepenuhnya bergantung pada otomatisasi. | Belum membuktikan keberhasilan prosedur manual di lapangan. |
+| U-R01-U-R04 | Mengidentifikasi kemungkinan kesalahan sistem, mengusulkan pengujian, dan mempertahankan peran staf. | Mahasiswa menunjukkan perhatian pada risiko kesalahan dan kesinambungan pelayanan. | Memperkuat pendekatan yang tidak sepenuhnya bergantung pada otomatisasi. | Belum membuktikan keberhasilan prosedur manual di lapangan. |
 | U-R05-U-R09 | Mengidentifikasi kesulitan staf, melakukan praktik langsung, dan memperbaiki sistem. | Mahasiswa menunjukkan kesediaan menyesuaikan solusi berdasarkan kendala pengguna. | Menunjukkan orientasi terhadap kenyamanan dan kebutuhan pengguna. | Belum ada data pengalaman staf yang benar-benar menggunakan sistem. |
 
 ## 4. Evaluasi perkembangan dari simulasi utama ke simulasi ulang
@@ -251,9 +251,9 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 | Aspek | Simulasi utama (15 Oktober) | Simulasi ulang (16 Desember) | Perkembangan |
 |---|---|---|---|
 | Fokus komunikasi | Mengatasi kekhawatiran melalui empati dan pendampingan. | Memastikan sistem benar-benar sesuai kebutuhan pengguna. | Lebih berorientasi pada pengalaman pengguna. |
-| Penanganan masalah | Menjelaskan jalur eskalasi manusia. | Mempertahankan pelayanan manual ketika sistem mengalami gangguan. | Lebih konkret dalam menjaga kesinambungan layanan. |
+| Penanganan masalah | Menjelaskan jalur eskalasi manusia. | Mempertahankan pelayanan manual ketika sistem mengalami gangguan. | Lebih konkret dalam menjaga kesinambungan layanan, meskipun prosedur operasional masih perlu dirinci. |
 | Kesiapan staf | Menawarkan pelatihan bertahap. | Mengidentifikasi kesulitan dan menggunakan praktik langsung. | Lebih memperhatikan proses belajar staf. |
-| Evaluasi sistem | Menyepakati uji coba dan evaluasi rutin. | Membandingkan kinerja sebelum dan sesudah penggunaan sistem. | Mulai menggunakan indikator kinerja. |
+| Evaluasi sistem | Menyepakati uji coba dan evaluasi rutin. | Membandingkan kinerja sebelum dan sesudah penggunaan sistem. | Mulai menggunakan indikator kinerja, tetapi belum menentukan target atau ambang keberhasilan. |
 | Pengambilan keputusan | Menyetujui rencana uji coba bersama target. | Tidak memaksakan sistem jika staf masih terbebani. | Lebih memperhatikan kesiapan dan kenyamanan pengguna. |
 | Refleksi | Menekankan pentingnya kepedulian dan sentuhan manusia. | Menekankan kesesuaian teknologi dengan kebutuhan pengguna. | Pemahaman menjadi lebih menyeluruh. |
 
@@ -264,7 +264,9 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 | Kendala baru atau peristiwa sejenis | Kemungkinan sistem mengalami kesalahan, staf kesulitan menggunakan fitur, dan sistem justru menambah beban kerja. |
 | Respons awal | Menawarkan empati, pendampingan, jalur eskalasi, dan pelatihan bertahap. |
 | Respons dalam uji ulang | Mengusulkan pengujian berulang, perbaikan sistem, pelayanan manual sebagai alternatif, praktik langsung, dan evaluasi kinerja. |
-| Revisi rencana/dukungan | Menguji sistem sebelum penerapan, mengidentifikasi fitur yang rumit, memperbaiki kendala, serta melakukan pengujian kembali jika sistem belum nyaman digunakan. |
+| Kekuatan respons | Mahasiswa tidak langsung memaksakan penggunaan sistem dan mulai memperhatikan risiko operasional serta pengalaman staf. |
+| Kekurangan respons | Beberapa jawaban masih berupa pernyataan umum. Kriteria pengujian, prosedur ketika sistem gagal, cara mengukur beban staf, dan dasar keputusan penerapan belum dijelaskan secara rinci. |
+| Revisi rencana/dukungan | Menguji sistem sebelum penerapan, mengidentifikasi fitur yang rumit, mencatat umpan balik pengguna, memperbaiki kendala, serta melakukan pengujian kembali jika sistem belum nyaman digunakan. |
 | Indikator perbaikan | Waktu pelayanan membaik, kesalahan dapat dikendalikan, staf lebih mudah menggunakan sistem, dan pelanggan tetap memperoleh pelayanan yang baik. |
 | Transfer dan keterbatasan | Pendekatan diuji melalui simulasi dialog. Penerapan nyata masih membutuhkan pengujian lapangan, data kinerja, dan umpan balik staf serta pelanggan. |
 
@@ -275,38 +277,38 @@ Pada 16 Desember 2026, dilakukan simulasi ulang dengan AI yang kembali berperan 
 | Tujuan dan konteks | Tujuan komunikasi jelas, yaitu mengatasi kekhawatiran Elsa dan menawarkan transisi teknologi yang tetap memperhatikan manusia. | Bagian B, U001-U003 |
 | Persepsi dan validasi profil/status | Mahasiswa mampu mengenali kekhawatiran Elsa dan mengembangkan pemahaman terhadap kesulitan staf serta pelanggan. | AI000, AI001, U-R01, U-R05 |
 | Pemilihan dan urutan repertoar | Pendekatan berkembang dari empati, penjelasan jalur eskalasi, hingga pengujian dan perbaikan sistem. | U001-U003, U-R02-U-R09 |
-| Eksekusi jelas, peduli, dan konsisten | Mahasiswa memperhatikan kesinambungan pelayanan dan tidak mengabaikan peran staf ketika sistem bermasalah. | U002, U003, U-R03, U-R04 |
-| Evaluasi dan adaptasi | Mahasiswa mulai mengidentifikasi kesulitan pengguna, membandingkan kinerja, dan memperbaiki sistem sebelum menawarkan kembali. | U-R05-U-R09 |
+| Eksekusi jelas, peduli, dan konsisten | Mahasiswa memperhatikan kesinambungan pelayanan dan tidak mengabaikan peran staf ketika sistem bermasalah. Namun, beberapa respons simulasi ulang masih membutuhkan penjelasan langkah yang lebih operasional. | U002, U003, U-R03, U-R04 |
+| Evaluasi dan adaptasi | Mahasiswa mulai mengidentifikasi kesulitan pengguna, membandingkan kinerja, dan memperbaiki sistem sebelum menawarkan kembali. Kriteria evaluasi masih perlu dibuat lebih terukur. | U-R05-U-R09 |
 | Refleksi dan lesson learned | Mahasiswa memahami bahwa teknologi harus mengikuti kebutuhan pengguna dan tidak boleh dipaksakan hanya karena terlihat lebih cepat. | U-R10 dan bagian refleksi |
 
 **Catatan penilaian:** Penilaian akhir setiap dimensi mengikuti rubrik resmi dosen. Tabel ini menunjukkan pemetaan bukti dan perkembangan kemampuan, bukan penetapan skor resmi secara mandiri.
 
 ## 7. Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Pada awalnya, saya lebih berfokus pada bagaimana menjelaskan manfaat teknologi dan menawarkan pendampingan. Setelah simulasi ulang, saya menyadari bahwa hal tersebut belum cukup. Pengguna juga perlu diyakinkan bahwa sistem benar-benar mudah digunakan dan tidak menambah beban pekerjaan.
+- **Dugaan yang dikoreksi:** Pada awalnya, saya lebih berfokus pada bagaimana menjelaskan manfaat teknologi dan menawarkan pendampingan. Setelah simulasi ulang, saya menyadari bahwa hal tersebut belum cukup. Pengguna juga perlu diyakinkan bahwa sistem benar-benar mudah digunakan dan tidak menambah beban pekerjaan. Saya juga perlu menjelaskan bagaimana sistem diuji dan bagaimana pelayanan tetap berjalan ketika sistem mengalami gangguan.
 
-- **Stimulus efektif/tidak efektif:** Pendekatan empati dan penjelasan jalur eskalasi efektif untuk meredakan kekhawatiran awal Elsa. Namun, sekadar menjanjikan bahwa sistem akan mempermudah pekerjaan belum cukup. Saya perlu menunjukkan langkah konkret seperti pengujian, pelatihan langsung, dan evaluasi penggunaan.
+- **Stimulus efektif/tidak efektif:** Pendekatan empati dan penjelasan jalur eskalasi efektif untuk meredakan kekhawatiran awal Elsa. Namun, sekadar menjanjikan bahwa sistem akan mempermudah pekerjaan belum cukup. Saya perlu menunjukkan langkah konkret seperti pengujian, pelatihan langsung, prosedur pelayanan alternatif, dan evaluasi penggunaan.
 
-- **Pertumbuhan PASK/ASK diri:** Saya belajar mengembangkan pendekatan dari sekadar menawarkan solusi menjadi mengidentifikasi masalah dan menyesuaikan solusi berdasarkan kebutuhan pengguna. Saya juga semakin memahami pentingnya menjaga pelayanan tetap berjalan ketika teknologi mengalami gangguan.
+- **Pertumbuhan PASK/ASK diri:** Saya belajar mengembangkan pendekatan dari sekadar menawarkan solusi menjadi mengidentifikasi masalah dan menyesuaikan solusi berdasarkan kebutuhan pengguna. Saya juga semakin memahami pentingnya menjaga pelayanan tetap berjalan ketika teknologi mengalami gangguan. Meski demikian, saya masih perlu meningkatkan kemampuan menjelaskan kriteria pengujian dan indikator keberhasilan secara lebih terukur.
 
 - **Relasi:** Saya menyadari bahwa kepercayaan tidak hanya dibangun melalui penjelasan manfaat sistem, tetapi juga melalui kesediaan mendengarkan kesulitan pengguna dan tidak memaksakan perubahan.
 
 - **Preferensi, peran, dan budaya:** Dalam menawarkan teknologi, saya perlu menghargai kebiasaan kerja dan pengalaman staf yang sudah terbentuk. Perubahan sebaiknya dilakukan secara bertahap agar pengguna tidak merasa kehilangan kendali terhadap pekerjaannya.
 
-- **Pelajaran untuk situasi berikutnya:** Menawarkan teknologi harus dimulai dengan memahami kebutuhan pengguna. Sistem yang lebih cepat belum tentu menjadi solusi terbaik apabila staf atau pelanggan kesulitan menggunakannya. Karena itu, saya perlu memastikan sistem memberikan kemudahan, menjaga kualitas pelayanan, dan benar-benar membantu meningkatkan kinerja.
+- **Pelajaran untuk situasi berikutnya:** Menawarkan teknologi harus dimulai dengan memahami kebutuhan pengguna. Sistem yang lebih cepat belum tentu menjadi solusi terbaik apabila staf atau pelanggan kesulitan menggunakannya. Karena itu, saya perlu memastikan sistem memberikan kemudahan, menjaga kualitas pelayanan, dan benar-benar membantu meningkatkan kinerja. Saya juga perlu menggunakan hasil pengujian dan umpan balik pengguna sebagai dasar keputusan, bukan hanya mengandalkan asumsi bahwa teknologi baru pasti lebih baik.
 
 ## 8. Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Melakukan pengujian sistem sebelum penerapan | Tim teknis | Sebelum uji coba | Lingkungan pengujian | Kesalahan sistem dan kestabilan penggunaan | Rencana |
-| Memberikan pelatihan bertahap kepada staf | Tim pendamping | Sebelum dan selama uji coba | Panduan penggunaan dan praktik langsung | Staf mampu menjalankan fitur dasar | Rencana |
+| Melakukan pengujian sistem sebelum penerapan | Tim teknis | Sebelum uji coba | Lingkungan pengujian | Kesalahan sistem, kestabilan, dan kemudahan penggunaan | Rencana |
+| Memberikan pelatihan bertahap kepada staf | Tim pendamping | Sebelum dan selama uji coba | Panduan penggunaan dan praktik langsung | Staf mampu menjalankan fitur dasar tanpa bantuan berulang | Rencana |
 | Menyediakan prosedur pelayanan alternatif | Tim teknis dan staf | Selama uji coba | Prosedur manual dan jalur eskalasi | Pelayanan tetap berjalan ketika sistem bermasalah | Rencana |
-| Mengidentifikasi fitur yang sulit digunakan | Tim pendamping dan staf | Selama uji coba | Umpan balik pengguna | Jumlah kendala dan pertanyaan berulang | Rencana |
-| Membandingkan kinerja sebelum dan sesudah penggunaan sistem | Tim evaluasi | Setelah uji coba | Data waktu pelayanan dan kesalahan | Peningkatan kinerja dan kualitas pelayanan | Rencana |
+| Mengidentifikasi fitur yang sulit digunakan | Tim pendamping dan staf | Selama uji coba | Umpan balik pengguna dan catatan kendala | Jumlah kendala dan pertanyaan berulang | Rencana |
+| Membandingkan kinerja sebelum dan sesudah penggunaan sistem | Tim evaluasi | Setelah uji coba | Data waktu pelayanan, kesalahan, dan umpan balik pengguna | Perubahan waktu pelayanan, tingkat kesalahan, dan kualitas pelayanan | Rencana |
 | Melakukan perbaikan dan pengujian ulang | Tim teknis | Setelah evaluasi | Hasil pengujian dan umpan balik | Kendala berkurang dan kemudahan penggunaan meningkat | Rencana |
 
-**Batas bukti:** Seluruh kesepakatan, respons, dan perkembangan yang didokumentasikan merupakan hasil simulasi dengan AI yang berperan sebagai Elsa. Simulasi ulang menunjukkan perkembangan cara berpikir dan pendekatan komunikasi mahasiswa, tetapi belum membuktikan bahwa uji coba, pelatihan, atau implementasi benar-benar dilakukan di lingkungan usaha.
+**Batas bukti:** Seluruh kesepakatan, respons, dan perkembangan yang didokumentasikan merupakan hasil simulasi dengan AI yang berperan sebagai Elsa. Simulasi ulang menunjukkan perkembangan cara berpikir dan pendekatan komunikasi mahasiswa, tetapi belum membuktikan bahwa uji coba, pelatihan, atau implementasi benar-benar dilakukan di lingkungan usaha. Jawaban simulasi ulang juga masih memiliki beberapa keterbatasan dalam menjelaskan prosedur dan indikator secara terperinci. Oleh karena itu, evaluasi dalam laporan ini tidak menyamakan pemahaman awal dengan kemampuan implementasi yang telah teruji.
 
 **Konfirmasi akhir:** Laporan ini memisahkan hasil simulasi utama, simulasi ulang, evaluasi, dan rencana tindak lanjut agar setiap klaim tetap sesuai dengan bukti yang tersedia.
 
