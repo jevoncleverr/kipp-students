@@ -4,13 +4,27 @@
 ================================ */
 
 .reveal {
-  font-size: 20px !important;
+  font-size: 22px !important;
 }
 
-/* Judul halaman pembuka */
+.reveal .slides {
+  text-align: left;
+}
+
+/* ==============================
+   JUDUL PRESENTASI
+================================ */
+
 .reveal .title {
-  font-size: 1.5em !important;
+  font-size: 1.65em !important;
   line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+
+.reveal .subtitle {
+  font-size: 0.9em !important;
+  line-height: 1.35 !important;
+  opacity: 0.85;
 }
 
 /* ==============================
@@ -18,19 +32,24 @@
 ================================ */
 
 .reveal h1 {
-  font-size: 1.3em !important;
+  font-size: 1.35em !important;
   line-height: 1.15 !important;
+  font-weight: 700 !important;
 }
 
 .reveal h2 {
-  font-size: 1.05em !important;
+  font-size: 1.12em !important;
   line-height: 1.2 !important;
-  margin-bottom: 0.4em !important;
+  margin-bottom: 0.45em !important;
+  font-weight: 700 !important;
 }
 
 .reveal h3 {
-  font-size: 0.85em !important;
+  font-size: 0.9em !important;
+  line-height: 1.2 !important;
+  margin-top: 0.55em !important;
   margin-bottom: 0.35em !important;
+  font-weight: 650 !important;
 }
 
 /* ==============================
@@ -39,12 +58,23 @@
 
 .reveal p,
 .reveal li {
-  font-size: 0.82em !important;
-  line-height: 1.25 !important;
+  font-size: 0.78em !important;
+  line-height: 1.35 !important;
+}
+
+.reveal p {
+  margin-top: 0.3em !important;
+  margin-bottom: 0.5em !important;
 }
 
 .reveal li {
-  margin-bottom: 5px !important;
+  margin-bottom: 0.35em !important;
+}
+
+.reveal ul,
+.reveal ol {
+  margin-top: 0.35em !important;
+  margin-bottom: 0.5em !important;
 }
 
 /* ==============================
@@ -52,15 +82,22 @@
 ================================ */
 
 .reveal table {
-  font-size: 0.68em !important;
-  width: 100%;
-  border-collapse: collapse;
+  width: 100% !important;
+  font-size: 0.72em !important;
+  border-collapse: collapse !important;
+  margin: 0.6em 0 !important;
+}
+
+.reveal th {
+  font-weight: 700 !important;
+  background: rgba(127, 127, 127, 0.12);
 }
 
 .reveal th,
 .reveal td {
-  padding: 7px 10px !important;
-  line-height: 1.2 !important;
+  padding: 8px 11px !important;
+  line-height: 1.3 !important;
+  vertical-align: top !important;
 }
 
 /* ==============================
@@ -68,8 +105,28 @@
 ================================ */
 
 .reveal .mermaid {
+  max-width: 100% !important;
+  margin: 0.5em auto !important;
   font-size: 14px !important;
-  max-width: 100%;
+}
+
+.reveal .mermaid svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+/* ==============================
+   BLOCKQUOTE / PESAN UTAMA
+================================ */
+
+.reveal blockquote {
+  width: 90% !important;
+  font-size: 0.9em !important;
+  line-height: 1.4 !important;
+  margin: 0.7em auto !important;
+  padding: 0.5em 0.8em !important;
+  border-left: 4px solid var(--r-link-color);
+  background: rgba(127, 127, 127, 0.07);
 }
 
 /* ==============================
@@ -80,29 +137,35 @@
   padding-top: 10px !important;
 }
 
-.reveal blockquote {
-  font-size: 0.85em !important;
-  line-height: 1.3 !important;
-  margin: 0.6em auto !important;
+.reveal section img {
+  max-height: 350px;
+  object-fit: contain;
 }
 
 /* ==============================
-   KHUSUS SLIDE 1, 4, DAN 7
-   Gunakan class khusus agar tidak
-   salah memilih section Reveal.js.
+   TEKS KECIL / SUMBER
 ================================ */
 
-/* Tambahkan class slide-khusus pada slide terkait */
-
-.reveal .slide-khusus {
-  font-size: 18px !important;
+.reveal small {
+  display: block;
+  font-size: 0.58em !important;
+  line-height: 1.35 !important;
+  opacity: 0.75;
+  margin-top: 0.5em;
 }
 
-.reveal .slide-khusus h2 {
-  font-size: 1.2em !important;
+/* ==============================
+   PENEKANAN KATA
+================================ */
+
+.reveal strong {
+  font-weight: 750;
 }
 
-.reveal .slide-khusus p,
-.reveal .slide-khusus li {
-  font-size: 0.85em !important;
+/* ==============================
+   RESPONSIVE SPACING
+================================ */
+
+.reveal .slides section {
+  box-sizing: border-box;
 }
