@@ -1,3 +1,4 @@
+
 ---
 title: "Meningkatkan Kesadaran dan Kepedulian Mahasiswa terhadap Permasalahan Akademik"
 subtitle: "Membangun Kebiasaan Belajar yang Lebih Efektif melalui Pendekatan TAIDA"
@@ -18,7 +19,6 @@ format:
     auto-stretch: true
     title-slide: true
     css: styles.css
-    
 ---
 
 ## Permasalahan Akademik Mahasiswa Membutuhkan Kesadaran dan Perubahan Kebiasaan
@@ -37,17 +37,17 @@ flowchart LR
 
 ### Tantangan dalam Kehidupan Perkuliahan
 
-Mahasiswa Informatika menghadapi tuntutan akademik yang tidak hanya membutuhkan pemahaman teori, tetapi juga kemampuan praktik dan manajemen diri.
+Mahasiswa Informatika menghadapi tuntutan akademik yang membutuhkan pemahaman teori, kemampuan praktik, serta keterampilan mengelola waktu dan proses belajar secara mandiri.
 
-**Lima permasalahan yang sering dihadapi:**
+**Lima permasalahan yang perlu diperhatikan:**
 
-1. **Prokrastinasi** — Menunda tugas hingga mendekati deadline.
-2. **Kesulitan memahami materi** — Algoritma, matematika diskrit, dan struktur data membutuhkan latihan konsisten.
-3. **Manajemen waktu** — Sulit membagi waktu antara kuliah, organisasi, dan kehidupan pribadi.
-4. **Belajar tidak konsisten** — Intensitas belajar meningkat hanya ketika ujian mendekat.
-5. **Ketergantungan pada AI** — Mengandalkan jawaban instan tanpa memahami proses penyelesaian.
+1. **Prokrastinasi** — Menunda pengerjaan tugas hingga mendekati tenggat waktu.
+2. **Kesulitan memahami materi** — Materi seperti algoritma, matematika diskrit, dan struktur data membutuhkan latihan berkelanjutan.
+3. **Manajemen waktu** — Kesulitan membagi waktu antara kuliah, praktikum, organisasi, dan kehidupan pribadi.
+4. **Belajar tidak konsisten** — Intensitas belajar meningkat hanya ketika ujian atau tenggat tugas mendekat.
+5. **Ketergantungan pada AI** — Menggunakan jawaban instan tanpa memahami proses dan konsep di baliknya.
 
-**Dampak:** Motivasi menurun, tekanan akademik meningkat, dan proses pembelajaran menjadi kurang optimal.
+**Permasalahan tersebut dapat berdampak pada** menurunnya motivasi, meningkatnya tekanan akademik, dan kurang optimalnya proses pembelajaran.
 
 ---
 
@@ -55,156 +55,209 @@ Mahasiswa Informatika menghadapi tuntutan akademik yang tidak hanya membutuhkan 
 
 ```{mermaid}
 flowchart LR
-    A["Mahasiswa Informatika ITB"] --> B["Jadwal Kuliah & Praktikum Padat"]
-    A --> C["Materi Teknis Kompleks"]
+    A["Mahasiswa Informatika ITB"] --> B["Jadwal Kuliah dan Praktikum"]
+    A --> C["Materi Teknis yang Kompleks"]
     A --> D["Aktivitas Organisasi"]
     B --> E["Kesadaran terhadap Masalah Akademik"]
     C --> E
     D --> E
-    E --> F["Poster, Instagram, Diskusi"]
+    E --> F["Poster dan Infografis"]
+    E --> G["Konten Instagram"]
+    E --> H["Diskusi Mahasiswa"]
 ```
 
 ### TARGET — Siapa yang Ingin Kita Jangkau?
 
-**Target utama:** Mahasiswa Informatika ITB, khususnya tahun pertama dan kedua.
+**Sasaran utama:** Mahasiswa Informatika ITB, khususnya mahasiswa tahun pertama dan kedua.
 
-**Karakteristik:**
-- Jadwal kuliah dan praktikum padat.
-- Menghadapi materi teknis yang kompleks.
+Kelompok ini dipilih karena sedang membangun pola belajar mandiri dan menghadapi penyesuaian terhadap tuntutan perkuliahan.
+
+**Karakteristik sasaran:**
+- Memiliki jadwal kuliah dan praktikum yang padat.
+- Menghadapi materi teknis yang membutuhkan latihan.
 - Memiliki aktivitas organisasi dan non-akademik.
-- Sedang membangun pola belajar mandiri.
+- Perlu mengembangkan kemampuan mengatur waktu dan belajar mandiri.
 
 ### ATTENTION — Bagaimana Menarik Perhatian Mereka?
 
-Membangun kesadaran melalui permasalahan yang dekat dengan kehidupan sehari-hari mahasiswa.
+Pesan kampanye dibangun dari situasi yang dekat dengan pengalaman mahasiswa.
 
-> "Tugas belum selesai, praktikum menumpuk, ujian semakin dekat. Apakah kamu benar-benar belajar, atau hanya bertahan sampai semester berakhir?"
+> "Tugas belum selesai, praktikum menumpuk, dan ujian semakin dekat. Apakah kita benar-benar memahami materi, atau hanya berusaha menyelesaikan semuanya tepat waktu?"
 
-**Media komunikasi:**
+**Media penyampaian pesan:**
 - Poster dan infografis digital.
-- Konten edukatif Instagram.
+- Konten edukatif melalui Instagram.
 - Diskusi ringan antarmahasiswa.
+
+**Pesan utama:** Mengenali permasalahan akademik merupakan langkah awal untuk memperbaiki kebiasaan belajar.
+
+<small>Sumber: Materi Perkuliahan KIPP, Institut Teknologi Bandung (2026), Minggu 6, 7, dan 9–15.</small>
 
 ---
 
-## Interest Mengenalkan Lima Metode untuk Memperbaiki Kebiasaan Belajar
+## Interest Mengenalkan Metode yang Dapat Diterapkan dalam Kegiatan Belajar
 
 ```{mermaid}
 flowchart TD
-    A["Belajar Lebih Efektif, Bukan Sekadar Lebih Lama"]
-    A --> B["Active Recall"]
+    A["Belajar Lebih Efektif"] --> B["Active Recall"]
     A --> C["Spaced Repetition"]
     A --> D["Time Blocking"]
     A --> E["Peer Learning"]
-    A --> F["AI secara Bijak"]
-    B --> G["Pemahaman Materi"]
+    A --> F["Penggunaan AI secara Bijak"]
+    B --> G["Pemahaman dan Retensi Materi"]
     C --> G
     D --> H["Pengelolaan Waktu"]
     E --> G
-    F --> I["Belajar Mandiri"]
+    F --> I["Kemandirian Belajar"]
 ```
 
-### INTEREST — Mengenalkan Solusi
+### INTEREST — Solusi Apa yang Dapat Dikenalkan?
 
-**Belajar Lebih Efektif, Bukan Sekadar Lebih Lama**
-
-Lima metode yang dapat diterapkan untuk memperbaiki kebiasaan belajar:
+Lima metode berikut dapat membantu mahasiswa memperbaiki proses belajar. Penerapannya dapat disesuaikan dengan kebutuhan dan karakteristik masing-masing mahasiswa.
 
 **01 — Active Recall**
 
-Mengingat kembali materi tanpa melihat catatan untuk menguji pemahaman.
+Mengingat kembali materi tanpa melihat catatan, misalnya menjawab pertanyaan atau menjelaskan konsep menggunakan kata-kata sendiri.
 
 **02 — Spaced Repetition**
 
-Mengulang materi secara berkala agar lebih mudah diingat dalam jangka panjang.
+Mengulang materi dalam beberapa sesi yang diberi jeda, bukan mempelajarinya sekaligus menjelang ujian.
 
 **03 — Time Blocking**
 
-Membagi waktu secara terencana untuk belajar, tugas, organisasi, dan istirahat.
+Membagi waktu ke dalam blok kegiatan yang jelas, termasuk belajar, mengerjakan tugas, berorganisasi, dan beristirahat.
 
 **04 — Peer Learning**
 
-Berdiskusi dan belajar bersama teman untuk bertukar pemahaman.
+Berdiskusi dan belajar bersama teman untuk membandingkan pemahaman serta membahas materi yang belum dikuasai.
 
 **05 — AI secara Bijak**
 
-Memanfaatkan AI sebagai pendamping belajar, bukan pengganti proses berpikir.
+Menggunakan AI untuk meminta penjelasan, memperoleh petunjuk, atau memeriksa pemahaman, bukan sekadar menyalin jawaban.
 
-**Pesan utama:** Metode belajar yang tepat dapat membantu mahasiswa memahami materi secara lebih efektif.
+**Pesan utama:** Tujuannya bukan menambah durasi belajar, melainkan membuat waktu belajar lebih terarah dan bermakna.
 
----
-
-## Desire Membangun Keinginan untuk Mengubah Kebiasaan Belajar
-
-```{mermaid}
-flowchart LR
-    A["Kebiasaan Belajar Lebih Baik"] --> B["Pemahaman Lebih Mendalam"]
-    A --> C["Tekanan Lebih Terkendali"]
-    A --> D["Persiapan Lebih Matang"]
-    A --> E["Waktu Lebih Seimbang"]
-    A --> F["Kepercayaan Diri Meningkat"]
-    B --> G["Mahasiswa Lebih Mandiri"]
-    C --> G
-    D --> G
-    E --> G
-    F --> G
-```
-
-### DESIRE — Apa yang Akan Didapatkan?
-
-Perubahan kebiasaan belajar diharapkan memberikan manfaat nyata:
-
-- **Pemahaman lebih mendalam** — tidak hanya menghafal, tetapi memahami konsep.
-- **Tekanan lebih terkendali** — tugas dapat diselesaikan secara bertahap.
-- **Persiapan lebih matang** — lebih siap menghadapi ujian dan praktikum.
-- **Waktu lebih seimbang** — aktivitas akademik dan pribadi lebih terorganisasi.
-- **Kepercayaan diri meningkat** — lebih mampu menyelesaikan persoalan teknis secara mandiri.
-
-> "Kuliah bukan tentang seberapa sering kamu berhasil melewati deadline, tetapi seberapa banyak hal yang benar-benar kamu pahami."
-
-**Tujuan:** Membentuk mahasiswa yang lebih mandiri, konsisten, dan bertanggung jawab terhadap proses belajarnya.
+<small>Sumber: Dunlosky et al. (2013) untuk strategi latihan mengingat dan pengulangan terdistribusi; Zimmerman (2002) untuk pembelajaran mandiri. Pengembangan strategi lainnya: penulis.</small>
 
 ---
 
-## Action Mendorong Enam Langkah Nyata untuk Memulai Perubahan
+## Desire Menunjukkan Manfaat Perubahan melalui Situasi Akademik yang Nyata
 
 ```{mermaid}
 flowchart TD
-    A["Mulai Perubahan"] --> B["1. Susun Jadwal Mingguan"]
-    B --> C["2. Tentukan Prioritas"]
-    C --> D["3. Belajar Secara Konsisten"]
-    D --> E["4. Bentuk Kelompok Belajar"]
-    E --> F["5. Evaluasi Progres"]
-    F --> G["6. Manfaatkan Konsultasi"]
+    A["Menerapkan Kebiasaan Belajar"] --> B["Materi Dipelajari Bertahap"]
+    A --> C["Tugas Dipecah Menjadi Bagian Kecil"]
+    A --> D["Pemahaman Diuji Secara Mandiri"]
+    B --> E["Persiapan Akademik Lebih Terarah"]
+    C --> E
+    D --> F["Mengetahui Kekurangan Pemahaman"]
+    E --> G["Kemandirian Belajar"]
+    F --> G
 ```
 
-### ACTION — Mulai dari Langkah Nyata
+### DESIRE — Mengapa Mahasiswa Perlu Berubah?
 
-**Enam Langkah Perubahan**
+Perubahan kebiasaan akan lebih menarik ketika mahasiswa dapat melihat manfaatnya dalam situasi yang benar-benar mereka hadapi.
 
-**01. Susun Jadwal Mingguan**
+**Contoh penerapan dan manfaatnya:**
 
-Buat jadwal belajar yang realistis dan sesuai aktivitas.
+- **Menghadapi materi yang sulit:** Active Recall membantu mahasiswa mengetahui bagian yang belum dipahami, bukan hanya merasa sudah mengerti setelah membaca.
+- **Menghadapi tugas besar:** Time Blocking membantu memecah pekerjaan menjadi tahapan kecil, seperti memahami soal, menyusun solusi, menulis kode, dan melakukan pengujian.
+- **Menghadapi ujian:** Spaced Repetition membantu mahasiswa mempelajari materi secara bertahap sehingga tidak hanya bergantung pada belajar menjelang ujian.
+- **Menghadapi kebingungan:** Peer Learning dan konsultasi membantu mahasiswa memperoleh sudut pandang serta penjelasan tambahan.
+- **Menggunakan AI:** Meminta AI menjelaskan alasan suatu solusi membantu mahasiswa memahami proses, bukan hanya memperoleh jawaban akhir.
 
-**02. Tentukan Prioritas**
+### Manfaat yang Diharapkan
 
-Kerjakan tugas berdasarkan urgensi, tingkat kesulitan, dan deadline.
+1. Pemahaman materi lebih terukur.
+2. Pengerjaan tugas lebih terencana.
+3. Kesulitan belajar lebih cepat teridentifikasi.
+4. Persiapan ujian tidak hanya bergantung pada sistem kebut semalam.
+5. Kepercayaan diri dalam menyelesaikan persoalan akademik dapat berkembang.
 
-**03. Belajar Secara Konsisten**
+> "Bukan sekadar menyelesaikan tugas, tetapi memahami proses dan mampu menjelaskan hasil pekerjaan sendiri."
 
-Sediakan waktu khusus untuk belajar mandiri setiap hari.
+**Tujuan:** Membentuk mahasiswa yang lebih mandiri dan bertanggung jawab terhadap proses belajarnya.
 
-**04. Bentuk Kelompok Belajar**
+<small>Sumber: Dunlosky et al. (2013); Steel (2007); Zimmerman (2002).</small>
 
-Diskusikan materi sulit bersama teman.
+---
 
-**05. Evaluasi Progres**
+## Action Mengubah Rekomendasi Menjadi Program Tujuh Hari
 
-Identifikasi materi yang sudah dan belum dipahami setiap minggu.
+```{mermaid}
+flowchart TD
+    A["Program Tantangan Belajar 7 Hari"] --> B["Menyusun Jadwal"]
+    B --> C["Menentukan Materi Prioritas"]
+    C --> D["Melakukan Sesi Belajar"]
+    D --> E["Mencatat Hasil Belajar"]
+    E --> F["Mengevaluasi Pemahaman"]
+    F --> G["Menyusun Rencana Berikutnya"]
+```
 
-**06. Manfaatkan Konsultasi**
+### ACTION — Bagaimana Memulai Perubahan?
 
-Jangan ragu meminta bantuan dosen, asisten, atau teman.
+Agar tidak berhenti sebagai saran, mahasiswa dapat diajak mengikuti **tantangan kebiasaan belajar selama tujuh hari**.
+
+**Rencana kegiatan:**
+
+| Hari | Aktivitas | Hasil yang Dicatat |
+|---|---|---|
+| 1 | Menentukan materi dan menyusun jadwal | Jadwal belajar mingguan |
+| 2 | Mencoba Active Recall | Pertanyaan dan jawaban mandiri |
+| 3 | Mengulang materi dengan Spaced Repetition | Catatan materi yang diulang |
+| 4 | Menerapkan Time Blocking | Catatan realisasi waktu belajar |
+| 5 | Berdiskusi melalui Peer Learning | Materi yang berhasil dipahami |
+| 6 | Menggunakan AI secara bijak | Penjelasan atau konsep yang berhasil dipahami |
+| 7 | Mengevaluasi seluruh kegiatan | Refleksi dan rencana perbaikan |
+
+Evaluasi tujuh hari merupakan evaluasi awal dan belum cukup untuk menyimpulkan perubahan kebiasaan belajar dalam jangka panjang.
+
+**Komitmen kegiatan:**
+- Menyediakan satu sesi belajar sekitar 30–60 menit setiap hari.
+- Memilih materi berdasarkan kebutuhan masing-masing.
+- Mencatat kegiatan yang benar-benar dilakukan.
+- Menyesuaikan jadwal dengan kuliah dan aktivitas lainnya.
+
+**Catatan:** Durasi dan jadwal tersebut merupakan rancangan awal yang dapat disesuaikan, bukan ketentuan yang harus sama bagi semua mahasiswa.
+
+<small>Sumber: Zimmerman (2002); Materi Perkuliahan KIPP (2026).</small>
+
+---
+
+## Evaluasi Mengukur Apakah Kebiasaan Baru Mulai Diterapkan
+
+```{mermaid}
+flowchart LR
+    A["Kondisi Awal"] --> B["Tantangan 7 Hari"]
+    B --> C["Pencatatan Aktivitas"]
+    C --> D["Evaluasi Akhir"]
+    D --> E["Identifikasi Perubahan"]
+    E --> F["Rencana Perbaikan"]
+```
+
+### Bagaimana Mengetahui Program Berjalan?
+
+Keberhasilan tidak cukup diukur dari jumlah materi yang dibaca. Evaluasi perlu melihat pelaksanaan kegiatan dan perubahan pemahaman mahasiswa.
+
+| Aspek | Indikator | Cara Mengukur |
+|---|---|---|
+| Konsistensi | Jumlah sesi belajar yang terlaksana | Catatan harian |
+| Pengelolaan waktu | Kesesuaian jadwal dengan pelaksanaan | Perbandingan jadwal dan realisasi |
+| Pemahaman | Kemampuan menjelaskan kembali materi | Pertanyaan atau kuis singkat |
+| Kemandirian | Kemampuan mengidentifikasi kesulitan | Refleksi pribadi |
+| Perubahan kebiasaan | Perbandingan kondisi awal dan akhir | Kuesioner sebelum dan sesudah |
+
+### Target Evaluasi Awal
+
+Sebagai usulan untuk uji coba program:
+
+- Menyelesaikan minimal lima dari tujuh sesi belajar.
+- Mengidentifikasi setidaknya satu metode belajar yang paling sesuai.
+- Mampu menyebutkan materi yang sudah dan belum dipahami.
+- Menyusun satu rencana perbaikan untuk minggu berikutnya.
+
+**Penting:** Target tersebut merupakan kriteria keberhasilan yang diusulkan. Hasil aktual baru dapat disimpulkan setelah program dilaksanakan dan datanya dikumpulkan.
 
 ---
 
@@ -214,25 +267,23 @@ Jangan ragu meminta bantuan dosen, asisten, atau teman.
 flowchart LR
     A["TARGET<br/>Menentukan Audiens"] --> B["ATTENTION<br/>Membangun Kesadaran"]
     B --> C["INTEREST<br/>Mengenalkan Solusi"]
-    C --> D["DESIRE<br/>Menumbuhkan Motivasi"]
-    D --> E["ACTION<br/>Mendorong Perubahan"]
+    C --> D["DESIRE<br/>Menunjukkan Manfaat"]
+    D --> E["ACTION<br/>Mendorong Penerapan"]
 ```
 
-### Dari Kesadaran Menuju Perubahan Perilaku
+### Keterkaitan Setiap Tahap TAIDA
 
 | Tahap | Strategi | Hasil yang Diharapkan |
 |---|---|---|
-| **T — Target** | Menentukan mahasiswa Informatika ITB sebagai sasaran | Audiens tepat |
-| **A — Attention** | Mengangkat masalah akademik sehari-hari | Kesadaran terbentuk |
-| **I — Interest** | Mengenalkan metode belajar efektif | Ketertarikan muncul |
-| **D — Desire** | Menjelaskan manfaat perubahan | Motivasi meningkat |
-| **A — Action** | Mendorong penerapan kebiasaan baru | Perubahan dilakukan |
+| **Target** | Menentukan mahasiswa Informatika ITB sebagai sasaran | Audiens yang jelas |
+| **Attention** | Mengangkat permasalahan akademik sehari-hari | Kesadaran terhadap masalah |
+| **Interest** | Mengenalkan lima metode belajar | Pengetahuan tentang alternatif solusi |
+| **Desire** | Menunjukkan manfaat melalui contoh akademik | Motivasi untuk mencoba |
+| **Action** | Mengajak mahasiswa mengikuti tantangan tujuh hari | Penerapan kebiasaan belajar |
 
-**Indikator keberhasilan:**
-- Mahasiswa mengenali permasalahan akademiknya.
-- Mahasiswa mengetahui alternatif metode belajar.
-- Mahasiswa mulai menerapkan kebiasaan belajar yang lebih terstruktur.
-- Mahasiswa melakukan evaluasi terhadap progresnya.
+**Keterpaduan strategi:** Setiap tahap memiliki peran yang berbeda, tetapi saling mendukung. Kesadaran menjadi pintu masuk, solusi membangun ketertarikan, manfaat mendorong keinginan, dan program tindakan memberikan kesempatan untuk mencoba perubahan.
+
+<small>Sumber: Materi Perkuliahan KIPP, Institut Teknologi Bandung (2026).</small>
 
 ---
 
@@ -240,25 +291,42 @@ flowchart LR
 
 ```{mermaid}
 flowchart TD
-    A["Kesadaran terhadap Permasalahan Akademik"] --> B["Memahami Kebutuhan Perubahan"]
-    B --> C["Mengenal Metode Belajar Efektif"]
-    C --> D["Membangun Motivasi"]
-    D --> E["Menerapkan Kebiasaan Baru"]
-    E --> F["Kehidupan Akademik Lebih Produktif"]
+    A["Mengenali Permasalahan Akademik"] --> B["Membangun Kesadaran"]
+    B --> C["Mengenal Metode Belajar"]
+    C --> D["Memahami Manfaat Perubahan"]
+    D --> E["Mencoba Kebiasaan Baru"]
+    E --> F["Mengevaluasi dan Memperbaiki"]
 ```
 
-### Perubahan Dimulai dari Kesadaran
+### Dari Kesadaran Menuju Kebiasaan yang Lebih Baik
 
-Permasalahan akademik bukan sesuatu yang harus dibiarkan. Mahasiswa dapat mengambil peran aktif untuk memperbaiki proses belajarnya melalui kebiasaan yang lebih terencana.
+Permasalahan akademik tidak cukup diselesaikan dengan meningkatkan intensitas belajar menjelang ujian. Mahasiswa juga perlu membangun kebiasaan yang lebih terarah, konsisten, dan sesuai dengan kebutuhannya.
 
-**TAIDA membantu mengarahkan proses perubahan:**
+Melalui pendekatan TAIDA:
 
-1. **Target** — Menentukan siapa yang ingin dijangkau.
-2. **Attention** — Membangun kesadaran terhadap masalah.
-3. **Interest** — Memperkenalkan solusi yang relevan.
-4. **Desire** — Menumbuhkan motivasi untuk berubah.
-5. **Action** — Mewujudkan perubahan melalui tindakan nyata.
+1. **Target** — Menentukan kelompok mahasiswa yang ingin dijangkau.
+2. **Attention** — Membangun kesadaran terhadap permasalahan akademik.
+3. **Interest** — Mengenalkan metode belajar yang relevan.
+4. **Desire** — Menunjukkan manfaat perubahan melalui contoh nyata.
+5. **Action** — Mendorong penerapan dan evaluasi kebiasaan baru.
 
-> "Perubahan kecil yang dilakukan secara konsisten dapat menjadi fondasi kehidupan akademik yang lebih produktif, seimbang, dan bermakna."
+> "Perubahan kecil yang dilakukan secara konsisten dapat menjadi fondasi kehidupan akademik yang lebih produktif dan bermakna."
 
 ### Mulai dari kesadaran, lanjutkan dengan tindakan.
+
+---
+
+## Referensi Menjadi Dasar dalam Menyusun Strategi Pembelajaran
+
+### Materi Perkuliahan
+
+- Tim Pengajar KIPP. (2026). *Materi Perkuliahan KIPP: Minggu 6, 7, dan 9–15* [Slide perkuliahan]. Institut Teknologi Bandung.
+
+### Referensi Ilmiah
+
+- Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. *Psychological Science in the Public Interest, 14*(1), 4–58. https://doi.org/10.1177/1529100612453266
+
+- Steel, P. (2007). The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure. *Psychological Bulletin, 133*(1), 65–94. https://doi.org/10.1037/0033-2909.133.1.65
+
+- Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64–70. https://doi.org/10.1207/s15430421tip4102_2
+

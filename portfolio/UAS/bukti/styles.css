@@ -1,80 +1,108 @@
-/* Ukuran dasar slide */
+
+/* ==============================
+   UKURAN DASAR
+================================ */
+
 .reveal {
-  font-size: 19px !important;
+  font-size: 20px !important;
 }
 
 /* Judul halaman pembuka */
 .reveal .title {
   font-size: 1.5em !important;
+  line-height: 1.15 !important;
 }
 
-/* Judul slide */
+/* ==============================
+   HIERARKI JUDUL
+================================ */
+
 .reveal h1 {
-  font-size: 1.2em !important;
+  font-size: 1.3em !important;
+  line-height: 1.15 !important;
 }
 
 .reveal h2 {
-  font-size: 0.95em !important;
-  margin-bottom: 0.35em !important;
+  font-size: 1.05em !important;
+  line-height: 1.2 !important;
+  margin-bottom: 0.4em !important;
 }
 
 .reveal h3 {
-  font-size: 0.8em !important;
+  font-size: 0.85em !important;
+  margin-bottom: 0.35em !important;
 }
 
-/* Paragraf dan bullet */
+/* ==============================
+   PARAGRAF DAN LIST
+================================ */
+
 .reveal p,
 .reveal li {
-  font-size: 0.78em !important;
-  line-height: 1.2 !important;
+  font-size: 0.82em !important;
+  line-height: 1.25 !important;
 }
 
-/* Tabel */
+.reveal li {
+  margin-bottom: 5px !important;
+}
+
+/* ==============================
+   TABEL
+================================ */
+
 .reveal table {
-  font-size: 0.58em !important;
+  font-size: 0.68em !important;
   width: 100%;
+  border-collapse: collapse;
 }
 
 .reveal th,
 .reveal td {
-  padding: 5px 8px !important;
-  line-height: 1.15 !important;
+  padding: 7px 10px !important;
+  line-height: 1.2 !important;
 }
 
-/* Diagram Mermaid */
+/* ==============================
+   DIAGRAM MERMAID
+================================ */
+
 .reveal .mermaid {
-  font-size: 13px !important;
+  font-size: 14px !important;
+  max-width: 100%;
 }
 
-/* Kurangi jarak antar elemen */
+/* ==============================
+   SPACING
+================================ */
+
 .reveal section {
   padding-top: 10px !important;
 }
 
-.reveal li {
-  margin-bottom: 4px !important;
+.reveal blockquote {
+  font-size: 0.85em !important;
+  line-height: 1.3 !important;
+  margin: 0.6em auto !important;
 }
 
-/* Khusus slide 1, 4, dan 7 */
-/* Slide pertama setelah title slide = section ke-2 */
+/* ==============================
+   KHUSUS SLIDE 1, 4, DAN 7
+   Gunakan class khusus agar tidak
+   salah memilih section Reveal.js.
+================================ */
 
-.reveal .slides > section:nth-of-type(2),
-.reveal .slides > section:nth-of-type(5),
-.reveal .slides > section:nth-of-type(8) {
-  font-size: 17px !important;
+/* Tambahkan class slide-khusus pada slide terkait */
+
+.reveal .slide-khusus {
+  font-size: 18px !important;
 }
 
-.reveal .slides > section:nth-of-type(2) h2,
-.reveal .slides > section:nth-of-type(5) h2,
-.reveal .slides > section:nth-of-type(8) h2 {
-  font-size: 1.5em !important;
+.reveal .slide-khusus h2 {
+  font-size: 1.2em !important;
 }
 
-.reveal .slides > section:nth-of-type(2) p,
-.reveal .slides > section:nth-of-type(2) li,
-.reveal .slides > section:nth-of-type(5) p,
-.reveal .slides > section:nth-of-type(5) li,
-.reveal .slides > section:nth-of-type(8) p,
-.reveal .slides > section:nth-of-type(8) li {
+.reveal .slide-khusus p,
+.reveal .slide-khusus li {
   font-size: 0.85em !important;
 }
