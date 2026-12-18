@@ -34,14 +34,18 @@ execute:
 
 Kasus ini membahas kepemimpinan diri dalam mengatasi prokrastinasi dan mengelola waktu perkuliahan. Saya menggunakan pengalaman pribadi sebagai konteks refleksi, kemudian menggunakan tokoh Budi sebagai cermin pembanding melalui percakapan simulasi.
 
-Permasalahan utama saya pada awalnya adalah kecenderungan menunda tugas hingga mendekati tenggat, bahkan terkadang baru mulai mengerjakannya pada H-1. Kebiasaan tersebut berpotensi menimbulkan kecemasan, pengerjaan terburu-buru, dan berkurangnya waktu untuk memeriksa kualitas tugas.
+Permasalahan utama saya pada awalnya adalah kecenderungan menunda tugas dan belum memiliki sistem pengelolaan waktu yang konsisten. Saya sering mengandalkan ingatan untuk mengingat tanggung jawab akademik. Kebiasaan tersebut pernah menyebabkan saya lupa mengumpulkan tugas matematika kuliah sehingga mendapatkan pengurangan poin. Selain itu, saya juga cenderung baru mulai mengerjakan tugas ketika tenggat sudah dekat, bahkan terkadang pada H-1. Kebiasaan tersebut berpotensi menimbulkan kecemasan, pengerjaan terburu-buru, dan berkurangnya waktu untuk memeriksa kualitas tugas.
 
-Untuk mengatasi hal tersebut, saya mulai menerapkan pengelolaan waktu melalui Time Blocking dan penentuan prioritas. Kebiasaan ini telah saya jalankan sejak semester 3 selama kurang lebih lima bulan. Dalam penerapannya, saya mengalokasikan waktu untuk kegiatan akademik maupun kegiatan pribadi. Saya juga berusaha menyesuaikan jadwal apabila terdapat kegiatan lain yang berbenturan.
+Pengalaman tersebut membuat saya menyadari bahwa mengandalkan ingatan saja tidak cukup untuk mengelola berbagai tanggung jawab. Oleh karena itu, sejak semester 3 saya mulai menerapkan pengelolaan waktu melalui Time Blocking dan penentuan prioritas. Kebiasaan ini telah saya jalankan selama kurang lebih lima bulan. Saya menyusun jadwal mingguan menggunakan Excel setiap Minggu malam dan mengalokasikan waktu untuk kegiatan akademik maupun kegiatan pribadi.
+
+Dalam penerapannya, saya tidak mengisi seluruh waktu dengan pekerjaan. Saya tetap menyediakan beberapa slot kosong dan waktu istirahat agar jadwal memiliki ruang fleksibilitas. Ketika terdapat kegiatan mendadak, saya berusaha memanfaatkan waktu kosong yang tersedia sehingga kegiatan tersebut dapat diakomodasi tanpa mengabaikan tanggung jawab utama.
+
+Selama kurang lebih lima bulan penerapan, saya merasakan perubahan dalam kedisiplinan dan cara menghargai waktu. Saya juga tidak lagi mengalami kejadian lupa mengumpulkan tugas hingga melewati deadline. Dengan adanya perencanaan, saya menjadi lebih tenang karena memiliki gambaran mengenai kegiatan dan tanggung jawab yang perlu diselesaikan.
 
 | Unsur | Isi |
 |---|---|
 | Tujuan komunikasi/tindakan | Mengembangkan kebiasaan manajemen waktu yang lebih terstruktur agar tugas dapat dikerjakan secara bertahap dan tidak menumpuk menjelang tenggat. |
-| Keadaan awal | Saya cenderung menunda tugas hingga H-1 dan belum konsisten memecah pekerjaan menjadi sub-tugas. |
+| Keadaan awal | Saya cenderung menunda tugas hingga H-1, mengandalkan ingatan, dan belum konsisten memecah pekerjaan menjadi sub-tugas. |
 | Indikator keberhasilan | Memiliki target harian, menentukan prioritas, mengalokasikan waktu fokus, menyelesaikan tugas lebih awal, dan mengevaluasi hasil pekerjaan. |
 | Batas dan pilihan target | Metode ditawarkan sebagai alternatif yang dapat disesuaikan, bukan sebagai satu-satunya cara yang harus digunakan. |
 | Tenggat | Diterapkan pada kegiatan perkuliahan dan tugas berikutnya serta dievaluasi secara berkala. |
@@ -116,14 +120,14 @@ Budi merupakan tokoh pembanding dalam simulasi, bukan pihak yang dapat dianggap 
 
 | Unsur | Kondisi awal | Hasil yang dapat disimpulkan | Bukti/ID | Batas bukti |
 |---|---|---|---|---|
-| Persepsi | Menyadari kebiasaan menunda tugas hingga mendekati tenggat. | Memahami manfaat memulai pekerjaan lebih awal, termasuk tersedianya waktu untuk memeriksa dan memperbaiki hasil pekerjaan. | U001 dan refleksi pengalaman pribadi | Perubahan pengalaman dilaporkan oleh mahasiswa, bukan hasil pengukuran eksternal. |
-| Attitude | Ingin lebih teratur dan mengurangi stres akibat pengerjaan mendekati tenggat. | Menunjukkan komitmen menjaga fokus dan mempertahankan rutinitas pengelolaan waktu. | U003–U004 dan pengalaman penerapan selama sekitar lima bulan | Komitmen U004 tetap dibedakan dari bukti pelaksanaan retest formal. |
+| Persepsi | Menyadari kebiasaan menunda tugas, mengandalkan ingatan, dan pernah lupa mengumpulkan tugas hingga terkena pengurangan poin. | Memahami bahwa pengelolaan waktu membutuhkan perencanaan yang jelas dan tidak cukup hanya mengandalkan ingatan. | Pengalaman pribadi dan refleksi laporan | Perubahan pengalaman dilaporkan oleh mahasiswa, bukan hasil pengukuran eksternal. |
+| Attitude | Ingin lebih teratur dan mengurangi stres akibat pengerjaan mendekati tenggat. | Menunjukkan komitmen menjaga fokus, lebih menghargai waktu, dan mempertahankan rutinitas pengelolaan waktu. | U003–U004 dan pengalaman penerapan selama sekitar lima bulan | Komitmen U004 tetap dibedakan dari bukti pelaksanaan retest formal. |
 | Knowledge | Mengenal manajemen waktu, tetapi sebelumnya belum konsisten menerapkannya. | Dapat menjelaskan Eisenhower Matrix, Time Blocking, dan milestone harian serta memahami fungsi masing-masing. | U002–U003 | Bukti pemahaman konseptual. |
-| Skill | Belum memiliki mekanisme evaluasi yang konsisten. | Telah menerapkan Time Blocking dalam kegiatan rutin, menyesuaikan jadwal ketika terlewat, dan memulai tugas lebih awal dibandingkan kebiasaan sebelumnya. | Pengalaman pribadi selama sekitar lima bulan; contoh Tubes OOP | Berdasarkan laporan pengalaman pribadi, belum didukung catatan pelaksanaan harian yang terlampir. |
+| Skill | Belum memiliki mekanisme evaluasi yang konsisten. | Telah menerapkan Time Blocking dalam kegiatan rutin, menyusun jadwal mingguan, memanfaatkan waktu kosong untuk kegiatan tambahan, dan memulai tugas lebih awal dibandingkan kebiasaan sebelumnya. | Pengalaman pribadi selama sekitar lima bulan; contoh Tubes OOP | Berdasarkan laporan pengalaman pribadi, belum didukung catatan pelaksanaan harian yang terlampir. |
 
 ### Bukti Perencanaan dan Penerapan Time Blocking
 
-Saya telah menerapkan Time Blocking sejak semester 3 selama kurang lebih lima bulan. Penerapannya tidak terbatas pada jadwal yang tercantum di bawah, karena jadwal tersebut hanya beberapa contoh dari berbagai kegiatan akademik maupun pribadi yang saya alokasikan waktunya secara rutin.
+Saya telah menerapkan Time Blocking sejak semester 3 selama kurang lebih lima bulan. Setiap Minggu malam, saya menyusun jadwal mingguan menggunakan Excel untuk merencanakan kegiatan pada minggu berikutnya. Penerapannya tidak terbatas pada jadwal yang tercantum di bawah, karena jadwal tersebut hanya beberapa contoh dari berbagai kegiatan akademik maupun pribadi yang saya alokasikan waktunya secara rutin.
 
 | Hari | Waktu | Aktivitas | Tujuan |
 |---|---|---|---|
@@ -132,9 +136,11 @@ Saya telah menerapkan Time Blocking sejak semester 3 selama kurang lebih lima bu
 | Jumat | 17.00 | Belajar Bahasa Jepang | Menyediakan waktu khusus untuk meningkatkan kemampuan bahasa. |
 | Sabtu | 13.00 | Melakukan hobi | Mengembangkan hobi dan menjaga keseimbangan aktivitas. |
 
-Dalam penerapannya, saya berusaha mengikuti jadwal yang telah dibuat. Berdasarkan pengalaman selama kurang lebih lima bulan, saya hanya melewatkan sekitar satu sampai dua sesi dalam satu bulan. Apabila ada jadwal yang tidak dapat terlaksana karena kegiatan lain atau kepentingan tertentu, saya berusaha menggantinya pada hari lain agar kegiatan tersebut tetap dapat dilakukan.
+Dalam penerapannya, saya berusaha mengikuti jadwal yang telah dibuat. Saya juga menyediakan beberapa slot kosong dan waktu istirahat agar jadwal tidak terlalu padat. Ketika terdapat kegiatan mendadak atau kegiatan tambahan, saya berusaha mencari waktu kosong yang tersedia untuk mengakomodasinya. Dengan demikian, kegiatan tambahan dapat dimasukkan ke dalam perencanaan tanpa harus langsung mengorbankan prioritas utama.
 
-Hal ini menunjukkan bahwa Time Blocking yang saya terapkan bukan sekadar jadwal yang disusun, melainkan sudah menjadi bagian dari rutinitas. Saya juga belajar bahwa konsistensi tidak selalu berarti seluruh kegiatan harus berlangsung tepat sesuai jadwal awal. Ada kalanya kondisi berubah, sehingga saya perlu menyesuaikan waktu tanpa meninggalkan tujuan kegiatan tersebut.
+Pengalaman tersebut mengajarkan saya bahwa jadwal yang baik bukan berarti seluruh waktu harus diisi dengan pekerjaan. Waktu kosong dan istirahat juga memiliki fungsi penting karena memberikan ruang untuk menghadapi perubahan kegiatan. Saya berusaha menjaga agar rencana tetap dapat dijalankan dengan menyesuaikan alokasi waktu sesuai kebutuhan.
+
+Selama kurang lebih lima bulan penerapan, saya merasakan bahwa pengelolaan waktu sudah menjadi bagian dari rutinitas. Saya menjadi lebih mudah melihat kegiatan yang perlu dikerjakan dan menentukan waktu untuk menyelesaikannya. Selain itu, saya tidak lagi mengalami kejadian lupa mengumpulkan tugas hingga melewati deadline seperti pengalaman sebelumnya.
 
 ### Perubahan Kebiasaan dalam Mengerjakan Tugas
 
@@ -146,16 +152,33 @@ Salah satu contoh nyatanya adalah ketika mengerjakan Tugas Besar (Tubes) Pemrogr
 
 Pengalaman tersebut memperlihatkan bahwa pengelolaan waktu tidak hanya membantu saya menyelesaikan tugas lebih awal, tetapi juga memberikan ruang untuk mengevaluasi kualitas hasil pekerjaan. Meskipun contoh Tubes OOP merupakan satu pengalaman spesifik, pengalaman tersebut sejalan dengan perubahan kebiasaan yang saya rasakan selama menerapkan Time Blocking.
 
-Secara keseluruhan, perubahan yang saya rasakan dapat dirangkum sebagai berikut:
+### Perbandingan Kondisi Sebelum dan Sesudah Penerapan
+
+Untuk melihat perkembangan penerapan Time Blocking, saya membandingkan kebiasaan sebelum dan sesudah menggunakan metode ini.
 
 | Aspek | Sebelum semester 3 | Setelah menerapkan Time Blocking |
 |---|---|---|
-| Waktu mulai mengerjakan tugas | Biasanya H-1 sebelum tenggat. | Lebih terbiasa memulai sekitar H-4. |
-| Pengelolaan kegiatan | Cenderung belum terstruktur secara konsisten. | Mengalokasikan waktu untuk kegiatan akademik dan pribadi. |
-| Konsistensi jadwal | Belum memiliki rutinitas yang berjalan konsisten. | Melewatkan sekitar 1–2 sesi dalam sebulan. |
-| Ketika jadwal terlewat | Belum memiliki mekanisme penyesuaian yang terstruktur. | Berusaha mengganti jadwal pada hari lain. |
+| Pengelolaan jadwal | Cenderung mengandalkan ingatan untuk mengingat tugas dan kegiatan. | Membuat jadwal mingguan menggunakan Excel setiap Minggu malam. |
+| Pengumpulan tugas | Pernah lupa mengumpulkan tugas matematika sehingga mendapatkan pengurangan poin. | Selama kurang lebih lima bulan terakhir, tidak lagi mengalami kejadian lupa mengumpulkan tugas hingga melewati deadline. |
+| Waktu pengerjaan | Biasanya baru mulai mengerjakan tugas pada H-1. | Lebih terbiasa memulai pengerjaan sekitar H-4. |
+| Pengelolaan kegiatan | Belum memiliki rutinitas perencanaan yang konsisten. | Mengalokasikan waktu untuk kegiatan akademik maupun pribadi. |
+| Fleksibilitas | Belum memiliki sistem pengaturan waktu yang terstruktur. | Menyediakan slot kosong dan waktu istirahat untuk mengakomodasi kegiatan tambahan atau mendadak. |
+| Kedisiplinan | Belum konsisten dalam mengatur waktu. | Merasa lebih disiplin dan lebih menghargai waktu. |
+| Kondisi diri | Lebih berisiko merasa khawatir ketika deadline mendekat. | Lebih tenang karena memiliki perencanaan dan gambaran tanggung jawab yang harus diselesaikan. |
 | Pemeriksaan hasil tugas | Waktu untuk memeriksa dan memperbaiki hasil lebih terbatas. | Memiliki waktu lebih banyak untuk memeriksa dan memperbaiki tugas. |
-| Contoh penerapan | — | Tubes OOP selesai pada H-2 sebelum tenggat. |
+
+Perubahan tersebut menunjukkan bahwa Time Blocking tidak hanya membantu saya mengatur kegiatan, tetapi juga mengubah cara saya memandang waktu dan tanggung jawab. Saya menjadi lebih disiplin karena memiliki rencana yang jelas dan lebih tenang karena tidak lagi terlalu khawatir melewatkan deadline.
+
+Saya juga menyadari bahwa jadwal yang efektif tidak harus mengisi seluruh waktu dengan pekerjaan. Slot kosong dan waktu istirahat tetap diperlukan agar saya dapat mengakomodasi kegiatan mendadak tanpa mengabaikan tanggung jawab yang sudah direncanakan.
+
+Secara keseluruhan, perubahan yang saya rasakan dapat dirangkum sebagai berikut:
+
+- Sebelum menerapkan Time Blocking, saya masih mengandalkan ingatan dan pernah mengalami konsekuensi akademik akibat lupa mengumpulkan tugas.
+- Setelah menerapkan Time Blocking, saya memiliki jadwal mingguan yang disusun secara rutin menggunakan Excel.
+- Saya lebih terbiasa memulai pengerjaan tugas sekitar H-4 dan memiliki waktu untuk memeriksa hasil pekerjaan.
+- Saya tidak lagi mengalami kejadian lupa mengumpulkan tugas hingga melewati deadline selama kurang lebih lima bulan terakhir.
+- Saya menjadi lebih disiplin, lebih menghargai waktu, dan lebih tenang karena memiliki perencanaan.
+- Saya belajar menyediakan waktu kosong dan istirahat agar jadwal tetap fleksibel ketika terdapat kegiatan tambahan.
 
 Berdasarkan pengalaman tersebut, saya melihat bahwa Time Blocking membantu saya membangun rutinitas yang lebih terarah. Namun, evaluasi terhadap kebiasaan ini tetap perlu dilakukan agar saya dapat mengetahui apakah pengaturan waktu yang digunakan sudah efektif dan sesuai dengan kebutuhan kegiatan.
 
@@ -168,7 +191,7 @@ Berdasarkan pengalaman tersebut, saya melihat bahwa Time Blocking membantu saya 
 | U003–AI003 | Menjelaskan prioritas dan blok waktu tanpa HP. | Budi memberikan respons positif. | Saya dapat menghubungkan pengelolaan prioritas dengan pengendalian distraksi. | Respons positif Budi merupakan hasil simulasi, bukan bukti keberhasilan metode dalam kehidupan nyata. |
 | U004 | Menegaskan larangan membuka HP dan target minimum viable output. | Tidak terdapat respons lanjutan yang menguji kegagalan strategi. | Saya sudah menyebutkan batasan dan indikator penyelesaian minimum. | Belum mengevaluasi secara khusus satu kejadian retest formal ketika saya gagal menjaga fokus, kemudian mencoba strategi baru dan mengevaluasi hasilnya. |
 
-Di luar percakapan simulasi, pengalaman penerapan Time Blocking selama kurang lebih lima bulan memberikan konteks tambahan mengenai bagaimana strategi pengelolaan waktu dijalankan dalam kehidupan sehari-hari. Saya telah berusaha mengikuti jadwal, mengganti sesi yang terlewat, dan memulai pengerjaan tugas lebih awal. Namun, pengalaman tersebut tetap merupakan refleksi diri dan tidak menggantikan kebutuhan dokumentasi retest formal yang diminta dalam rangkaian U004.
+Di luar percakapan simulasi, pengalaman penerapan Time Blocking selama kurang lebih lima bulan memberikan konteks tambahan mengenai bagaimana strategi pengelolaan waktu dijalankan dalam kehidupan sehari-hari. Saya menyusun jadwal mingguan, memanfaatkan slot kosong ketika terdapat kegiatan tambahan, dan memulai pengerjaan tugas lebih awal. Namun, pengalaman tersebut tetap merupakan refleksi diri dan tidak menggantikan kebutuhan dokumentasi retest formal yang diminta dalam rangkaian U004.
 
 ## 3. Pengaruh pesan personal dan kualitas relasi
 
@@ -191,7 +214,7 @@ Hal tersebut perlu dibedakan dari penerapan Time Blocking yang sudah saya lakuka
 | Indikator keberhasilan | Tugas mencapai hasil minimum yang dapat dikumpulkan sesuai tenggat. |
 | Kelemahan strategi | Larangan membuka HP terlalu bergantung pada disiplin pribadi. Belum ada strategi cadangan yang didokumentasikan secara khusus untuk setiap kondisi ketika fokus terganggu. |
 | Respons batin yang perlu diamati | Rasa ingin memeriksa notifikasi, frustrasi ketika pekerjaan tidak selesai sesuai target, dan kecenderungan menunda ketika tugas terasa sulit. |
-| Revisi strategi | Membuat target lebih kecil, menentukan waktu istirahat, mengaktifkan mode fokus, dan menjadwalkan ulang blok waktu yang terlewat. |
+| Revisi strategi | Membuat target lebih kecil, menentukan waktu istirahat, mengaktifkan mode fokus, dan memanfaatkan slot kosong untuk menyesuaikan jadwal. |
 | Bukti yang diperlukan | Catatan target harian, realisasi waktu pengerjaan, tugas yang selesai, dan evaluasi ketika target tidak tercapai. |
 
 ### Rencana uji ulang yang lebih terukur
@@ -204,18 +227,18 @@ Untuk mengubah komitmen menjadi tindakan yang dapat dievaluasi, saya akan menggu
 4. Jika target gagal, mencatat penyebabnya, seperti distraksi, kelelahan, atau estimasi durasi yang keliru.
 5. Menentukan penyesuaian untuk blok waktu berikutnya dan memeriksa apakah strategi tersebut berhasil.
 
-Rencana ini merupakan tindak lanjut yang diusulkan, bukan klaim bahwa seluruh langkah sudah dilaksanakan. Pengalaman mengganti jadwal yang terlewat selama penerapan Time Blocking dapat menjadi dasar awal untuk mengembangkan strategi adaptasi yang lebih terukur.
+Rencana ini merupakan tindak lanjut yang diusulkan, bukan klaim bahwa seluruh langkah sudah dilaksanakan. Pengalaman menyusun jadwal mingguan dan menyediakan slot kosong selama penerapan Time Blocking dapat menjadi dasar awal untuk mengembangkan strategi adaptasi yang lebih terukur.
 
 ## 5. Evaluasi enam dimensi
 
 | Dimensi | Hasil evaluasi | Evidence dan alasan |
 |---|---|---|
-| Tujuan dan konteks | Kuat | Tujuan mengurangi prokrastinasi dan mengatur waktu dijelaskan secara jelas serta didukung pengalaman pribadi. |
-| Persepsi dan validasi profil/status | Cukup | Hambatan awal dikenali dan perubahan kebiasaan dapat dijelaskan, tetapi analisis respons batin dan pengukuran perubahan belum terdokumentasi secara formal. |
+| Tujuan dan konteks | Kuat | Tujuan mengurangi prokrastinasi dan mengatur waktu dijelaskan secara jelas serta didukung pengalaman pribadi, termasuk pengalaman lupa mengumpulkan tugas matematika. |
+| Persepsi dan validasi profil/status | Cukup | Hambatan awal dikenali dan perubahan kebiasaan dapat dijelaskan melalui pengalaman selama lima bulan. Namun, analisis respons batin dan pengukuran perubahan belum terdokumentasi secara formal. |
 | Pemilihan dan urutan repertoar | Kuat | Urutan manfaat, prosedur, dan teknik konsistensi terlihat pada U001–U003. |
-| Eksekusi jelas, peduli, dan konsisten | Cukup | Pesan disampaikan dengan jelas dan tidak memaksa. Selain itu, penerapan Time Blocking selama kurang lebih lima bulan, termasuk penyesuaian jadwal dan pengerjaan tugas lebih awal, memberikan bukti pengalaman nyata berdasarkan laporan diri. |
-| Evaluasi dan adaptasi | Cukup | Saya sudah berusaha mengganti jadwal yang terlewat dan memiliki waktu lebih untuk memeriksa tugas. Namun, dokumentasi evaluasi ketika target gagal dan retest formal masih perlu diperkuat. |
-| Refleksi dan lesson learned | Cukup | Refleksi dapat dihubungkan dengan perubahan kebiasaan dan contoh Tubes OOP, tetapi masih perlu dilengkapi dokumentasi yang lebih sistematis mengenai hambatan dan perbaikan strategi. |
+| Eksekusi jelas, peduli, dan konsisten | Kuat | Pesan disampaikan dengan jelas dan tidak memaksa. Selain itu, penerapan Time Blocking selama kurang lebih lima bulan, penyusunan jadwal mingguan, dan pemanfaatan slot kosong memberikan bukti pengalaman nyata berdasarkan laporan diri. |
+| Evaluasi dan adaptasi | Cukup | Saya telah menyediakan ruang fleksibilitas dan mengakomodasi kegiatan tambahan melalui slot kosong. Namun, dokumentasi evaluasi ketika target gagal dan retest formal masih perlu diperkuat. |
+| Refleksi dan lesson learned | Kuat | Refleksi dihubungkan dengan perubahan kebiasaan, pengalaman lupa mengumpulkan tugas, penerapan Time Blocking selama lima bulan, dan contoh Tubes OOP. Dokumentasi sistematis mengenai hambatan dan perbaikan strategi tetap perlu dikembangkan. |
 
 **Hasil evaluasi UTS-1: 62,50/100 — Dapat dinilai.**
 
@@ -227,11 +250,13 @@ Nilai tersebut merupakan hasil evaluasi yang tersedia. Revisi laporan ini tidak 
 
 Sebelumnya saya cenderung menganggap bahwa disiplin berarti mempertahankan aturan secara ketat. Misalnya, ketika ingin fokus, saya menetapkan larangan membuka HP. Namun, dari evaluasi UTS dan pengalaman menerapkan Time Blocking, saya menyadari bahwa memiliki aturan saja belum cukup. Saya juga harus mampu mengelola diri ketika aturan atau jadwal yang telah dibuat tidak berjalan sesuai rencana.
 
-Selama kurang lebih lima bulan menerapkan Time Blocking, saya belajar bahwa konsistensi tidak harus berarti seluruh kegiatan selalu terlaksana tepat sesuai jadwal awal. Ada kalanya kegiatan lain membuat saya tidak dapat menjalankan jadwal yang sudah ditentukan. Dalam kondisi tersebut, saya berusaha mengganti jadwal pada hari lain agar kegiatan yang direncanakan tetap terlaksana.
+Sebelum menerapkan Time Blocking, saya sering mengandalkan ingatan untuk mengelola tanggung jawab. Pengalaman lupa mengumpulkan tugas matematika hingga mendapatkan pengurangan poin menjadi salah satu hal yang menyadarkan saya bahwa pengelolaan waktu perlu dilakukan secara lebih terstruktur.
+
+Selama kurang lebih lima bulan menerapkan Time Blocking, saya belajar bahwa konsistensi bukan berarti seluruh waktu harus selalu diisi dengan kegiatan produktif. Saya justru perlu menyediakan slot kosong dan waktu istirahat agar dapat mengakomodasi kegiatan tambahan. Ketika terdapat kegiatan mendadak, saya berusaha mencari waktu kosong yang tersedia agar kegiatan tersebut dapat dimasukkan ke dalam perencanaan.
 
 Saya juga mulai melihat perubahan dalam kebiasaan mengerjakan tugas. Jika sebelumnya saya biasanya mulai pada H-1, sekarang saya lebih terbiasa memulai sekitar H-4. Contohnya adalah pengerjaan Tubes OOP yang berhasil diselesaikan pada H-2 sebelum tenggat. Hal ini memberikan saya waktu untuk memeriksa kembali dan memperbaiki hasil pekerjaan.
 
-Dari pengalaman tersebut, saya memahami bahwa disiplin bukan berarti memaksakan seluruh kegiatan sesuai jadwal awal, melainkan menjaga komitmen terhadap tujuan dengan tetap mampu menyesuaikan strategi.
+Dari pengalaman tersebut, saya memahami bahwa disiplin bukan berarti memaksakan seluruh kegiatan sesuai jadwal awal, melainkan menjaga komitmen terhadap tujuan dengan tetap mampu menyesuaikan strategi. Saya juga menjadi lebih menghargai waktu dan merasa lebih tenang karena memiliki gambaran yang lebih jelas mengenai tanggung jawab yang harus diselesaikan.
 
 ### Evaluasi respons diri
 
@@ -239,7 +264,7 @@ Ketika pekerjaan tidak selesai sesuai target, saya perlu mengidentifikasi penyeb
 
 Saya juga perlu memperhatikan respons batin ketika target tidak tercapai. Rasa frustrasi atau keinginan menunda dapat memengaruhi keputusan berikutnya. Respons yang lebih baik adalah mengecilkan target, menyusun ulang prioritas, dan melanjutkan pekerjaan dari langkah yang paling memungkinkan.
 
-Pengalaman mengganti jadwal yang terlewat juga mengajarkan saya untuk tidak langsung menganggap satu jadwal yang gagal sebagai kegagalan keseluruhan. Saya dapat mencari waktu pengganti dan tetap melanjutkan kegiatan sesuai prioritas. Dengan demikian, saya berusaha menjaga konsistensi tanpa mengabaikan kondisi dan tanggung jawab lainnya.
+Pengalaman menyusun jadwal mingguan juga mengajarkan saya bahwa perencanaan harus mempertimbangkan kondisi nyata. Saya tidak perlu mengisi seluruh waktu dengan pekerjaan. Waktu kosong dan istirahat tetap memiliki fungsi karena dapat digunakan untuk mengakomodasi kegiatan yang tidak direncanakan sebelumnya. Dengan demikian, saya dapat menjaga komitmen terhadap kegiatan utama tanpa mengabaikan kebutuhan untuk beristirahat.
 
 ### Stimulus yang efektif dan tidak efektif
 
@@ -249,9 +274,9 @@ Hal tersebut juga saya rasakan dalam pengelolaan waktu pribadi. Memiliki tujuan 
 
 ### Pertumbuhan ASK diri
 
-- **Awareness:** Saya semakin memahami bahwa prokrastinasi bukan hanya masalah waktu, tetapi juga berkaitan dengan distraksi, estimasi pekerjaan, dan respons terhadap kesulitan. Saya juga semakin menyadari pentingnya fleksibilitas ketika jadwal tidak dapat terlaksana.
+- **Awareness:** Saya semakin memahami bahwa prokrastinasi bukan hanya masalah waktu, tetapi juga berkaitan dengan distraksi, estimasi pekerjaan, dan respons terhadap kesulitan. Saya juga semakin menyadari pentingnya fleksibilitas ketika terdapat kegiatan tambahan.
 - **Knowledge:** Saya dapat menjelaskan penggunaan Eisenhower Matrix, Time Blocking, dan milestone harian. Saya memahami bahwa penentuan prioritas dan alokasi waktu perlu dilakukan secara bersamaan agar pengerjaan lebih terarah.
-- **Skill:** Saya telah menerapkan Time Blocking dalam rutinitas selama kurang lebih lima bulan, mengganti jadwal yang terlewat, dan memulai tugas lebih awal. Contoh Tubes OOP yang selesai pada H-2 menunjukkan salah satu penerapan nyata. Namun, saya masih perlu memperkuat dokumentasi evaluasi dan kemampuan menyesuaikan strategi berdasarkan hasil yang terukur.
+- **Skill:** Saya telah menerapkan Time Blocking dalam rutinitas selama kurang lebih lima bulan, menyusun jadwal mingguan menggunakan Excel, memanfaatkan slot kosong untuk kegiatan tambahan, dan memulai tugas lebih awal. Contoh Tubes OOP yang selesai pada H-2 menunjukkan salah satu penerapan nyata. Namun, saya masih perlu memperkuat dokumentasi evaluasi dan kemampuan menyesuaikan strategi berdasarkan hasil yang terukur.
 
 ### Pelajaran untuk situasi berikutnya
 
@@ -261,14 +286,16 @@ Untuk memimpin diri sendiri, saya juga perlu bersikap fleksibel. Disiplin bukan 
 
 Saya juga belajar bahwa memulai tugas lebih awal memberikan manfaat yang lebih luas daripada sekadar menghindari keterlambatan. Waktu tambahan memungkinkan saya memeriksa, mengevaluasi, dan memperbaiki hasil pekerjaan. Karena itu, saya ingin mempertahankan kebiasaan mengerjakan tugas secara bertahap sekaligus meningkatkan kualitas evaluasi terhadap penggunaan waktu.
 
+Hal lain yang saya pelajari adalah pentingnya menghargai waktu istirahat. Perencanaan yang baik tidak harus membuat setiap waktu menjadi produktif. Justru dengan menyediakan waktu kosong, saya memiliki ruang untuk menghadapi kegiatan yang tidak terduga tanpa harus mengabaikan seluruh rencana yang sudah dibuat.
+
 ## 7. Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status |
 |---|---|---|---|---|---|
 | Menentukan prioritas dengan Eisenhower Matrix | Jevon | Setiap awal hari | Catatan atau aplikasi pengelola tugas | Daftar prioritas harian tersedia | Berjalan |
-| Mempertahankan Time Blocking | Jevon | Sesuai jadwal rutin | Kalender atau catatan | Blok waktu dan target pengerjaan tercatat serta dilaksanakan | Berjalan |
+| Mempertahankan Time Blocking | Jevon | Sesuai jadwal rutin | Kalender atau catatan Excel | Blok waktu dan target pengerjaan tercatat serta dilaksanakan | Berjalan |
 | Mengisolasi distraksi HP | Jevon | Selama blok fokus | Mode fokus dan penempatan HP di luar jangkauan | Gangguan dan penyebabnya dicatat | Berjalan |
-| Mengganti jadwal yang terlewat | Jevon | Ketika jadwal awal tidak dapat terlaksana | Kalender atau catatan kegiatan | Kegiatan dijadwalkan ulang dan tetap diupayakan terlaksana | Berjalan |
+| Menyediakan slot kosong dan waktu istirahat | Jevon | Saat menyusun jadwal mingguan | Kalender atau catatan Excel | Tersedia waktu fleksibel untuk kegiatan tambahan dan istirahat | Berjalan |
 | Mengevaluasi target yang tidak tercapai | Jevon | Setelah sesi fokus | Jurnal evaluasi singkat | Penyebab kegagalan dan strategi perbaikan tercatat | Perlu diperkuat |
 | Memeriksa konsistensi penerapan | Jevon | Setiap akhir minggu | Rekap tugas dan waktu pengerjaan | Perbandingan target dengan realisasi tersedia | Perlu diperkuat |
 
@@ -278,12 +305,14 @@ Laporan ini menggunakan konteks pengalaman pribadi mengenai pengelolaan waktu, t
 
 U001–U003 memperlihatkan kemampuan menjelaskan manfaat, menyusun prosedur, dan menawarkan metode pengelolaan waktu. U004 memperlihatkan komitmen untuk mempertahankan fokus dan menetapkan hasil minimum. Namun, isi U004 masih berupa komitmen dan belum menunjukkan retest formal yang memperlihatkan respons ketika strategi gagal serta bagaimana strategi tersebut diperbaiki.
 
-Di sisi lain, saya memiliki pengalaman penerapan Time Blocking sejak semester 3 selama kurang lebih lima bulan. Berdasarkan pengalaman tersebut, saya hanya melewatkan sekitar satu sampai dua sesi dalam sebulan dan berusaha mengganti jadwal yang terlewat pada hari lain. Saya juga merasakan perubahan dalam kebiasaan mengerjakan tugas: dari biasanya mulai pada H-1 menjadi lebih terbiasa memulai sekitar H-4. Salah satu contohnya adalah Tubes OOP yang berhasil diselesaikan pada H-2 sehingga masih tersedia waktu untuk memeriksa dan memperbaiki pekerjaan.
+Di sisi lain, saya memiliki pengalaman penerapan Time Blocking sejak semester 3 selama kurang lebih lima bulan. Setiap Minggu malam, saya menyusun jadwal mingguan menggunakan Excel. Saya juga menyediakan slot kosong dan waktu istirahat agar dapat mengakomodasi kegiatan tambahan. Berdasarkan pengalaman tersebut, saya menjadi lebih disiplin, lebih menghargai waktu, dan tidak lagi mengalami kejadian lupa mengumpulkan tugas hingga melewati deadline selama kurang lebih lima bulan terakhir.
+
+Saya juga merasakan perubahan dalam kebiasaan mengerjakan tugas: dari biasanya mulai pada H-1 menjadi lebih terbiasa memulai sekitar H-4. Salah satu contohnya adalah Tubes OOP yang berhasil diselesaikan pada H-2 sehingga masih tersedia waktu untuk memeriksa dan memperbaiki pekerjaan.
 
 Pengalaman tersebut merupakan bukti refleksi diri mengenai penerapan kebiasaan pengelolaan waktu, tetapi belum didukung dokumentasi harian yang terlampir. Oleh karena itu, klaim mengenai konsistensi dan perubahan kebiasaan tetap disampaikan sebagai laporan pengalaman pribadi, bukan sebagai hasil pengukuran formal.
 
-Kesimpulannya, saya telah memiliki pemahaman dan pengalaman penerapan pengelolaan waktu yang lebih terstruktur. Time Blocking membantu saya membangun rutinitas, memulai tugas lebih awal, dan menyediakan waktu untuk memperbaiki hasil pekerjaan. Saya juga belajar bahwa jadwal perlu disesuaikan ketika menghadapi hambatan agar konsistensi tetap terjaga. Meskipun demikian, saya masih perlu meningkatkan dokumentasi, evaluasi ketika target tidak tercapai, dan pelaksanaan retest formal.
+Kesimpulannya, saya telah memiliki pemahaman dan pengalaman penerapan pengelolaan waktu yang lebih terstruktur. Time Blocking membantu saya membangun rutinitas, memulai tugas lebih awal, dan menyediakan waktu untuk memperbaiki hasil pekerjaan. Saya juga belajar bahwa jadwal perlu memiliki ruang kosong dan waktu istirahat agar dapat disesuaikan ketika terdapat kegiatan tambahan.
 
-Keberhasilan memimpin diri tidak cukup dibuktikan dengan mengetahui metode atau menetapkan aturan. Saya perlu menunjukkan penerapan yang konsisten, mengamati hambatan, dan memperbaiki pendekatan berdasarkan hasil nyata.
+Keberhasilan memimpin diri tidak cukup dibuktikan dengan mengetahui metode atau menetapkan aturan. Saya perlu menunjukkan penerapan yang konsisten, mengamati hambatan, dan memperbaiki pendekatan berdasarkan hasil nyata. Bagi saya, disiplin bukan berarti memenuhi seluruh waktu dengan pekerjaan, melainkan mampu menghargai waktu, menjaga tanggung jawab, dan tetap fleksibel dalam menghadapi perubahan.
 
 **Konfirmasi:** Identitas, transkrip, dan ringkasan laporan mengacu pada data yang telah dikonfirmasi mahasiswa pada giliran U005.
